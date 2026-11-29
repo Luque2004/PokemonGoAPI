@@ -1,59 +1,8 @@
 {
  "fuente": "Agenda visual (eventos «Pokémon GO:» de su base de datos)",
  "zonaHoraria": "Europe/Madrid",
- "copiaDeLaAgenda": "2026-11-22T23:09:39.000Z",
+ "copiaDeLaAgenda": "2026-11-29T23:10:36.000Z",
  "eventos": [
-  {
-   "titulo": "Dynamax Trails",
-   "tipo": "Evento",
-   "inicio": "2026-11-16T10:00:00+01:00",
-   "fin": "2026-11-23T20:00:00+01:00",
-   "bonificaciones": [
-    "×8 Partículas Max en Power Spots",
-    "Posibilidad de Partículas Max al capturar Pokémon del evento y tras Combates Max",
-    "Límite de Partículas Max: 2.400",
-    "Más Power Spots activos y se renuevan más rápido",
-    "Posible Fondo especial al capturar tras un Combate Max",
-    "Pegatinas del evento"
-   ],
-   "pasesGratis": "límite de incursiones remotas sube de 10 a 30 del vie 20 a las 22:00 al dom 22 a las 3:00 (hora de España)",
-   "goPassGratis": [
-    "encuentros con Pokémon Dinamax con Fondo especial",
-    "1 encuentro con Eternatus (o 100 Caramelos de Eternatus si ya lo tienes)",
-    "Caramelos y Caramelos XL de Eternatus",
-    "Caramelo Raro",
-    "Polvos estelares",
-    "pegatinas",
-    "×2 Polvos estelares al capturar (rango 15)",
-    "½ Caramelos y Polvos para el Cañón Dinamax (rango 35)",
-    "más Caramelos y Caramelos XL de Combates Max (rango 55)",
-    "recompensas hasta el mié 25 a las 20:00",
-    "acceso anticipado el sáb 14 a las 10:00 si reclamas el rango 1 de Into the Wild"
-   ],
-   "incursiones": [
-    "Todos los Pokémon Dinamax vistos hasta ahora (salvo Legendarios y Singulares) en Combates Max",
-    "Eternamax Eternatus en la mayoría de Power Spots (sáb 21, 11:00–14:00)"
-   ],
-   "dePago": [
-    {
-     "nombre": "GO Pass Deluxe: Dynamax Trails",
-     "precio": "≈ 5,49 €; gratis si reclamaste el rango 1 del GO Pass de Into the Wild",
-     "da": [
-      "más encuentros con Pokémon Dinamax con Fondo especial",
-      "más Caramelos y Caramelos XL de Eternatus",
-      "Pinias Plateadas",
-      "Caramelo Raro XL",
-      "pegatinas",
-      "progreso más rápido",
-      "en la tienda web de regalo: 10 Ultra Balls, 5 Revivir Máx., 1 Pase de Combate Prémium y 5 Pociones Máx."
-     ],
-     "estrellas": 3,
-     "valoracion": "Barato, y gratis si ya reclamaste Into the Wild; vale la pena si quieres Caramelos de Eternatus y Dinamax con Fondo especial."
-    }
-   ],
-   "texto": "Semana centrada en Combates Max. Incluye la Hora Destacada del jue 19 (Grookey, Scorbunny y Sobble, ×2 Caramelos) y el regreso de Eternatus el sáb 21 de 11:00 a 14:00; solo se puede capturar una vez durante el evento.",
-   "noticia": "https://pokemongo.com/news/dynamax-trails-eternamax-eternatus-2026"
-  },
   {
    "titulo": "Pokémon GO × Duolingo (Investigación temporal)",
    "tipo": "Evento",
@@ -66,24 +15,6 @@
    "dePago": [],
    "texto": "Haz al menos una lección de Duolingo al día durante siete días distintos en «La fiesta Pokémon de Duo» y conseguirás un código para una Investigación temporal gratis, que se canjea en la Tienda web de Pokémon GO. Da PX, Polvo Estelar y encuentros con Pikachu, Meowth, Chatot y Lucario con fondo especial (pueden salir variocolor), y estrena la etiqueta de idioma. Únete a la misión de Duolingo hasta el lun 21 de dic. a las 23:59, completa las 7 lecciones hasta el mar 29 a las 23:59 y termina la investigación antes del jue 31 a las 23:59.",
    "noticia": "https://pokemongo.com/es/news/duolingo-2026"
-  },
-  {
-   "titulo": "Lunes Max – Espurr",
-   "tipo": "Combates Max",
-   "inicio": "2026-11-23T06:00:00+01:00",
-   "fin": "2026-11-23T21:00:00+01:00",
-   "bonificaciones": [
-    "Power Spots se renuevan más rápido",
-    "Más Power Spots activos que el resto de la semana"
-   ],
-   "pasesGratis": "",
-   "goPassGratis": [],
-   "incursiones": [
-    "Espurr Dinamax (Combate Max, del 23 al 29 de nov.)"
-   ],
-   "dePago": [],
-   "texto": "🎯 ¿Vale la pena?: ★★☆☆☆ — Poco. Ni Espurr ni su evolución, Meowstic, están entre los mejores atacantes o tanques de Combates Max, ni entre los de incursiones. Solo compensa para la colección o para aprovechar los Power Spots extra y juntar Partículas Max. Lunes Max de 6:00 a 21:00 (hora local). Coincide con la última jornada de Dynamax Trails.",
-   "noticia": "https://leekduck.com/events/max-mondays-2026-11-23/"
   },
   {
    "titulo": "Twilight Wishes",
@@ -129,66 +60,6 @@
    "noticia": "https://pokemongo.com/news/twilight-wishes-2026"
   },
   {
-   "titulo": "Hora de Incursiones – Deoxys",
-   "tipo": "Incursiones",
-   "inicio": "2026-11-25T18:00:00+01:00",
-   "fin": "2026-11-25T19:00:00+01:00",
-   "bonificaciones": [],
-   "pasesGratis": "",
-   "goPassGratis": [],
-   "incursiones": [],
-   "dePago": [],
-   "texto": "Hora de Incursiones: Deoxys (formas Normal, Ataque, Defensa y Velocidad) en incursiones de 5 estrellas, con más incursiones de 5★ de lo normal durante la hora.",
-   "noticia": "https://leekduck.com/events/raidhour20261125/"
-  },
-  {
-   "titulo": "Hora Destacada – Noibat",
-   "tipo": "Hora Destacada",
-   "inicio": "2026-11-26T18:00:00+01:00",
-   "fin": "2026-11-26T19:00:00+01:00",
-   "bonificaciones": [
-    "×2 Caramelos al capturar"
-   ],
-   "pasesGratis": "",
-   "goPassGratis": [],
-   "incursiones": [],
-   "dePago": [],
-   "texto": "Hora Destacada: Noibat.",
-   "noticia": "https://leekduck.com/events/pokemonspotlighthour2026-11-26/"
-  },
-  {
-   "titulo": "Super Mega Raid Day – Mega Clefable",
-   "tipo": "Incursiones",
-   "inicio": "2026-11-28T14:00:00+01:00",
-   "fin": "2026-11-28T17:00:00+01:00",
-   "bonificaciones": [
-    "Clefable de Super Megaincursiones con Mega Nivel 1 desbloqueado",
-    "Más prob. de Clefable variocolor",
-    "Ataque exclusivo: Moonblast+ (Mega Clefable)"
-   ],
-   "pasesGratis": "hasta 6 Pases de incursión al girar discos de gimnasio (sáb 28 de 14:00 a 17:00) · 1 Pase de Combate Prémium en la Investigación con límite de tiempo (con encuentro con Metagross) · límite de incursiones remotas: 20, del sáb 28 a las 2:00 al dom 29 a las 5:00 (hora de España)",
-   "goPassGratis": [],
-   "incursiones": [
-    "Mega Clefable (Super Megaincursión; debut y primer Nivel Mega Súper Máx.)"
-   ],
-   "dePago": [
-    {
-     "nombre": "Entrada Super Mega Raid Day",
-     "precio": "≈ 5,49 €, solo en la tienda del juego hasta las 17:00; también como Ultra Ticket Box web con 1 Pase de Combate Prémium extra",
-     "da": [
-      "hasta 14 Pases de incursión al girar discos en vez de 6",
-      "más prob. de Caramelo Raro XL en incursiones",
-      "+5.000 PX por Super Megaincursión",
-      "+5.000 Polvos estelares por Super Megaincursión"
-     ],
-     "estrellas": 3,
-     "valoracion": "Solo si vas a hacer muchas Super Megaincursiones de Mega Clefable seguidas; si no, los 6 pases gratis bastan."
-    }
-   ],
-   "texto": "Debut de Mega Clefable en Super Megaincursiones. Reto global: la bonificación para Mega Clefable depende de los niveles completados (del vie 27 a las 5:00 al sáb 28 a las 20:00 PST).",
-   "noticia": "https://pokemongo.com/news/clefable-super-mega-raid-day-2026"
-  },
-  {
    "titulo": "Lunes Max – Cryogonal",
    "tipo": "Combates Max",
    "inicio": "2026-11-30T06:00:00+01:00",
@@ -205,6 +76,197 @@
    "dePago": [],
    "texto": "🎯 ¿Vale la pena?: ★★★★☆ — Sí. Cryogonal Dinamax es el n.º 5 de los atacantes de Hielo en Combates Max (80 % del n.º 1, Weavile Dinamax) y sirve contra jefes de tipo Dragón, Volador, Tierra y Planta. Como tanque no destaca. Captura varios para juntar caramelos y sube uno. Lunes Max de 6:00 a 21:00 (hora local).",
    "noticia": "https://leekduck.com/events/max-mondays-2026-11-30/"
+  },
+  {
+   "titulo": "Tropical Paradise",
+   "tipo": "Evento",
+   "inicio": "2026-12-01T10:00:00+01:00",
+   "fin": "2026-12-07T20:00:00+01:00",
+   "bonificaciones": [
+    "Hito rango 10 del GO Pass: ×2 PX en incursiones",
+    "Hito rango 20: ×5 Energía Mega de Slowbro al pasear con Slowpoke, Slowbro o Slowking de compañero tras Megaevolucionar a Slowbro"
+   ],
+   "pasesGratis": "",
+   "goPassGratis": [
+    "Encuentros con Pokémon del evento",
+    "Huevo Suerte",
+    "Caramelo Raro",
+    "Energía Mega de Slowbro",
+    "reclamar recompensas antes del 9 dic. 20:00"
+   ],
+   "incursiones": [
+    "Pyukumuku (3★, desde el debut, puede ser variocolor)",
+    "Mega Slowbro (Mega incursiones del 2 dic. 6:00 al 8 dic. 22:00; puede llegar al Nivel Super Máx.)",
+    "1★: Diglett de Alola, Frillish, Sandygast"
+   ],
+   "dePago": [
+    {
+     "nombre": "GO Pass Deluxe: Tropical Paradise",
+     "precio": "≈ 5,49 €; ≈ 7,69 € con +6 rangos y alcanza el rango 7",
+     "da": [
+      "encuentros extra con Pokémon del evento",
+      "Incienso",
+      "Energía Mega de Slowbro",
+      "Pases de Combate Prémium",
+      "recompensas adicionales de ambas vías. En la tienda web: 10 Ultra Balls",
+      "5 Max Revives",
+      "5 Max Potions",
+      "1 Pase de Combate Prémium (2 con +6 rangos); Ultra Box (solo web): 20 Ultra Balls",
+      "10 Max Revives",
+      "10 Max Potions",
+      "5 Pases de Combate Prémium"
+     ],
+     "estrellas": 2,
+     "valoracion": "Solo si quieres sacar partido a Slowbro Mega y los Pases de Combate Prémium; lo exclusivo es sobre todo comodidad."
+    }
+   ],
+   "texto": "Debuta Pyukumuku y Mega Slowbro puede alcanzar por primera vez el Nivel Super Máx. Del 4 dic. 10:00 al 7 dic. 20:00 aparecen además Hoppip, Lotad y Shroomish; Slowpoke, Shellder, Wingull y Slakoth salvajes todo el evento.",
+   "noticia": "https://pokemongo.com/en/news/tropical-paradise-2026"
+  },
+  {
+   "titulo": "Hora de Incursiones – Regidrago",
+   "tipo": "Incursiones",
+   "inicio": "2026-12-02T18:00:00+01:00",
+   "fin": "2026-12-02T19:00:00+01:00",
+   "bonificaciones": [],
+   "pasesGratis": "",
+   "goPassGratis": [],
+   "incursiones": [],
+   "dePago": [],
+   "texto": "Hora de Incursiones de 18:00 a 19:00 (hora local) con más incursiones de 5★ de Regidrago.",
+   "noticia": "https://leekduck.com/events/raidhour20261202/"
+  },
+  {
+   "titulo": "Hora Destacada – Wimpod",
+   "tipo": "Hora Destacada",
+   "inicio": "2026-12-03T18:00:00+01:00",
+   "fin": "2026-12-03T19:00:00+01:00",
+   "bonificaciones": [
+    "×2 Caramelos al transferir"
+   ],
+   "pasesGratis": "",
+   "goPassGratis": [],
+   "incursiones": [],
+   "dePago": [],
+   "texto": "Hora Destacada de 18:00 a 19:00 (hora local): Wimpod aparece más a menudo en estado salvaje.",
+   "noticia": "https://leekduck.com/events/pokemonspotlighthour2026-12-03/"
+  },
+  {
+   "titulo": "Max Battle Day – Gigantamax Inteleon",
+   "tipo": "Combates Max",
+   "inicio": "2026-12-05T14:00:00+01:00",
+   "fin": "2026-12-05T17:00:00+01:00",
+   "bonificaciones": [
+    "×8 Partículas Max en Power Spots",
+    "Todos los Power Spots con Combates Gigamax",
+    "Power Spots se renuevan más rápido y hay más activos",
+    "Límite de Partículas Max 1.600",
+    "Hasta 3 intercambios especiales",
+    "De 0:00 a 17:00: ×2 Partículas Max al explorar y ¼ de distancia para recibirlas"
+   ],
+   "pasesGratis": "Límite diario de incursiones remotas de 10 a 20 (del 5 dic. 1:00 al 6 dic. 5:00, hora de España)",
+   "goPassGratis": [],
+   "incursiones": [
+    "Inteleon Gigamax (Combates Max de 6★; primera vez que puede ser variocolor)"
+   ],
+   "dePago": [
+    {
+     "nombre": "Entrada",
+     "precio": "≈ 5,49 €",
+     "da": [
+      "Investigación cronometrada exclusiva (de 14:00 a 17:00)",
+      "1 Max Mushroom",
+      "25.000 PX",
+      "6.400 Partículas Max",
+      "×2 PX en Combates Max; Ultra Ticket Box (≈ 5,49 €): entrada + 800 Partículas Max"
+     ],
+     "estrellas": 3,
+     "valoracion": "Compensa si vas a jugar las 3 horas de Combates Max y quieres Partículas Max y PX."
+    }
+   ],
+   "texto": "Max Battle Day con Inteleon Gigamax de 14:00 a 17:00 (hora local). Por primera vez puede salir Inteleon Gigamax variocolor.",
+   "noticia": "https://pokemongo.com/en/news/gigantamax-inteleon-max-battle-day-2026"
+  },
+  {
+   "titulo": "Lunes Max – Deino",
+   "tipo": "Combates Max",
+   "inicio": "2026-12-07T06:00:00+01:00",
+   "fin": "2026-12-07T21:00:00+01:00",
+   "bonificaciones": [
+    "Power Spots se renuevan más rápido",
+    "Más Power Spots activos que el resto de la semana"
+   ],
+   "pasesGratis": "",
+   "goPassGratis": [],
+   "incursiones": [
+    "Deino Dinamax (Combate Max, del 7 al 13 de dic.)"
+   ],
+   "dePago": [],
+   "texto": "🎯 ¿Vale la pena?: ★★★★☆ — Sí. Hydreigon Dinamax (evolución de Deino) es el n.º 2 de los atacantes Siniestro en Combates Max (87 % del n.º 1) y el n.º 6 de Dragón (72 %); Zweilous Dinamax es el n.º 10 de Siniestro (56 %). Captura varios Deino para juntar caramelos y evoluciona uno. Lunes Max de 6:00 a 21:00 (hora local).",
+   "noticia": "https://leekduck.com/events/max-mondays-2026-12-07/"
+  },
+  {
+   "titulo": "Pokémon Champions Celebration",
+   "tipo": "Evento",
+   "inicio": "2026-12-08T10:00:00+01:00",
+   "fin": "2026-12-14T20:00:00+01:00",
+   "bonificaciones": [
+    "Más probabilidad de encontrar Kecleon en PokéParadas",
+    "Hito rango 1: ×7 Energía de GO Transporter por hora",
+    "Hito rango 10: ×2 Caramelos al capturar (no se acumula con el Día de la Comunidad)",
+    "Hito rango 20: +3.000 PX por incursión"
+   ],
+   "pasesGratis": "",
+   "goPassGratis": [
+    "Encuentros con Pokémon del evento",
+    "Golden Razz",
+    "Silver Pinap",
+    "1 Pase de Combate Prémium",
+    "reclamar antes del 16 dic. 20:00"
+   ],
+   "incursiones": [
+    "1★: Bagon, Litten, Frigibax",
+    "3★: Raichu, Garchomp, Rillaboom",
+    "5★ (del 9 al 15 dic., con Fondo especial): Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, Regidrago"
+   ],
+   "dePago": [
+    {
+     "nombre": "GO Pass Deluxe: Collaboration Celebration",
+     "precio": "≈ 5,49 €; ≈ 7,69 € con +6 rangos y alcanza el rango 7",
+     "da": [
+      "bonificación de hasta 2 Pases de incursión gratis al día por girar discos de gimnasio",
+      "Pases de Combate Prémium",
+      "Ataque Élite TM",
+      "Caramelo Raro XL",
+      "más encuentros. En la tienda web: 10 Ultra Balls",
+      "5 Max Revives",
+      "5 Max Potions",
+      "1 Pase Prémium (2 con +6 rangos); Ultra Box (solo web): 20 Ultra Balls",
+      "10 Max Revives",
+      "10 Max Potions",
+      "5 Pases Prémium"
+     ],
+     "estrellas": 2,
+     "valoracion": "Solo si quieres los pases de incursión diarios y el material extra."
+    }
+   ],
+   "texto": "Evento de colaboración con Pokémon Champions: envía Pokémon de HOME para recibir regalos. Las incursiones pueden dar Fondo especial.",
+   "noticia": "https://pokemongo.com/en/news/pokemon-champions-celebration-event-2026"
+  },
+  {
+   "titulo": "Hora Destacada – Starly",
+   "tipo": "Hora Destacada",
+   "inicio": "2026-12-10T18:00:00+01:00",
+   "fin": "2026-12-10T19:00:00+01:00",
+   "bonificaciones": [
+    "×2 Polvos estelares al capturar"
+   ],
+   "pasesGratis": "",
+   "goPassGratis": [],
+   "incursiones": [],
+   "dePago": [],
+   "texto": "Hora Destacada de 18:00 a 19:00 (hora local): Starly aparece más a menudo en estado salvaje.",
+   "noticia": "https://leekduck.com/events/pokemonspotlighthour2026-12-10/"
   },
   {
    "titulo": "Minior Showers (Gemínidas)",
@@ -298,6 +360,144 @@
    ],
    "texto": "Vuelven los Pokémon de los Días de la Comunidad de 2026, con un conjunto distinto cada día (domingo: Zorua, Pawniard, Sobble, Nickit y Frigibax, y quizá Gible y Deino). Los ataques exclusivos al evolucionar están disponibles del sáb 12 a las 9:00 al dom 13 a las 21:00.",
    "noticia": "https://pokemongo.com/en/news/community-day-december-2026"
+  },
+  {
+   "titulo": "Lunes Max – Eevee",
+   "tipo": "Combates Max",
+   "inicio": "2026-12-14T06:00:00+01:00",
+   "fin": "2026-12-14T21:00:00+01:00",
+   "bonificaciones": [
+    "Power Spots se renuevan más rápido",
+    "Más Power Spots activos que el resto de la semana"
+   ],
+   "pasesGratis": "",
+   "goPassGratis": [],
+   "incursiones": [
+    "Eevee Dinamax (Combate Max, del 14 al 20 de dic.)"
+   ],
+   "dePago": [],
+   "texto": "🎯 ¿Vale la pena?: ★★★★☆ — Sí. Sus evoluciones destacan en Combates Max: Glaceon Dinamax n.º 2 de Hielo (98 % del n.º 1), Espeon Dinamax n.º 4 de Psíquico (97 %), Sylveon Dinamax n.º 3 de Hada (86 %), Flareon y Jolteon Dinamax n.º 5 (80 %). Captura varios Eevee y evoluciona el que te falte. Lunes Max de 6:00 a 21:00 (hora local).",
+   "noticia": "https://leekduck.com/events/max-mondays-2026-12-14/"
+  },
+  {
+   "titulo": "Hora de Incursiones – Ho-Oh",
+   "tipo": "Incursiones",
+   "inicio": "2026-12-16T18:00:00+01:00",
+   "fin": "2026-12-16T19:00:00+01:00",
+   "bonificaciones": [],
+   "pasesGratis": "",
+   "goPassGratis": [],
+   "incursiones": [],
+   "dePago": [],
+   "texto": "Hora de Incursiones de 18:00 a 19:00 (hora local) con más incursiones de 5★ de Ho-Oh.",
+   "noticia": "https://leekduck.com/events/raidhour20261216/"
+  },
+  {
+   "titulo": "Hora Destacada – Bergmite",
+   "tipo": "Hora Destacada",
+   "inicio": "2026-12-17T18:00:00+01:00",
+   "fin": "2026-12-17T19:00:00+01:00",
+   "bonificaciones": [
+    "×2 PX al evolucionar"
+   ],
+   "pasesGratis": "",
+   "goPassGratis": [],
+   "incursiones": [],
+   "dePago": [],
+   "texto": "Hora Destacada de 18:00 a 19:00 (hora local): Bergmite aparece más a menudo en estado salvaje.",
+   "noticia": "https://leekduck.com/events/pokemonspotlighthour2026-12-17/"
+  },
+  {
+   "titulo": "Lunes Max – Sandshrew de Alola",
+   "tipo": "Combates Max",
+   "inicio": "2026-12-21T06:00:00+01:00",
+   "fin": "2026-12-21T21:00:00+01:00",
+   "bonificaciones": [
+    "Power Spots se renuevan más rápido",
+    "Más Power Spots activos que el resto de la semana"
+   ],
+   "pasesGratis": "",
+   "goPassGratis": [],
+   "incursiones": [
+    "Sandshrew de Alola Dinamax (Combate Max, del 21 al 27 de dic.)"
+   ],
+   "dePago": [],
+   "texto": "🎯 ¿Vale la pena?: ★☆☆☆☆ — No. Sandshrew de Alola y su evolución no aparecen en ninguna lista de mejores atacantes ni tanques de Combates Max. Solo para completar la Pokédex o conseguir Partículas Max. Lunes Max de 6:00 a 21:00 (hora local).",
+   "noticia": "https://leekduck.com/events/max-mondays-2026-12-21/"
+  },
+  {
+   "titulo": "Hora de Incursiones – Lugia",
+   "tipo": "Incursiones",
+   "inicio": "2026-12-23T18:00:00+01:00",
+   "fin": "2026-12-23T19:00:00+01:00",
+   "bonificaciones": [],
+   "pasesGratis": "",
+   "goPassGratis": [],
+   "incursiones": [],
+   "dePago": [],
+   "texto": "Hora de Incursiones de 18:00 a 19:00 (hora local) con más incursiones de 5★ de Lugia.",
+   "noticia": "https://leekduck.com/events/raidhour20261223/"
+  },
+  {
+   "titulo": "Hora Destacada – Delibird",
+   "tipo": "Hora Destacada",
+   "inicio": "2026-12-24T18:00:00+01:00",
+   "fin": "2026-12-24T19:00:00+01:00",
+   "bonificaciones": [
+    "×2 PX al capturar"
+   ],
+   "pasesGratis": "",
+   "goPassGratis": [],
+   "incursiones": [],
+   "dePago": [],
+   "texto": "Hora Destacada de 18:00 a 19:00 (hora local): Delibird aparece más a menudo en estado salvaje.",
+   "noticia": "https://leekduck.com/events/pokemonspotlighthour2026-12-24/"
+  },
+  {
+   "titulo": "Lunes Max – Magikarp",
+   "tipo": "Combates Max",
+   "inicio": "2026-12-28T06:00:00+01:00",
+   "fin": "2026-12-28T21:00:00+01:00",
+   "bonificaciones": [
+    "Power Spots se renuevan más rápido",
+    "Más Power Spots activos que el resto de la semana"
+   ],
+   "pasesGratis": "",
+   "goPassGratis": [],
+   "incursiones": [
+    "Magikarp Dinamax (Combate Max, del 28 de dic. al 3 de ene.)"
+   ],
+   "dePago": [],
+   "texto": "🎯 ¿Vale la pena?: ★★☆☆☆ — Poco. Gyarados Dinamax es el n.º 6 de los atacantes de Agua (71 % del n.º 1) y de Siniestro (68 %). Solo si te faltan caramelos de Magikarp. Lunes Max de 6:00 a 21:00 (hora local).",
+   "noticia": "https://leekduck.com/events/max-mondays-2026-12-28/"
+  },
+  {
+   "titulo": "Hora de Incursiones – Tornadus, Thundurus y Landorus (Forma Tótem)",
+   "tipo": "Incursiones",
+   "inicio": "2026-12-30T18:00:00+01:00",
+   "fin": "2026-12-30T19:00:00+01:00",
+   "bonificaciones": [],
+   "pasesGratis": "",
+   "goPassGratis": [],
+   "incursiones": [],
+   "dePago": [],
+   "texto": "Hora de Incursiones de 18:00 a 19:00 (hora local) con más incursiones de 5★ de Tornadus, Thundurus y Landorus (Forma Tótem).",
+   "noticia": "https://leekduck.com/events/raidhour20261230/"
+  },
+  {
+   "titulo": "Hora Destacada – Plusle y Minun",
+   "tipo": "Hora Destacada",
+   "inicio": "2026-12-31T18:00:00+01:00",
+   "fin": "2026-12-31T19:00:00+01:00",
+   "bonificaciones": [
+    "×2 Caramelos al capturar"
+   ],
+   "pasesGratis": "",
+   "goPassGratis": [],
+   "incursiones": [],
+   "dePago": [],
+   "texto": "Hora Destacada de 18:00 a 19:00 (hora local): Plusle y Minun aparece más a menudo en estado salvaje.",
+   "noticia": "https://leekduck.com/events/pokemonspotlighthour2026-12-31/"
   }
  ]
 }
