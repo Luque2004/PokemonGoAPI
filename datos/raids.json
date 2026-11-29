@@ -396,6 +396,23 @@
          }
         },
         {
+         "nombre": "Regigigas oscuro",
+         "icono": "pm486",
+         "rapido": "Poder Oculto (Planta)",
+         "cargado": "Agarrón",
+         "tipo": "normal",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 65.87,
+         "tier": "A",
+         "sin_legado": {
+          "rapido": "Poder Oculto (Planta)",
+          "cargado": "Gigaimpacto",
+          "edps": 53.16
+         }
+        },
+        {
          "nombre": "Zeraora",
          "icono": "pm807",
          "rapido": "Voltiocambio",
@@ -441,18 +458,6 @@
          "rapido_legado": false,
          "cargado_legado": false,
          "edps": 64.02,
-         "tier": "B"
-        },
-        {
-         "nombre": "Mega-Mewtwo Y",
-         "icono": "pm150.fMEGA_Y",
-         "rapido": "Psicocorte",
-         "cargado": "Rayo",
-         "tipo": "electric",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 63.14,
          "tier": "B"
         }
        ],
@@ -969,7 +974,7 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 61.13,
+         "edps": 61.24,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Voltiocambio",
@@ -986,12 +991,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 57.01,
+         "edps": 56.95,
          "tier": "S",
          "sin_legado": {
           "rapido": "Rayo Carga",
           "cargado": "Voltio Cruel",
-          "edps": 54.64
+          "edps": 54.62
          }
         },
         {
@@ -1003,7 +1008,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 56.91,
+         "edps": 56.87,
          "tier": "S"
         },
         {
@@ -1015,7 +1020,7 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 56.66,
+         "edps": 56.62,
          "tier": "S",
          "sin_legado": null
         },
@@ -1045,7 +1050,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 52.57,
+         "edps": 52.59,
          "tier": "A"
         },
         {
@@ -1057,7 +1062,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 51.48,
+         "edps": 51.62,
          "tier": "A"
         },
         {
@@ -1069,12 +1074,29 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 51.36,
+         "edps": 51.42,
          "tier": "A",
          "sin_legado": {
           "rapido": "Voltiocambio",
           "cargado": "Rayo",
-          "edps": 45.74
+          "edps": 45.73
+         }
+        },
+        {
+         "nombre": "Regigigas oscuro",
+         "icono": "pm486",
+         "rapido": "Poder Oculto (Planta)",
+         "cargado": "Agarrón",
+         "tipo": "normal",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 51.36,
+         "tier": "A",
+         "sin_legado": {
+          "rapido": "Poder Oculto (Planta)",
+          "cargado": "Gigaimpacto",
+          "edps": 41.44
          }
         },
         {
@@ -1098,7 +1120,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 50.47,
+         "edps": 50.5,
          "tier": "B"
         },
         {
@@ -1110,19 +1132,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 50.1,
-         "tier": "B"
-        },
-        {
-         "nombre": "Mega-Mewtwo Y",
-         "icono": "pm150.fMEGA_Y",
-         "rapido": "Psicocorte",
-         "cargado": "Rayo",
-         "tipo": "electric",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 49.63,
+         "edps": 50.05,
          "tier": "B"
         }
        ],
@@ -1512,6 +1522,23 @@
          "tier": "B"
         },
         {
+         "nombre": "Regigigas oscuro",
+         "icono": "pm486",
+         "rapido": "Poder Oculto (Planta)",
+         "cargado": "Agarrón",
+         "tipo": "normal",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 45.61,
+         "tier": "B",
+         "sin_legado": {
+          "rapido": "Poder Oculto (Planta)",
+          "cargado": "Gigaimpacto",
+          "edps": 36.88
+         }
+        },
+        {
          "nombre": "Zeraora",
          "icono": "pm807",
          "rapido": "Voltiocambio",
@@ -1533,7 +1560,7 @@
          "rapido_legado": false,
          "cargado_legado": false,
          "edps": 45.02,
-         "tier": "C"
+         "tier": "B"
         },
         {
          "nombre": "Thundurus (Forma Tótem)",
@@ -1562,18 +1589,6 @@
          "rapido_legado": false,
          "cargado_legado": false,
          "edps": 44.4,
-         "tier": "C"
-        },
-        {
-         "nombre": "Raikou oscuro",
-         "icono": "pm243",
-         "rapido": "Impactrueno",
-         "cargado": "Voltio Cruel",
-         "tipo": "electric",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 44.22,
          "tier": "C"
         }
        ],
@@ -1853,12 +1868,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 69.87,
+         "edps": 69.83,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 64.37
+          "edps": 64.34
          }
         },
         {
@@ -1870,12 +1885,29 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 65.12,
+         "edps": 65.16,
          "tier": "S",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 59.92
+          "edps": 60.03
+         }
+        },
+        {
+         "nombre": "Regigigas oscuro",
+         "icono": "pm486",
+         "rapido": "Poder Oculto (Tierra)",
+         "cargado": "Agarrón",
+         "tipo": "normal",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 63.31,
+         "tier": "S",
+         "sin_legado": {
+          "rapido": "Poder Oculto (Tierra)",
+          "cargado": "Gigaimpacto",
+          "edps": 50.99
          }
         },
         {
@@ -1887,12 +1919,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 63.29,
+         "edps": 63.11,
          "tier": "S",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 62.82
+          "edps": 62.71
          }
         },
         {
@@ -1904,12 +1936,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 61.98,
-         "tier": "A",
+         "edps": 62.16,
+         "tier": "S",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 54.19
+          "edps": 54.38
          }
         },
         {
@@ -1921,8 +1953,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 61.95,
-         "tier": "A"
+         "edps": 61.91,
+         "tier": "S"
         },
         {
          "nombre": "Mamoswine oscuro",
@@ -1933,7 +1965,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 60.4,
+         "edps": 60.49,
          "tier": "A"
         },
         {
@@ -1945,7 +1977,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 59.97,
+         "edps": 60.03,
          "tier": "A"
         },
         {
@@ -1957,12 +1989,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 59.47,
+         "edps": 59.26,
          "tier": "A",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 58.92
+          "edps": 58.79
          }
         },
         {
@@ -1974,7 +2006,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 57.99,
+         "edps": 58.0,
          "tier": "B"
         },
         {
@@ -1986,12 +2018,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 56.99,
+         "edps": 57.17,
          "tier": "B",
          "sin_legado": {
           "rapido": "Confusión",
           "cargado": "Premonición+",
-          "edps": 55.31
+          "edps": 55.34
          }
         },
         {
@@ -2003,29 +2035,12 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": true,
-         "edps": 55.48,
-         "tier": "C",
+         "edps": 55.58,
+         "tier": "B",
          "sin_legado": {
           "rapido": "Confusión",
           "cargado": "Psíquico",
-          "edps": 51.47
-         }
-        },
-        {
-         "nombre": "Groudon",
-         "icono": "pm383",
-         "rapido": "Disparo Lodo",
-         "cargado": "Filo del Abismo",
-         "tipo": "ground",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 54.74,
-         "tier": "C",
-         "sin_legado": {
-          "rapido": "Disparo Lodo",
-          "cargado": "Terremoto",
-          "edps": 50.37
+          "edps": 51.4
          }
         }
        ],
@@ -2077,12 +2092,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 69.87,
+         "edps": 69.83,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 64.37
+          "edps": 64.34
          }
         },
         {
@@ -2094,12 +2109,29 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 65.12,
+         "edps": 65.16,
          "tier": "S",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 59.92
+          "edps": 60.03
+         }
+        },
+        {
+         "nombre": "Regigigas oscuro",
+         "icono": "pm486",
+         "rapido": "Poder Oculto (Tierra)",
+         "cargado": "Agarrón",
+         "tipo": "normal",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 63.31,
+         "tier": "S",
+         "sin_legado": {
+          "rapido": "Poder Oculto (Tierra)",
+          "cargado": "Gigaimpacto",
+          "edps": 50.99
          }
         },
         {
@@ -2111,12 +2143,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 63.29,
+         "edps": 63.11,
          "tier": "S",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 62.82
+          "edps": 62.71
          }
         },
         {
@@ -2128,12 +2160,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 61.98,
-         "tier": "A",
+         "edps": 62.16,
+         "tier": "S",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 54.19
+          "edps": 54.38
          }
         },
         {
@@ -2145,8 +2177,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 61.95,
-         "tier": "A"
+         "edps": 61.91,
+         "tier": "S"
         },
         {
          "nombre": "Mamoswine oscuro",
@@ -2157,7 +2189,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 60.4,
+         "edps": 60.49,
          "tier": "A"
         },
         {
@@ -2169,7 +2201,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 59.97,
+         "edps": 60.03,
          "tier": "A"
         },
         {
@@ -2181,12 +2213,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 59.47,
+         "edps": 59.26,
          "tier": "A",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 58.92
+          "edps": 58.79
          }
         },
         {
@@ -2198,7 +2230,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 57.99,
+         "edps": 58.0,
          "tier": "B"
         },
         {
@@ -2210,12 +2242,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 56.99,
+         "edps": 57.17,
          "tier": "B",
          "sin_legado": {
           "rapido": "Confusión",
           "cargado": "Premonición+",
-          "edps": 55.31
+          "edps": 55.34
          }
         },
         {
@@ -2227,29 +2259,12 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": true,
-         "edps": 55.48,
-         "tier": "C",
+         "edps": 55.58,
+         "tier": "B",
          "sin_legado": {
           "rapido": "Confusión",
           "cargado": "Psíquico",
-          "edps": 51.47
-         }
-        },
-        {
-         "nombre": "Groudon",
-         "icono": "pm383",
-         "rapido": "Disparo Lodo",
-         "cargado": "Filo del Abismo",
-         "tipo": "ground",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 54.74,
-         "tier": "C",
-         "sin_legado": {
-          "rapido": "Disparo Lodo",
-          "cargado": "Terremoto",
-          "edps": 50.37
+          "edps": 51.4
          }
         }
        ],
@@ -2317,7 +2332,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 41.25,
+         "edps": 43.08,
          "tier": "SS"
         },
         {
@@ -2329,8 +2344,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 40.42,
-         "tier": "SS"
+         "edps": 40.56,
+         "tier": "S"
         },
         {
          "nombre": "Mega-Absol",
@@ -2341,12 +2356,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 39.51,
-         "tier": "SS",
+         "edps": 39.78,
+         "tier": "S",
          "sin_legado": {
           "rapido": "Alarido",
           "cargado": "Pulso Umbrío",
-          "edps": 33.83
+          "edps": 34.12
          }
         },
         {
@@ -2358,7 +2373,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 38.24,
+         "edps": 38.96,
          "tier": "S"
         },
         {
@@ -2370,41 +2385,24 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 37.96,
-         "tier": "S"
+         "edps": 38.21,
+         "tier": "A"
         },
         {
-         "nombre": "Mega-Gengar",
-         "icono": "pm94.fMEGA",
-         "rapido": "Lengüetazo",
-         "cargado": "Bola Sombra",
-         "tipo": "ghost",
-         "legado": true,
-         "rapido_legado": true,
-         "cargado_legado": false,
-         "edps": 37.9,
-         "tier": "S",
-         "sin_legado": {
-          "rapido": "Garra Umbría",
-          "cargado": "Bola Sombra",
-          "edps": 36.14
-         }
-        },
-        {
-         "nombre": "Hydreigon oscuro",
-         "icono": "pm635",
-         "rapido": "Mordisco",
+         "nombre": "Absol oscuro",
+         "icono": "pm359",
+         "rapido": "Alarido",
          "cargado": "Giro Vil",
          "tipo": "dark",
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 37.53,
-         "tier": "S",
+         "edps": 37.72,
+         "tier": "A",
          "sin_legado": {
-          "rapido": "Mordisco",
+          "rapido": "Alarido",
           "cargado": "Pulso Umbrío",
-          "edps": 33.14
+          "edps": 32.29
          }
         },
         {
@@ -2416,9 +2414,26 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 37.52,
-         "tier": "S",
+         "edps": 37.54,
+         "tier": "A",
          "sin_legado": null
+        },
+        {
+         "nombre": "Hydreigon oscuro",
+         "icono": "pm635",
+         "rapido": "Mordisco",
+         "cargado": "Giro Vil",
+         "tipo": "dark",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 37.45,
+         "tier": "A",
+         "sin_legado": {
+          "rapido": "Mordisco",
+          "cargado": "Pulso Umbrío",
+          "edps": 33.16
+         }
         },
         {
          "nombre": "Mega-Tyranitar",
@@ -2429,8 +2444,25 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 37.29,
-         "tier": "S"
+         "edps": 37.22,
+         "tier": "A"
+        },
+        {
+         "nombre": "Mega-Gengar",
+         "icono": "pm94.fMEGA",
+         "rapido": "Lengüetazo",
+         "cargado": "Bola Sombra",
+         "tipo": "ghost",
+         "legado": true,
+         "rapido_legado": true,
+         "cargado_legado": false,
+         "edps": 37.19,
+         "tier": "A",
+         "sin_legado": {
+          "rapido": "Garra Umbría",
+          "cargado": "Bola Sombra",
+          "edps": 35.25
+         }
         },
         {
          "nombre": "Tyranitar oscuro",
@@ -2441,8 +2473,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 37.21,
-         "tier": "S"
+         "edps": 37.16,
+         "tier": "A"
         },
         {
          "nombre": "Mega-Mewtwo X",
@@ -2453,26 +2485,9 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 36.86,
-         "tier": "A",
+         "edps": 36.93,
+         "tier": "B",
          "sin_legado": null
-        },
-        {
-         "nombre": "Absol oscuro",
-         "icono": "pm359",
-         "rapido": "Alarido",
-         "cargado": "Giro Vil",
-         "tipo": "dark",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 36.68,
-         "tier": "A",
-         "sin_legado": {
-          "rapido": "Alarido",
-          "cargado": "Pulso Umbrío",
-          "edps": 31.46
-         }
         }
        ],
        "hub": "https://db.pokemongohub.net/es/pokemon/196/counters",
@@ -2531,12 +2546,12 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": false,
-         "edps": 37.02,
+         "edps": 37.09,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Contraataque",
           "cargado": "Esfera Aural",
-          "edps": 33.28
+          "edps": 33.32
          }
         },
         {
@@ -2548,12 +2563,12 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": false,
-         "edps": 36.68,
+         "edps": 36.69,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Psicocorte",
           "cargado": "Puño Dinámico+",
-          "edps": 27.09
+          "edps": 27.11
          }
         },
         {
@@ -2565,7 +2580,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 35.18,
+         "edps": 35.26,
          "tier": "S"
         },
         {
@@ -2577,7 +2592,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 31.41,
+         "edps": 31.63,
          "tier": "A"
         },
         {
@@ -2589,12 +2604,12 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": false,
-         "edps": 30.61,
-         "tier": "A",
+         "edps": 30.55,
+         "tier": "B",
          "sin_legado": {
           "rapido": "Psicocorte",
           "cargado": "Onda Certera",
-          "edps": 23.09
+          "edps": 23.12
          }
         },
         {
@@ -2606,8 +2621,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 30.26,
-         "tier": "A"
+         "edps": 30.29,
+         "tier": "B"
         },
         {
          "nombre": "Keldeo (Forma Brío)",
@@ -2618,8 +2633,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 30.08,
-         "tier": "A"
+         "edps": 30.0,
+         "tier": "B"
         },
         {
          "nombre": "Mega-Heracross",
@@ -2630,7 +2645,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 29.29,
+         "edps": 29.46,
          "tier": "B"
         },
         {
@@ -2642,12 +2657,12 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": false,
-         "edps": 28.8,
+         "edps": 29.06,
          "tier": "B",
          "sin_legado": {
           "rapido": "Acoso",
           "cargado": "Aguijón Letal+",
-          "edps": 28.46
+          "edps": 28.72
          }
         },
         {
@@ -2659,8 +2674,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 28.45,
-         "tier": "B"
+         "edps": 28.44,
+         "tier": "C"
         },
         {
          "nombre": "Lucario",
@@ -2671,12 +2686,12 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": false,
-         "edps": 28.21,
-         "tier": "B",
+         "edps": 28.25,
+         "tier": "C",
          "sin_legado": {
           "rapido": "Contraataque",
           "cargado": "Esfera Aural",
-          "edps": 25.93
+          "edps": 25.95
          }
         },
         {
@@ -2688,8 +2703,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 27.93,
-         "tier": "B"
+         "edps": 28.14,
+         "tier": "C"
         }
        ],
        "hub": "https://db.pokemongohub.net/es/pokemon/197/counters",
@@ -2953,7 +2968,7 @@
          5
         ],
         "40": [
-         4,
+         3,
          5
         ]
        }
@@ -3368,7 +3383,7 @@
        "jugadores": {
         "50": [
          2,
-         4
+         3
         ],
         "40": [
          3,
@@ -3434,25 +3449,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 56.11,
+         "edps": 56.78,
          "tier": "SS"
-        },
-        {
-         "nombre": "Mega-Mewtwo X",
-         "icono": "pm150.fMEGA_X",
-         "rapido": "Confusión",
-         "cargado": "Onda Mental",
-         "tipo": "psychic",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 53.74,
-         "tier": "S",
-         "sin_legado": {
-          "rapido": "Confusión",
-          "cargado": "Psíquico",
-          "edps": 49.91
-         }
         },
         {
          "nombre": "Mega-Mewtwo Y",
@@ -3463,92 +3461,46 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 53.52,
+         "edps": 55.48,
+         "tier": "SS",
+         "sin_legado": {
+          "rapido": "Confusión",
+          "cargado": "Premonición+",
+          "edps": 52.41
+         }
+        },
+        {
+         "nombre": "Mega-Mewtwo X",
+         "icono": "pm150.fMEGA_X",
+         "rapido": "Confusión",
+         "cargado": "Onda Mental",
+         "tipo": "psychic",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 54.95,
+         "tier": "SS",
+         "sin_legado": {
+          "rapido": "Confusión",
+          "cargado": "Psíquico",
+          "edps": 50.95
+         }
+        },
+        {
+         "nombre": "Mewtwo oscuro",
+         "icono": "pm150",
+         "rapido": "Psicocorte",
+         "cargado": "Onda Mental",
+         "tipo": "psychic",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 46.69,
          "tier": "S",
          "sin_legado": {
           "rapido": "Confusión",
           "cargado": "Psíquico",
-          "edps": 49.65
-         }
-        },
-        {
-         "nombre": "Mega-Charizard Y",
-         "icono": "pm6.fMEGA_Y",
-         "rapido": "Giro Fuego",
-         "cargado": "Anillo Ígneo",
-         "tipo": "fire",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 44.53,
-         "tier": "A",
-         "sin_legado": {
-          "rapido": "Giro Fuego",
-          "cargado": "Sofoco",
-          "edps": 40.27
-         }
-        },
-        {
-         "nombre": "Mega-Delphox",
-         "icono": "pm655.fMEGA",
-         "rapido": "Giro Fuego",
-         "cargado": "Anillo Ígneo",
-         "tipo": "fire",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 44.1,
-         "tier": "A",
-         "sin_legado": {
-          "rapido": "Giro Fuego",
-          "cargado": "Llama Embrujada+",
-          "edps": 42.12
-         }
-        },
-        {
-         "nombre": "Mega-Blaziken",
-         "icono": "pm257.fMEGA",
-         "rapido": "Giro Fuego",
-         "cargado": "Anillo Ígneo",
-         "tipo": "fire",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 43.79,
-         "tier": "A",
-         "sin_legado": {
-          "rapido": "Giro Fuego",
-          "cargado": "Patada Ígnea",
-          "edps": 39.3
-         }
-        },
-        {
-         "nombre": "Salamence oscuro",
-         "icono": "pm373",
-         "rapido": "Colmillo Ígneo",
-         "cargado": "Vuelo",
-         "tipo": "flying",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 42.97,
-         "tier": "B"
-        },
-        {
-         "nombre": "Reshiram oscuro",
-         "icono": "pm643",
-         "rapido": "Colmillo Ígneo",
-         "cargado": "Llama Fusión",
-         "tipo": "fire",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 42.86,
-         "tier": "B",
-         "sin_legado": {
-          "rapido": "Colmillo Ígneo",
-          "cargado": "Sofoco",
-          "edps": 39.92
+          "edps": 42.99
          }
         },
         {
@@ -3560,25 +3512,93 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 42.76,
-         "tier": "B",
+         "edps": 46.08,
+         "tier": "S",
          "sin_legado": {
           "rapido": "Calcinación",
           "cargado": "Llama Embrujada",
-          "edps": 34.59
+          "edps": 37.02
          }
         },
         {
-         "nombre": "Rayquaza",
-         "icono": "pm384",
-         "rapido": "Tajo Aéreo",
-         "cargado": "Ascenso Draco",
+         "nombre": "Mega-Delphox",
+         "icono": "pm655.fMEGA",
+         "rapido": "Giro Fuego",
+         "cargado": "Anillo Ígneo",
+         "tipo": "fire",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 45.86,
+         "tier": "S",
+         "sin_legado": {
+          "rapido": "Giro Fuego",
+          "cargado": "Llama Embrujada+",
+          "edps": 44.45
+         }
+        },
+        {
+         "nombre": "Mega-Blaziken",
+         "icono": "pm257.fMEGA",
+         "rapido": "Giro Fuego",
+         "cargado": "Anillo Ígneo",
+         "tipo": "fire",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 45.38,
+         "tier": "S",
+         "sin_legado": {
+          "rapido": "Giro Fuego",
+          "cargado": "Sofoco",
+          "edps": 40.65
+         }
+        },
+        {
+         "nombre": "Reshiram oscuro",
+         "icono": "pm643",
+         "rapido": "Colmillo Ígneo",
+         "cargado": "Llama Fusión",
+         "tipo": "fire",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 44.99,
+         "tier": "A",
+         "sin_legado": {
+          "rapido": "Colmillo Ígneo",
+          "cargado": "Sofoco",
+          "edps": 41.69
+         }
+        },
+        {
+         "nombre": "Mega-Charizard Y",
+         "icono": "pm6.fMEGA_Y",
+         "rapido": "Giro Fuego",
+         "cargado": "Anillo Ígneo",
+         "tipo": "fire",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 44.71,
+         "tier": "A",
+         "sin_legado": {
+          "rapido": "Giro Fuego",
+          "cargado": "Sofoco",
+          "edps": 40.76
+         }
+        },
+        {
+         "nombre": "Salamence oscuro",
+         "icono": "pm373",
+         "rapido": "Colmillo Ígneo",
+         "cargado": "Vuelo",
          "tipo": "flying",
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 42.06,
-         "tier": "B"
+         "edps": 43.73,
+         "tier": "A"
         },
         {
          "nombre": "Mega-Salamence",
@@ -3589,25 +3609,20 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 42.05,
+         "edps": 42.4,
          "tier": "B"
         },
         {
-         "nombre": "Mewtwo oscuro",
-         "icono": "pm150",
-         "rapido": "Psicocorte",
-         "cargado": "Onda Mental",
-         "tipo": "psychic",
-         "legado": true,
+         "nombre": "Rayquaza",
+         "icono": "pm384",
+         "rapido": "Tajo Aéreo",
+         "cargado": "Ascenso Draco",
+         "tipo": "flying",
+         "legado": false,
          "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 41.99,
-         "tier": "B",
-         "sin_legado": {
-          "rapido": "Confusión",
-          "cargado": "Psíquico",
-          "edps": 39.22
-         }
+         "cargado_legado": false,
+         "edps": 42.35,
+         "tier": "B"
         }
        ],
        "hub": "https://db.pokemongohub.net/es/pokemon/15-Mega/counters",
@@ -3672,12 +3687,12 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": false,
-         "edps": 37.91,
+         "edps": 38.47,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Psicocorte",
           "cargado": "Puño Dinámico+",
-          "edps": 28.05
+          "edps": 28.64
          }
         },
         {
@@ -3689,7 +3704,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 37.43,
+         "edps": 37.89,
          "tier": "SS"
         },
         {
@@ -3701,12 +3716,12 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": false,
-         "edps": 34.5,
+         "edps": 34.37,
          "tier": "S",
          "sin_legado": {
           "rapido": "Contraataque",
           "cargado": "Esfera Aural",
-          "edps": 31.06
+          "edps": 30.9
          }
         },
         {
@@ -3718,12 +3733,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 33.82,
+         "edps": 34.26,
          "tier": "S",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 31.02
+          "edps": 31.44
          }
         },
         {
@@ -3735,12 +3750,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 33.73,
+         "edps": 34.15,
          "tier": "S",
          "sin_legado": {
           "rapido": "Cascada",
           "cargado": "Surf",
-          "edps": 31.89
+          "edps": 32.16
          }
         },
         {
@@ -3752,25 +3767,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 33.26,
+         "edps": 33.39,
          "tier": "S"
-        },
-        {
-         "nombre": "Mega-Greninja",
-         "icono": "pm658.fMEGA",
-         "rapido": "Shuriken de Agua",
-         "cargado": "Hidrocañón",
-         "tipo": "water",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 31.96,
-         "tier": "A",
-         "sin_legado": {
-          "rapido": "Shuriken de Agua",
-          "cargado": "Surf+",
-          "edps": 30.18
-         }
         },
         {
          "nombre": "Blaziken oscuro",
@@ -3781,8 +3779,25 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 31.94,
+         "edps": 32.6,
          "tier": "A"
+        },
+        {
+         "nombre": "Mega-Greninja",
+         "icono": "pm658.fMEGA",
+         "rapido": "Shuriken de Agua",
+         "cargado": "Hidrocañón",
+         "tipo": "water",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 32.23,
+         "tier": "A",
+         "sin_legado": {
+          "rapido": "Shuriken de Agua",
+          "cargado": "Surf+",
+          "edps": 30.49
+         }
         },
         {
          "nombre": "Mega-Gallade",
@@ -3793,25 +3808,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 31.6,
+         "edps": 32.15,
          "tier": "A"
-        },
-        {
-         "nombre": "Mega-Garchomp",
-         "icono": "pm445.fMEGA",
-         "rapido": "Disparo Lodo",
-         "cargado": "Tierra Viva",
-         "tipo": "ground",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 30.22,
-         "tier": "B",
-         "sin_legado": {
-          "rapido": "Disparo Lodo",
-          "cargado": "Terremoto",
-          "edps": 29.08
-         }
         },
         {
          "nombre": "Mega-Mewtwo Y",
@@ -3822,25 +3820,46 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": false,
-         "edps": 30.22,
-         "tier": "B",
-         "sin_legado": null
+         "edps": 31.36,
+         "tier": "A",
+         "sin_legado": {
+          "rapido": "Psicocorte",
+          "cargado": "Onda Certera",
+          "edps": 24.78
+         }
         },
         {
-         "nombre": "Mega-Swampert",
-         "icono": "pm260.fMEGA",
-         "rapido": "Pistola Agua",
-         "cargado": "Hidrocañón",
+         "nombre": "Mega-Garchomp",
+         "icono": "pm445.fMEGA",
+         "rapido": "Disparo Lodo",
+         "cargado": "Tierra Viva",
+         "tipo": "ground",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 30.54,
+         "tier": "B",
+         "sin_legado": {
+          "rapido": "Disparo Lodo",
+          "cargado": "Terremoto",
+          "edps": 29.5
+         }
+        },
+        {
+         "nombre": "Kyogre oscuro",
+         "icono": "pm382",
+         "rapido": "Cascada",
+         "cargado": "Pulso Primigenio",
          "tipo": "water",
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 29.66,
+         "edps": 30.13,
          "tier": "B",
          "sin_legado": {
-          "rapido": "Pistola Agua",
+          "rapido": "Cascada",
           "cargado": "Surf",
-          "edps": 25.11
+          "edps": 28.77
          }
         }
        ],
@@ -3893,7 +3912,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 27.21,
+         "edps": 27.84,
          "tier": "SS"
         },
         {
@@ -3905,7 +3924,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 26.14,
+         "edps": 26.3,
          "tier": "S"
         },
         {
@@ -3917,20 +3936,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 25.14,
+         "edps": 25.35,
          "tier": "S"
-        },
-        {
-         "nombre": "Enamorus (Forma Avatar)",
-         "icono": "pm905.fINCARNATE",
-         "rapido": "Viento Feérico",
-         "cargado": "Brillo Mágico",
-         "tipo": "fairy",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 23.32,
-         "tier": "A"
         },
         {
          "nombre": "Gardevoir oscuro",
@@ -3941,7 +3948,19 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 23.11,
+         "edps": 24.08,
+         "tier": "A"
+        },
+        {
+         "nombre": "Enamorus (Forma Avatar)",
+         "icono": "pm905.fINCARNATE",
+         "rapido": "Viento Feérico",
+         "cargado": "Brillo Mágico",
+         "tipo": "fairy",
+         "legado": false,
+         "rapido_legado": false,
+         "cargado_legado": false,
+         "edps": 23.64,
          "tier": "A"
         },
         {
@@ -3953,7 +3972,7 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 23.03,
+         "edps": 23.19,
          "tier": "A",
          "sin_legado": null
         },
@@ -3966,7 +3985,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 22.48,
+         "edps": 22.7,
          "tier": "B"
         },
         {
@@ -3978,25 +3997,13 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 22.29,
+         "edps": 22.63,
          "tier": "B",
          "sin_legado": {
           "rapido": "Voltiocambio",
           "cargado": "Brillo Mágico",
-          "edps": 19.17
+          "edps": 19.45
          }
-        },
-        {
-         "nombre": "Zamazenta Escudo Supremo",
-         "icono": "pm889.fCROWNED_SHIELD",
-         "rapido": "Garra Metal",
-         "cargado": "Embate Supremo",
-         "tipo": "steel",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 22.09,
-         "tier": "B"
         },
         {
          "nombre": "Granbull oscuro",
@@ -4007,25 +4014,20 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 21.79,
-         "tier": "C"
+         "edps": 22.29,
+         "tier": "B"
         },
         {
-         "nombre": "Tapu Bulu",
-         "icono": "pm787",
-         "rapido": "Semilladora",
-         "cargado": "Furia Natural",
-         "tipo": "fairy",
-         "legado": true,
+         "nombre": "Zamazenta Escudo Supremo",
+         "icono": "pm889.fCROWNED_SHIELD",
+         "rapido": "Garra Metal",
+         "cargado": "Embate Supremo",
+         "tipo": "steel",
+         "legado": false,
          "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 21.73,
-         "tier": "C",
-         "sin_legado": {
-          "rapido": "Semilladora",
-          "cargado": "Brillo Mágico",
-          "edps": 18.87
-         }
+         "cargado_legado": false,
+         "edps": 22.16,
+         "tier": "B"
         },
         {
          "nombre": "Xurkitree",
@@ -4036,8 +4038,21 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 21.67,
-         "tier": "C"
+         "edps": 22.03,
+         "tier": "B"
+        },
+        {
+         "nombre": "Tapu Lele",
+         "icono": "pm786",
+         "rapido": "Impresionar",
+         "cargado": "Furia Natural",
+         "tipo": "fairy",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 21.98,
+         "tier": "B",
+         "sin_legado": null
         }
        ],
        "hub": "https://db.pokemongohub.net/es/pokemon/302-Mega/counters",
@@ -4088,12 +4103,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 36.83,
+         "edps": 36.79,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 33.88
+          "edps": 33.92
          }
         },
         {
@@ -4105,12 +4120,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 33.86,
+         "edps": 33.82,
          "tier": "S",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 33.17
+          "edps": 33.12
          }
         },
         {
@@ -4127,7 +4142,7 @@
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 30.77
+          "edps": 30.76
          }
         },
         {
@@ -4139,12 +4154,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 31.09,
+         "edps": 31.05,
          "tier": "A",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 30.02
+          "edps": 29.97
          }
         },
         {
@@ -4156,12 +4171,29 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 30.23,
+         "edps": 30.48,
          "tier": "A",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 26.43
+          "edps": 26.59
+         }
+        },
+        {
+         "nombre": "Regigigas oscuro",
+         "icono": "pm486",
+         "rapido": "Poder Oculto (Tierra)",
+         "cargado": "Agarrón",
+         "tipo": "normal",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 30.18,
+         "tier": "A",
+         "sin_legado": {
+          "rapido": "Poder Oculto (Tierra)",
+          "cargado": "Gigaimpacto",
+          "edps": 24.45
          }
         },
         {
@@ -4173,7 +4205,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 29.9,
+         "edps": 29.97,
          "tier": "A"
         },
         {
@@ -4185,19 +4217,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 28.88,
-         "tier": "B"
-        },
-        {
-         "nombre": "Excadrill oscuro",
-         "icono": "pm530",
-         "rapido": "Bofetón Lodo",
-         "cargado": "Arenas Ardientes",
-         "tipo": "ground",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 28.7,
+         "edps": 29.06,
          "tier": "B"
         },
         {
@@ -4209,25 +4229,25 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 28.52,
+         "edps": 28.81,
          "tier": "B",
          "sin_legado": {
           "rapido": "Psicocorte",
           "cargado": "Premonición+",
-          "edps": 27.17
+          "edps": 27.6
          }
         },
         {
-         "nombre": "Mamoswine oscuro",
-         "icono": "pm473",
+         "nombre": "Excadrill oscuro",
+         "icono": "pm530",
          "rapido": "Bofetón Lodo",
-         "cargado": "Fuerza Equina",
+         "cargado": "Arenas Ardientes",
          "tipo": "ground",
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 27.67,
-         "tier": "C"
+         "edps": 28.21,
+         "tier": "B"
         },
         {
          "nombre": "Mega-Mewtwo X",
@@ -4238,32 +4258,31 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": true,
-         "edps": 27.66,
-         "tier": "C",
+         "edps": 28.01,
+         "tier": "B",
          "sin_legado": {
           "rapido": "Confusión",
           "cargado": "Psíquico",
-          "edps": 25.67
+          "edps": 25.98
          }
         },
         {
-         "nombre": "Eternatus",
-         "icono": "pm890",
-         "rapido": "Puya Nociva",
-         "cargado": "Cañón Dinamax",
-         "tipo": "dragon",
-         "legado": true,
+         "nombre": "Mega-Swampert",
+         "icono": "pm260.fMEGA",
+         "rapido": "Disparo Lodo",
+         "cargado": "Terremoto",
+         "tipo": "ground",
+         "legado": false,
          "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 27.57,
-         "tier": "C",
-         "sin_legado": null
+         "cargado_legado": false,
+         "edps": 27.71,
+         "tier": "B"
         }
        ],
        "hub": "https://db.pokemongohub.net/es/pokemon/310-Mega/counters",
        "jugadores": {
         "50": [
-         2,
+         1,
          2
         ],
         "40": [
@@ -4277,240 +4296,6 @@
     }
    ],
    "titulo": "Twilight Wishes (Deoxys)"
-  },
-  {
-   "tipo": "normal",
-   "titulo_en": "Clefable Super Mega Raid Day",
-   "inicio": "2026-11-28T14:00:00+01:00",
-   "fin": "2026-11-28T17:00:00+01:00",
-   "niveles": [
-    {
-     "nivel": "Mega",
-     "nivel_en": "Super Mega Raids",
-     "nota_en": "Mega Clefable makes its Pokémon GO debut. Clefable caught from Super Mega Raids will have Mega Level 1 unlocked, with an increased chance of encountering a Shiny one.",
-     "jefes": [
-      {
-       "nombre": "Mega-Clefable",
-       "nombre_en": "Mega Clefable",
-       "icono": "pm36.fMEGA",
-       "oscuro": false,
-       "tipos": [
-        "fairy",
-        "flying"
-       ],
-       "pc": [
-        1322,
-        1392
-       ],
-       "pc_clima": [
-        1653,
-        1741
-       ],
-       "clima": [
-        "Nublado",
-        "Viento"
-       ],
-       "variocolor": true,
-       "debil": [
-        {
-         "tipo": "poison",
-         "x": 1.6
-        },
-        {
-         "tipo": "rock",
-         "x": 1.6
-        },
-        {
-         "tipo": "steel",
-         "x": 1.6
-        },
-        {
-         "tipo": "electric",
-         "x": 1.6
-        },
-        {
-         "tipo": "ice",
-         "x": 1.6
-        }
-       ],
-       "counters": [
-        {
-         "nombre": "Zacian Espada Suprema",
-         "icono": "pm888.fCROWNED_SWORD",
-         "rapido": "Garra Metal",
-         "cargado": "Tajo Supremo",
-         "tipo": "steel",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 36.97,
-         "tier": "SS"
-        },
-        {
-         "nombre": "Necrozma Melena Crepuscular",
-         "icono": "pm800.fDUSK_MANE",
-         "rapido": "Garra Metal",
-         "cargado": "Meteoimpacto",
-         "tipo": "steel",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 36.47,
-         "tier": "SS"
-        },
-        {
-         "nombre": "Zamazenta Escudo Supremo",
-         "icono": "pm889.fCROWNED_SHIELD",
-         "rapido": "Garra Metal",
-         "cargado": "Embate Supremo",
-         "tipo": "steel",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 35.76,
-         "tier": "SS"
-        },
-        {
-         "nombre": "Metagross oscuro",
-         "icono": "pm376",
-         "rapido": "Puño Bala",
-         "cargado": "Puño Meteoro",
-         "tipo": "steel",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 31.27,
-         "tier": "S",
-         "sin_legado": {
-          "rapido": "Puño Bala",
-          "cargado": "Foco Resplandor",
-          "edps": 23.87
-         }
-        },
-        {
-         "nombre": "Mega-Metagross",
-         "icono": "pm376.fMEGA",
-         "rapido": "Puño Bala",
-         "cargado": "Puño Meteoro",
-         "tipo": "steel",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 30.41,
-         "tier": "S",
-         "sin_legado": {
-          "rapido": "Puño Bala",
-          "cargado": "Foco Resplandor",
-          "edps": 23.3
-         }
-        },
-        {
-         "nombre": "Kyurem Blanco",
-         "icono": "pm646.fWHITE",
-         "rapido": "Colmillo Hielo",
-         "cargado": "Llama Gélida",
-         "tipo": "ice",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 29.42,
-         "tier": "A"
-        },
-        {
-         "nombre": "Thundurus oscuro (Forma Tótem)",
-         "icono": "pm642.fTHERIAN",
-         "rapido": "Voltiocambio",
-         "cargado": "Electormenta",
-         "tipo": "electric",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 29.2,
-         "tier": "A",
-         "sin_legado": {
-          "rapido": "Voltiocambio",
-          "cargado": "Rayo",
-          "edps": 27.45
-         }
-        },
-        {
-         "nombre": "Mega-Lucario",
-         "icono": "pm448.fMEGA",
-         "rapido": "Puño Bala",
-         "cargado": "Puño Meteoro",
-         "tipo": "steel",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 29.05,
-         "tier": "A"
-        },
-        {
-         "nombre": "Mega-Raichu Y",
-         "icono": "pm26.fMEGA_Y",
-         "rapido": "Impactrueno",
-         "cargado": "Voltio Cruel",
-         "tipo": "electric",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 28.43,
-         "tier": "A"
-        },
-        {
-         "nombre": "Mega-Mewtwo Y",
-         "icono": "pm150.fMEGA_Y",
-         "rapido": "Psicocorte",
-         "cargado": "Rayo",
-         "tipo": "electric",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 27.5,
-         "tier": "B"
-        },
-        {
-         "nombre": "Zekrom oscuro",
-         "icono": "pm644",
-         "rapido": "Rayo Carga",
-         "cargado": "Voltio Cruel",
-         "tipo": "electric",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 27.35,
-         "tier": "B"
-        },
-        {
-         "nombre": "Zeraora",
-         "icono": "pm807",
-         "rapido": "Voltiocambio",
-         "cargado": "Puños Plasma",
-         "tipo": "electric",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 27.33,
-         "tier": "B"
-        }
-       ],
-       "hub": "https://db.pokemongohub.net/es/pokemon/36-Mega/counters",
-       "jugadores": {
-        "50": [
-         3,
-         5
-        ],
-        "40": [
-         4,
-         5
-        ]
-       }
-      }
-     ],
-     "nota": "Megaclefable debuta en Pokémon GO. Los Clefable capturados en Super Megaincursiones tendrán desbloqueado el Nivel Mega 1, con mayor probabilidad de encontrar uno variocolor."
-    }
-   ],
-   "titulo": "Día de Super Megaincursiones de Clefable"
   },
   {
    "tipo": "normal",
@@ -5621,6 +5406,23 @@
          }
         },
         {
+         "nombre": "Regigigas oscuro",
+         "icono": "pm486",
+         "rapido": "Poder Oculto (Planta)",
+         "cargado": "Agarrón",
+         "tipo": "normal",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 29.58,
+         "tier": "A",
+         "sin_legado": {
+          "rapido": "Poder Oculto (Planta)",
+          "cargado": "Gigaimpacto",
+          "edps": 23.74
+         }
+        },
+        {
          "nombre": "Zeraora",
          "icono": "pm807",
          "rapido": "Voltiocambio",
@@ -5667,18 +5469,6 @@
          "cargado_legado": false,
          "edps": 29.13,
          "tier": "A"
-        },
-        {
-         "nombre": "Raikou oscuro",
-         "icono": "pm243",
-         "rapido": "Impactrueno",
-         "cargado": "Voltio Cruel",
-         "tipo": "electric",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 28.84,
-         "tier": "B"
         }
        ],
        "hub": "https://db.pokemongohub.net/es/pokemon/771/counters",
@@ -6808,6 +6598,23 @@
          }
         },
         {
+         "nombre": "Regigigas oscuro",
+         "icono": "pm486",
+         "rapido": "Poder Oculto (Planta)",
+         "cargado": "Agarrón",
+         "tipo": "normal",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 29.58,
+         "tier": "A",
+         "sin_legado": {
+          "rapido": "Poder Oculto (Planta)",
+          "cargado": "Gigaimpacto",
+          "edps": 23.74
+         }
+        },
+        {
          "nombre": "Zeraora",
          "icono": "pm807",
          "rapido": "Voltiocambio",
@@ -6854,18 +6661,6 @@
          "cargado_legado": false,
          "edps": 29.13,
          "tier": "A"
-        },
-        {
-         "nombre": "Raikou oscuro",
-         "icono": "pm243",
-         "rapido": "Impactrueno",
-         "cargado": "Voltio Cruel",
-         "tipo": "electric",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 28.84,
-         "tier": "B"
         }
        ],
        "hub": "https://db.pokemongohub.net/es/pokemon/771/counters",
@@ -6932,12 +6727,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 68.92,
+         "edps": 70.66,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Cola Dragón",
           "cargado": "Pulso Dragón",
-          "edps": 46.07
+          "edps": 46.77
          }
         },
         {
@@ -6949,12 +6744,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 68.4,
+         "edps": 69.48,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Cola Dragón",
           "cargado": "Enfado",
-          "edps": 64.5
+          "edps": 65.54
          }
         },
         {
@@ -6966,7 +6761,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 63.42,
+         "edps": 65.85,
          "tier": "S"
         },
         {
@@ -6978,7 +6773,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 62.36,
+         "edps": 63.11,
          "tier": "S"
         },
         {
@@ -6990,8 +6785,25 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 57.92,
+         "edps": 59.39,
          "tier": "A"
+        },
+        {
+         "nombre": "Haxorus oscuro",
+         "icono": "pm612",
+         "rapido": "Cola Dragón",
+         "cargado": "Vasto Impacto",
+         "tipo": "dragon",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 58.17,
+         "tier": "A",
+         "sin_legado": {
+          "rapido": "Cola Dragón",
+          "cargado": "Garra Dragón",
+          "edps": 52.52
+         }
         },
         {
          "nombre": "Garchomp oscuro",
@@ -7002,8 +6814,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 56.29,
-         "tier": "B"
+         "edps": 57.81,
+         "tier": "A"
         },
         {
          "nombre": "Mega-Dragonite",
@@ -7014,19 +6826,19 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 55.99,
-         "tier": "B"
+         "edps": 57.44,
+         "tier": "A"
         },
         {
-         "nombre": "Mega-Gardevoir",
-         "icono": "pm282.fMEGA",
-         "rapido": "Encanto",
-         "cargado": "Brillo Mágico",
-         "tipo": "fairy",
+         "nombre": "Palkia oscuro",
+         "icono": "pm484",
+         "rapido": "Cola Dragón",
+         "cargado": "Cometa Draco",
+         "tipo": "dragon",
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 55.68,
+         "edps": 56.19,
          "tier": "B"
         },
         {
@@ -7038,25 +6850,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 55.02,
+         "edps": 56.04,
          "tier": "B"
-        },
-        {
-         "nombre": "Haxorus oscuro",
-         "icono": "pm612",
-         "rapido": "Cola Dragón",
-         "cargado": "Vasto Impacto",
-         "tipo": "dragon",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 54.9,
-         "tier": "B",
-         "sin_legado": {
-          "rapido": "Cola Dragón",
-          "cargado": "Garra Dragón",
-          "edps": 50.03
-         }
         },
         {
          "nombre": "Mega-Salamence",
@@ -7067,20 +6862,20 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 54.66,
+         "edps": 55.98,
          "tier": "B"
         },
         {
-         "nombre": "Palkia oscuro",
-         "icono": "pm484",
-         "rapido": "Cola Dragón",
-         "cargado": "Cometa Draco",
-         "tipo": "dragon",
+         "nombre": "Mega-Gardevoir",
+         "icono": "pm282.fMEGA",
+         "rapido": "Encanto",
+         "cargado": "Brillo Mágico",
+         "tipo": "fairy",
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 53.3,
-         "tier": "C"
+         "edps": 55.93,
+         "tier": "B"
         }
        ],
        "hub": "https://db.pokemongohub.net/es/pokemon/895/counters",
@@ -7157,7 +6952,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 26.82,
+         "edps": 26.84,
          "tier": "SS"
         },
         {
@@ -7169,12 +6964,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 26.33,
+         "edps": 26.03,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Corte Furia",
           "cargado": "Hoja Aguda",
-          "edps": 22.72
+          "edps": 22.52
          }
         },
         {
@@ -7186,29 +6981,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 25.29,
+         "edps": 25.12,
          "tier": "S",
          "sin_legado": {
           "rapido": "Rayo Carga",
           "cargado": "Voltio Cruel",
-          "edps": 24.62
-         }
-        },
-        {
-         "nombre": "Thundurus oscuro (Forma Tótem)",
-         "icono": "pm642.fTHERIAN",
-         "rapido": "Voltiocambio",
-         "cargado": "Electormenta",
-         "tipo": "electric",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 25.18,
-         "tier": "S",
-         "sin_legado": {
-          "rapido": "Voltiocambio",
-          "cargado": "Rayo",
-          "edps": 23.11
+          "edps": 24.5
          }
         },
         {
@@ -7220,12 +6998,29 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": false,
-         "edps": 25.16,
+         "edps": 25.11,
          "tier": "S",
          "sin_legado": {
           "rapido": "Garra Umbría",
           "cargado": "Bola Sombra",
-          "edps": 25.0
+          "edps": 24.96
+         }
+        },
+        {
+         "nombre": "Thundurus oscuro (Forma Tótem)",
+         "icono": "pm642.fTHERIAN",
+         "rapido": "Voltiocambio",
+         "cargado": "Electormenta",
+         "tipo": "electric",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 25.08,
+         "tier": "S",
+         "sin_legado": {
+          "rapido": "Voltiocambio",
+          "cargado": "Rayo",
+          "edps": 23.05
          }
         },
         {
@@ -7237,8 +7032,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 24.62,
-         "tier": "A"
+         "edps": 24.6,
+         "tier": "S"
         },
         {
          "nombre": "Darkrai oscuro",
@@ -7249,8 +7044,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 24.54,
-         "tier": "A"
+         "edps": 24.55,
+         "tier": "S"
         },
         {
          "nombre": "Regieleki",
@@ -7261,7 +7056,7 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 24.08,
+         "edps": 24.07,
          "tier": "A",
          "sin_legado": null
         },
@@ -7274,12 +7069,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 24.06,
+         "edps": 24.05,
          "tier": "A",
          "sin_legado": {
           "rapido": "Psicocorte",
           "cargado": "Rayo",
-          "edps": 21.65
+          "edps": 21.64
          }
         },
         {
@@ -7291,25 +7086,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 23.93,
-         "tier": "B"
-        },
-        {
-         "nombre": "Mega-Absol",
-         "icono": "pm359.fMEGA",
-         "rapido": "Alarido",
-         "cargado": "Giro Vil",
-         "tipo": "dark",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 23.82,
-         "tier": "B",
-         "sin_legado": {
-          "rapido": "Alarido",
-          "cargado": "Pulso Umbrío",
-          "edps": 20.35
-         }
+         "edps": 23.94,
+         "tier": "A"
         },
         {
          "nombre": "Mega-Chandelure",
@@ -7320,8 +7098,25 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 23.73,
-         "tier": "B"
+         "edps": 23.88,
+         "tier": "A"
+        },
+        {
+         "nombre": "Mega-Absol",
+         "icono": "pm359.fMEGA",
+         "rapido": "Alarido",
+         "cargado": "Giro Vil",
+         "tipo": "dark",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 23.83,
+         "tier": "A",
+         "sin_legado": {
+          "rapido": "Alarido",
+          "cargado": "Pulso Umbrío",
+          "edps": 20.38
+         }
         }
        ],
        "hub": "https://db.pokemongohub.net/es/pokemon/80-Mega/counters",
@@ -7957,6 +7752,23 @@
          "tier": "A"
         },
         {
+         "nombre": "Regigigas oscuro",
+         "icono": "pm486",
+         "rapido": "Poder Oculto (Tierra)",
+         "cargado": "Agarrón",
+         "tipo": "normal",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 76.04,
+         "tier": "A",
+         "sin_legado": {
+          "rapido": "Poder Oculto (Tierra)",
+          "cargado": "Gigaimpacto",
+          "edps": 60.97
+         }
+        },
+        {
          "nombre": "Greninja oscuro",
          "icono": "pm658",
          "rapido": "Shuriken de Agua",
@@ -8013,23 +7825,6 @@
          "cargado_legado": false,
          "edps": 74.31,
          "tier": "B"
-        },
-        {
-         "nombre": "Rhyperior oscuro",
-         "icono": "pm464",
-         "rapido": "Bofetón Lodo",
-         "cargado": "Romperrocas",
-         "tipo": "rock",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 73.93,
-         "tier": "B",
-         "sin_legado": {
-          "rapido": "Bofetón Lodo",
-          "cargado": "Terremoto",
-          "edps": 69.15
-         }
         }
        ],
        "hub": "https://db.pokemongohub.net/es/pokemon/725/counters",
@@ -8311,12 +8106,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 46.82,
+         "edps": 46.8,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 43.13
+          "edps": 43.11
          }
         },
         {
@@ -8328,12 +8123,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 44.33,
+         "edps": 44.32,
          "tier": "S",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 40.63
+          "edps": 40.6
          }
         },
         {
@@ -8345,12 +8140,29 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 42.89,
-         "tier": "S",
+         "edps": 42.91,
+         "tier": "A",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
           "edps": 42.16
+         }
+        },
+        {
+         "nombre": "Regigigas oscuro",
+         "icono": "pm486",
+         "rapido": "Poder Oculto (Tierra)",
+         "cargado": "Agarrón",
+         "tipo": "normal",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 42.5,
+         "tier": "A",
+         "sin_legado": {
+          "rapido": "Poder Oculto (Tierra)",
+          "cargado": "Gigaimpacto",
+          "edps": 34.28
          }
         },
         {
@@ -8362,7 +8174,7 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 41.49,
+         "edps": 41.46,
          "tier": "A",
          "sin_legado": {
           "rapido": "Disparo Lodo",
@@ -8391,12 +8203,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 39.94,
+         "edps": 39.97,
          "tier": "B",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 38.94
+          "edps": 38.93
          }
         },
         {
@@ -8408,7 +8220,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 39.77,
+         "edps": 39.7,
          "tier": "B"
         },
         {
@@ -8420,7 +8232,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 39.63,
+         "edps": 39.62,
          "tier": "B"
         },
         {
@@ -8432,7 +8244,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 38.55,
+         "edps": 38.5,
          "tier": "B"
         },
         {
@@ -8449,7 +8261,7 @@
          "sin_legado": {
           "rapido": "Psicocorte",
           "cargado": "Premonición+",
-          "edps": 37.56
+          "edps": 37.59
          }
         },
         {
@@ -8467,23 +8279,6 @@
           "rapido": "Confusión",
           "cargado": "Psíquico",
           "edps": 34.65
-         }
-        },
-        {
-         "nombre": "Groudon",
-         "icono": "pm383",
-         "rapido": "Disparo Lodo",
-         "cargado": "Filo del Abismo",
-         "tipo": "ground",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 36.5,
-         "tier": "C",
-         "sin_legado": {
-          "rapido": "Disparo Lodo",
-          "cargado": "Terremoto",
-          "edps": 33.46
          }
         }
        ],
@@ -8545,7 +8340,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 59.94,
+         "edps": 59.86,
          "tier": "SS"
         },
         {
@@ -8557,7 +8352,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 52.9,
+         "edps": 52.78,
          "tier": "S"
         },
         {
@@ -8569,7 +8364,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 49.21,
+         "edps": 49.19,
          "tier": "A"
         },
         {
@@ -8581,7 +8376,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 47.71,
+         "edps": 47.69,
          "tier": "A"
         },
         {
@@ -8593,8 +8388,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 46.12,
-         "tier": "A"
+         "edps": 45.79,
+         "tier": "B"
         },
         {
          "nombre": "Mega-Rayquaza",
@@ -8605,12 +8400,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 44.01,
+         "edps": 44.03,
          "tier": "B",
          "sin_legado": {
           "rapido": "Cola Dragón",
           "cargado": "Enfado",
-          "edps": 41.38
+          "edps": 41.35
          }
         },
         {
@@ -8622,8 +8417,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 43.33,
-         "tier": "B"
+         "edps": 43.03,
+         "tier": "C"
         },
         {
          "nombre": "Eternatus",
@@ -8634,8 +8429,8 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 42.35,
-         "tier": "B",
+         "edps": 42.41,
+         "tier": "C",
          "sin_legado": null
         },
         {
@@ -8647,8 +8442,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 42.23,
-         "tier": "B"
+         "edps": 42.16,
+         "tier": "C"
         },
         {
          "nombre": "Baxcalibur",
@@ -8659,8 +8454,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 41.82,
-         "tier": "B"
+         "edps": 41.64,
+         "tier": "C"
         },
         {
          "nombre": "Darmanitan (Modo Normal) de Galar",
@@ -8671,20 +8466,25 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 41.04,
-         "tier": "C"
+         "edps": 40.77,
+         "tier": "D"
         },
         {
-         "nombre": "Mamoswine",
-         "icono": "pm473",
-         "rapido": "Nieve Polvo",
-         "cargado": "Alud",
-         "tipo": "ice",
-         "legado": false,
+         "nombre": "Regigigas oscuro",
+         "icono": "pm486",
+         "rapido": "Poder Oculto (Hielo)",
+         "cargado": "Agarrón",
+         "tipo": "normal",
+         "legado": true,
          "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 40.29,
-         "tier": "C"
+         "cargado_legado": true,
+         "edps": 40.53,
+         "tier": "D",
+         "sin_legado": {
+          "rapido": "Poder Oculto (Hielo)",
+          "cargado": "Gigaimpacto",
+          "edps": 32.64
+         }
         }
        ],
        "hub": "https://db.pokemongohub.net/es/pokemon/445/counters",
@@ -8751,7 +8551,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 54.87,
+         "edps": 54.91,
          "tier": "SS"
         },
         {
@@ -8763,12 +8563,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 45.55,
+         "edps": 45.53,
          "tier": "S",
          "sin_legado": {
           "rapido": "Giro Fuego",
           "cargado": "Llama Embrujada+",
-          "edps": 44.46
+          "edps": 44.38
          }
         },
         {
@@ -8780,12 +8580,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 45.13,
+         "edps": 44.93,
          "tier": "S",
          "sin_legado": {
           "rapido": "Colmillo Ígneo",
           "cargado": "Sofoco",
-          "edps": 41.97
+          "edps": 41.79
          }
         },
         {
@@ -8797,12 +8597,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 44.59,
+         "edps": 44.42,
          "tier": "S",
          "sin_legado": {
           "rapido": "Giro Fuego",
           "cargado": "Sofoco",
-          "edps": 39.77
+          "edps": 39.6
          }
         },
         {
@@ -8814,12 +8614,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 44.2,
+         "edps": 44.17,
          "tier": "S",
          "sin_legado": {
           "rapido": "Giro Fuego",
           "cargado": "Sofoco",
-          "edps": 40.7
+          "edps": 40.67
          }
         },
         {
@@ -8831,8 +8631,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 43.82,
-         "tier": "A"
+         "edps": 43.78,
+         "tier": "S"
         },
         {
          "nombre": "Blacephalon",
@@ -8843,12 +8643,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 43.46,
+         "edps": 43.01,
          "tier": "A",
          "sin_legado": {
           "rapido": "Calcinación",
           "cargado": "Llama Embrujada",
-          "edps": 35.49
+          "edps": 35.19
          }
         },
         {
@@ -8860,7 +8660,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 42.8,
+         "edps": 42.77,
          "tier": "A"
         },
         {
@@ -8872,20 +8672,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 42.67,
+         "edps": 42.63,
          "tier": "A"
-        },
-        {
-         "nombre": "Rayquaza",
-         "icono": "pm384",
-         "rapido": "Tajo Aéreo",
-         "cargado": "Ascenso Draco",
-         "tipo": "flying",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 41.84,
-         "tier": "B"
         },
         {
          "nombre": "Toucannon oscuro",
@@ -8896,9 +8684,21 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 41.78,
-         "tier": "B",
+         "edps": 41.84,
+         "tier": "A",
          "sin_legado": null
+        },
+        {
+         "nombre": "Rayquaza",
+         "icono": "pm384",
+         "rapido": "Tajo Aéreo",
+         "cargado": "Ascenso Draco",
+         "tipo": "flying",
+         "legado": false,
+         "rapido_legado": false,
+         "cargado_legado": false,
+         "edps": 41.77,
+         "tier": "A"
         },
         {
          "nombre": "Mega-Chandelure",
@@ -8909,7 +8709,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 40.92,
+         "edps": 40.78,
          "tier": "B"
         }
        ],
@@ -8977,12 +8777,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 68.92,
+         "edps": 70.66,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Cola Dragón",
           "cargado": "Pulso Dragón",
-          "edps": 46.07
+          "edps": 46.77
          }
         },
         {
@@ -8994,12 +8794,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 68.4,
+         "edps": 69.48,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Cola Dragón",
           "cargado": "Enfado",
-          "edps": 64.5
+          "edps": 65.54
          }
         },
         {
@@ -9011,7 +8811,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 63.42,
+         "edps": 65.85,
          "tier": "S"
         },
         {
@@ -9023,7 +8823,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 62.36,
+         "edps": 63.11,
          "tier": "S"
         },
         {
@@ -9035,8 +8835,25 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 57.92,
+         "edps": 59.39,
          "tier": "A"
+        },
+        {
+         "nombre": "Haxorus oscuro",
+         "icono": "pm612",
+         "rapido": "Cola Dragón",
+         "cargado": "Vasto Impacto",
+         "tipo": "dragon",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 58.17,
+         "tier": "A",
+         "sin_legado": {
+          "rapido": "Cola Dragón",
+          "cargado": "Garra Dragón",
+          "edps": 52.52
+         }
         },
         {
          "nombre": "Garchomp oscuro",
@@ -9047,8 +8864,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 56.29,
-         "tier": "B"
+         "edps": 57.81,
+         "tier": "A"
         },
         {
          "nombre": "Mega-Dragonite",
@@ -9059,19 +8876,19 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 55.99,
-         "tier": "B"
+         "edps": 57.44,
+         "tier": "A"
         },
         {
-         "nombre": "Mega-Gardevoir",
-         "icono": "pm282.fMEGA",
-         "rapido": "Encanto",
-         "cargado": "Brillo Mágico",
-         "tipo": "fairy",
+         "nombre": "Palkia oscuro",
+         "icono": "pm484",
+         "rapido": "Cola Dragón",
+         "cargado": "Cometa Draco",
+         "tipo": "dragon",
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 55.68,
+         "edps": 56.19,
          "tier": "B"
         },
         {
@@ -9083,25 +8900,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 55.02,
+         "edps": 56.04,
          "tier": "B"
-        },
-        {
-         "nombre": "Haxorus oscuro",
-         "icono": "pm612",
-         "rapido": "Cola Dragón",
-         "cargado": "Vasto Impacto",
-         "tipo": "dragon",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 54.9,
-         "tier": "B",
-         "sin_legado": {
-          "rapido": "Cola Dragón",
-          "cargado": "Garra Dragón",
-          "edps": 50.03
-         }
         },
         {
          "nombre": "Mega-Salamence",
@@ -9112,20 +8912,20 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 54.66,
+         "edps": 55.98,
          "tier": "B"
         },
         {
-         "nombre": "Palkia oscuro",
-         "icono": "pm484",
-         "rapido": "Cola Dragón",
-         "cargado": "Cometa Draco",
-         "tipo": "dragon",
+         "nombre": "Mega-Gardevoir",
+         "icono": "pm282.fMEGA",
+         "rapido": "Encanto",
+         "cargado": "Brillo Mágico",
+         "tipo": "fairy",
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 53.3,
-         "tier": "C"
+         "edps": 55.93,
+         "tier": "B"
         }
        ],
        "hub": "https://db.pokemongohub.net/es/pokemon/895/counters",
@@ -9202,7 +9002,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 26.82,
+         "edps": 26.84,
          "tier": "SS"
         },
         {
@@ -9214,12 +9014,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 26.33,
+         "edps": 26.03,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Corte Furia",
           "cargado": "Hoja Aguda",
-          "edps": 22.72
+          "edps": 22.52
          }
         },
         {
@@ -9231,29 +9031,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 25.29,
+         "edps": 25.12,
          "tier": "S",
          "sin_legado": {
           "rapido": "Rayo Carga",
           "cargado": "Voltio Cruel",
-          "edps": 24.62
-         }
-        },
-        {
-         "nombre": "Thundurus oscuro (Forma Tótem)",
-         "icono": "pm642.fTHERIAN",
-         "rapido": "Voltiocambio",
-         "cargado": "Electormenta",
-         "tipo": "electric",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 25.18,
-         "tier": "S",
-         "sin_legado": {
-          "rapido": "Voltiocambio",
-          "cargado": "Rayo",
-          "edps": 23.11
+          "edps": 24.5
          }
         },
         {
@@ -9265,12 +9048,29 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": false,
-         "edps": 25.16,
+         "edps": 25.11,
          "tier": "S",
          "sin_legado": {
           "rapido": "Garra Umbría",
           "cargado": "Bola Sombra",
-          "edps": 25.0
+          "edps": 24.96
+         }
+        },
+        {
+         "nombre": "Thundurus oscuro (Forma Tótem)",
+         "icono": "pm642.fTHERIAN",
+         "rapido": "Voltiocambio",
+         "cargado": "Electormenta",
+         "tipo": "electric",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 25.08,
+         "tier": "S",
+         "sin_legado": {
+          "rapido": "Voltiocambio",
+          "cargado": "Rayo",
+          "edps": 23.05
          }
         },
         {
@@ -9282,8 +9082,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 24.62,
-         "tier": "A"
+         "edps": 24.6,
+         "tier": "S"
         },
         {
          "nombre": "Darkrai oscuro",
@@ -9294,8 +9094,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 24.54,
-         "tier": "A"
+         "edps": 24.55,
+         "tier": "S"
         },
         {
          "nombre": "Regieleki",
@@ -9306,7 +9106,7 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 24.08,
+         "edps": 24.07,
          "tier": "A",
          "sin_legado": null
         },
@@ -9319,12 +9119,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 24.06,
+         "edps": 24.05,
          "tier": "A",
          "sin_legado": {
           "rapido": "Psicocorte",
           "cargado": "Rayo",
-          "edps": 21.65
+          "edps": 21.64
          }
         },
         {
@@ -9336,25 +9136,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 23.93,
-         "tier": "B"
-        },
-        {
-         "nombre": "Mega-Absol",
-         "icono": "pm359.fMEGA",
-         "rapido": "Alarido",
-         "cargado": "Giro Vil",
-         "tipo": "dark",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 23.82,
-         "tier": "B",
-         "sin_legado": {
-          "rapido": "Alarido",
-          "cargado": "Pulso Umbrío",
-          "edps": 20.35
-         }
+         "edps": 23.94,
+         "tier": "A"
         },
         {
          "nombre": "Mega-Chandelure",
@@ -9365,8 +9148,25 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 23.73,
-         "tier": "B"
+         "edps": 23.88,
+         "tier": "A"
+        },
+        {
+         "nombre": "Mega-Absol",
+         "icono": "pm359.fMEGA",
+         "rapido": "Alarido",
+         "cargado": "Giro Vil",
+         "tipo": "dark",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 23.83,
+         "tier": "A",
+         "sin_legado": {
+          "rapido": "Alarido",
+          "cargado": "Pulso Umbrío",
+          "edps": 20.38
+         }
         }
        ],
        "hub": "https://db.pokemongohub.net/es/pokemon/80-Mega/counters",
@@ -9760,6 +9560,23 @@
          "tier": "A"
         },
         {
+         "nombre": "Regigigas oscuro",
+         "icono": "pm486",
+         "rapido": "Poder Oculto (Tierra)",
+         "cargado": "Agarrón",
+         "tipo": "normal",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 76.04,
+         "tier": "A",
+         "sin_legado": {
+          "rapido": "Poder Oculto (Tierra)",
+          "cargado": "Gigaimpacto",
+          "edps": 60.97
+         }
+        },
+        {
          "nombre": "Greninja oscuro",
          "icono": "pm658",
          "rapido": "Shuriken de Agua",
@@ -9816,23 +9633,6 @@
          "cargado_legado": false,
          "edps": 74.31,
          "tier": "B"
-        },
-        {
-         "nombre": "Rhyperior oscuro",
-         "icono": "pm464",
-         "rapido": "Bofetón Lodo",
-         "cargado": "Romperrocas",
-         "tipo": "rock",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 73.93,
-         "tier": "B",
-         "sin_legado": {
-          "rapido": "Bofetón Lodo",
-          "cargado": "Terremoto",
-          "edps": 69.15
-         }
         }
        ],
        "hub": "https://db.pokemongohub.net/es/pokemon/725/counters",
@@ -10114,12 +9914,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 46.82,
+         "edps": 46.8,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 43.13
+          "edps": 43.11
          }
         },
         {
@@ -10131,12 +9931,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 44.33,
+         "edps": 44.32,
          "tier": "S",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 40.63
+          "edps": 40.6
          }
         },
         {
@@ -10148,12 +9948,29 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 42.89,
-         "tier": "S",
+         "edps": 42.91,
+         "tier": "A",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
           "edps": 42.16
+         }
+        },
+        {
+         "nombre": "Regigigas oscuro",
+         "icono": "pm486",
+         "rapido": "Poder Oculto (Tierra)",
+         "cargado": "Agarrón",
+         "tipo": "normal",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 42.5,
+         "tier": "A",
+         "sin_legado": {
+          "rapido": "Poder Oculto (Tierra)",
+          "cargado": "Gigaimpacto",
+          "edps": 34.28
          }
         },
         {
@@ -10165,7 +9982,7 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 41.49,
+         "edps": 41.46,
          "tier": "A",
          "sin_legado": {
           "rapido": "Disparo Lodo",
@@ -10194,12 +10011,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 39.94,
+         "edps": 39.97,
          "tier": "B",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 38.94
+          "edps": 38.93
          }
         },
         {
@@ -10211,7 +10028,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 39.77,
+         "edps": 39.7,
          "tier": "B"
         },
         {
@@ -10223,7 +10040,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 39.63,
+         "edps": 39.62,
          "tier": "B"
         },
         {
@@ -10235,7 +10052,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 38.55,
+         "edps": 38.5,
          "tier": "B"
         },
         {
@@ -10252,7 +10069,7 @@
          "sin_legado": {
           "rapido": "Psicocorte",
           "cargado": "Premonición+",
-          "edps": 37.56
+          "edps": 37.59
          }
         },
         {
@@ -10270,23 +10087,6 @@
           "rapido": "Confusión",
           "cargado": "Psíquico",
           "edps": 34.65
-         }
-        },
-        {
-         "nombre": "Groudon",
-         "icono": "pm383",
-         "rapido": "Disparo Lodo",
-         "cargado": "Filo del Abismo",
-         "tipo": "ground",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 36.5,
-         "tier": "C",
-         "sin_legado": {
-          "rapido": "Disparo Lodo",
-          "cargado": "Terremoto",
-          "edps": 33.46
          }
         }
        ],
@@ -10348,7 +10148,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 59.94,
+         "edps": 59.86,
          "tier": "SS"
         },
         {
@@ -10360,7 +10160,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 52.9,
+         "edps": 52.78,
          "tier": "S"
         },
         {
@@ -10372,7 +10172,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 49.21,
+         "edps": 49.19,
          "tier": "A"
         },
         {
@@ -10384,7 +10184,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 47.71,
+         "edps": 47.69,
          "tier": "A"
         },
         {
@@ -10396,8 +10196,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 46.12,
-         "tier": "A"
+         "edps": 45.79,
+         "tier": "B"
         },
         {
          "nombre": "Mega-Rayquaza",
@@ -10408,12 +10208,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 44.01,
+         "edps": 44.03,
          "tier": "B",
          "sin_legado": {
           "rapido": "Cola Dragón",
           "cargado": "Enfado",
-          "edps": 41.38
+          "edps": 41.35
          }
         },
         {
@@ -10425,8 +10225,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 43.33,
-         "tier": "B"
+         "edps": 43.03,
+         "tier": "C"
         },
         {
          "nombre": "Eternatus",
@@ -10437,8 +10237,8 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 42.35,
-         "tier": "B",
+         "edps": 42.41,
+         "tier": "C",
          "sin_legado": null
         },
         {
@@ -10450,8 +10250,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 42.23,
-         "tier": "B"
+         "edps": 42.16,
+         "tier": "C"
         },
         {
          "nombre": "Baxcalibur",
@@ -10462,8 +10262,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 41.82,
-         "tier": "B"
+         "edps": 41.64,
+         "tier": "C"
         },
         {
          "nombre": "Darmanitan (Modo Normal) de Galar",
@@ -10474,20 +10274,25 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 41.04,
-         "tier": "C"
+         "edps": 40.77,
+         "tier": "D"
         },
         {
-         "nombre": "Mamoswine",
-         "icono": "pm473",
-         "rapido": "Nieve Polvo",
-         "cargado": "Alud",
-         "tipo": "ice",
-         "legado": false,
+         "nombre": "Regigigas oscuro",
+         "icono": "pm486",
+         "rapido": "Poder Oculto (Hielo)",
+         "cargado": "Agarrón",
+         "tipo": "normal",
+         "legado": true,
          "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 40.29,
-         "tier": "C"
+         "cargado_legado": true,
+         "edps": 40.53,
+         "tier": "D",
+         "sin_legado": {
+          "rapido": "Poder Oculto (Hielo)",
+          "cargado": "Gigaimpacto",
+          "edps": 32.64
+         }
         }
        ],
        "hub": "https://db.pokemongohub.net/es/pokemon/445/counters",
@@ -10554,7 +10359,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 54.87,
+         "edps": 54.91,
          "tier": "SS"
         },
         {
@@ -10566,12 +10371,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 45.55,
+         "edps": 45.53,
          "tier": "S",
          "sin_legado": {
           "rapido": "Giro Fuego",
           "cargado": "Llama Embrujada+",
-          "edps": 44.46
+          "edps": 44.38
          }
         },
         {
@@ -10583,12 +10388,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 45.13,
+         "edps": 44.93,
          "tier": "S",
          "sin_legado": {
           "rapido": "Colmillo Ígneo",
           "cargado": "Sofoco",
-          "edps": 41.97
+          "edps": 41.79
          }
         },
         {
@@ -10600,12 +10405,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 44.59,
+         "edps": 44.42,
          "tier": "S",
          "sin_legado": {
           "rapido": "Giro Fuego",
           "cargado": "Sofoco",
-          "edps": 39.77
+          "edps": 39.6
          }
         },
         {
@@ -10617,12 +10422,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 44.2,
+         "edps": 44.17,
          "tier": "S",
          "sin_legado": {
           "rapido": "Giro Fuego",
           "cargado": "Sofoco",
-          "edps": 40.7
+          "edps": 40.67
          }
         },
         {
@@ -10634,8 +10439,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 43.82,
-         "tier": "A"
+         "edps": 43.78,
+         "tier": "S"
         },
         {
          "nombre": "Blacephalon",
@@ -10646,12 +10451,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 43.46,
+         "edps": 43.01,
          "tier": "A",
          "sin_legado": {
           "rapido": "Calcinación",
           "cargado": "Llama Embrujada",
-          "edps": 35.49
+          "edps": 35.19
          }
         },
         {
@@ -10663,7 +10468,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 42.8,
+         "edps": 42.77,
          "tier": "A"
         },
         {
@@ -10675,20 +10480,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 42.67,
+         "edps": 42.63,
          "tier": "A"
-        },
-        {
-         "nombre": "Rayquaza",
-         "icono": "pm384",
-         "rapido": "Tajo Aéreo",
-         "cargado": "Ascenso Draco",
-         "tipo": "flying",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 41.84,
-         "tier": "B"
         },
         {
          "nombre": "Toucannon oscuro",
@@ -10699,9 +10492,21 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 41.78,
-         "tier": "B",
+         "edps": 41.84,
+         "tier": "A",
          "sin_legado": null
+        },
+        {
+         "nombre": "Rayquaza",
+         "icono": "pm384",
+         "rapido": "Tajo Aéreo",
+         "cargado": "Ascenso Draco",
+         "tipo": "flying",
+         "legado": false,
+         "rapido_legado": false,
+         "cargado_legado": false,
+         "edps": 41.77,
+         "tier": "A"
         },
         {
          "nombre": "Mega-Chandelure",
@@ -10712,7 +10517,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 40.92,
+         "edps": 40.78,
          "tier": "B"
         }
        ],
@@ -10793,12 +10598,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 30.93,
+         "edps": 31.3,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Cola Dragón",
           "cargado": "Pulso Dragón",
-          "edps": 20.62
+          "edps": 20.77
          }
         },
         {
@@ -10810,7 +10615,7 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 30.65,
+         "edps": 30.64,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Cola Dragón",
@@ -10827,7 +10632,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 28.14,
+         "edps": 28.12,
          "tier": "S"
         },
         {
@@ -10839,7 +10644,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 28.12,
+         "edps": 28.0,
          "tier": "S"
         },
         {
@@ -10851,31 +10656,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 27.12,
-         "tier": "S"
-        },
-        {
-         "nombre": "Kyurem Blanco",
-         "icono": "pm646.fWHITE",
-         "rapido": "Colmillo Hielo",
-         "cargado": "Llama Gélida",
-         "tipo": "ice",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 26.0,
-         "tier": "A"
-        },
-        {
-         "nombre": "Garchomp oscuro",
-         "icono": "pm445",
-         "rapido": "Cola Dragón",
-         "cargado": "Vasto Impacto",
-         "tipo": "dragon",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 25.93,
+         "edps": 27.08,
          "tier": "A"
         },
         {
@@ -10887,13 +10668,37 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": false,
-         "edps": 25.9,
+         "edps": 26.55,
          "tier": "A",
          "sin_legado": {
           "rapido": "Garra Umbría",
           "cargado": "Bola Sombra",
-          "edps": 24.54
+          "edps": 25.2
          }
+        },
+        {
+         "nombre": "Garchomp oscuro",
+         "icono": "pm445",
+         "rapido": "Cola Dragón",
+         "cargado": "Vasto Impacto",
+         "tipo": "dragon",
+         "legado": false,
+         "rapido_legado": false,
+         "cargado_legado": false,
+         "edps": 25.93,
+         "tier": "B"
+        },
+        {
+         "nombre": "Kyurem Blanco",
+         "icono": "pm646.fWHITE",
+         "rapido": "Colmillo Hielo",
+         "cargado": "Llama Gélida",
+         "tipo": "ice",
+         "legado": false,
+         "rapido_legado": false,
+         "cargado_legado": false,
+         "edps": 25.91,
+         "tier": "B"
         },
         {
          "nombre": "Mega-Dragonite",
@@ -10904,8 +10709,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 25.55,
-         "tier": "A"
+         "edps": 25.56,
+         "tier": "B"
         },
         {
          "nombre": "Haxorus oscuro",
@@ -10916,12 +10721,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 25.31,
-         "tier": "A",
+         "edps": 25.28,
+         "tier": "B",
          "sin_legado": {
           "rapido": "Cola Dragón",
           "cargado": "Garra Dragón",
-          "edps": 22.88
+          "edps": 22.9
          }
         },
         {
@@ -10933,25 +10738,25 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 24.9,
-         "tier": "B",
+         "edps": 24.87,
+         "tier": "C",
          "sin_legado": {
           "rapido": "Psicocorte",
           "cargado": "Rayo Hielo",
-          "edps": 22.12
+          "edps": 22.09
          }
         },
         {
-         "nombre": "Darkrai oscuro",
-         "icono": "pm491",
-         "rapido": "Alarido",
-         "cargado": "Juego Sucio",
-         "tipo": "dark",
+         "nombre": "Mega-Chandelure",
+         "icono": "pm609.fMEGA",
+         "rapido": "Infortunio",
+         "cargado": "Bola Sombra",
+         "tipo": "ghost",
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 24.88,
-         "tier": "B"
+         "edps": 24.58,
+         "tier": "C"
         }
        ],
        "hub": "https://db.pokemongohub.net/es/pokemon/380/counters",
@@ -11015,23 +10820,6 @@
        ],
        "counters": [
         {
-         "nombre": "Mega-Rayquaza",
-         "icono": "pm384.fMEGA",
-         "rapido": "Cola Dragón",
-         "cargado": "Vasto Impacto",
-         "tipo": "dragon",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 35.59,
-         "tier": "SS",
-         "sin_legado": {
-          "rapido": "Cola Dragón",
-          "cargado": "Enfado",
-          "edps": 33.32
-         }
-        },
-        {
          "nombre": "Eternatus",
          "icono": "pm890",
          "rapido": "Cola Dragón",
@@ -11040,12 +10828,29 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 35.18,
+         "edps": 35.97,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Cola Dragón",
           "cargado": "Pulso Dragón",
-          "edps": 23.26
+          "edps": 23.54
+         }
+        },
+        {
+         "nombre": "Mega-Rayquaza",
+         "icono": "pm384.fMEGA",
+         "rapido": "Cola Dragón",
+         "cargado": "Vasto Impacto",
+         "tipo": "dragon",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 35.74,
+         "tier": "SS",
+         "sin_legado": {
+          "rapido": "Cola Dragón",
+          "cargado": "Enfado",
+          "edps": 33.5
          }
         },
         {
@@ -11057,7 +10862,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 32.51,
+         "edps": 32.49,
          "tier": "S"
         },
         {
@@ -11069,7 +10874,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 32.15,
+         "edps": 32.14,
          "tier": "S"
         },
         {
@@ -11081,8 +10886,25 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 31.57,
+         "edps": 31.47,
          "tier": "S"
+        },
+        {
+         "nombre": "Mega-Gengar",
+         "icono": "pm94.fMEGA",
+         "rapido": "Lengüetazo",
+         "cargado": "Bola Sombra",
+         "tipo": "ghost",
+         "legado": true,
+         "rapido_legado": true,
+         "cargado_legado": false,
+         "edps": 29.94,
+         "tier": "A",
+         "sin_legado": {
+          "rapido": "Infortunio",
+          "cargado": "Bola Sombra",
+          "edps": 28.31
+         }
         },
         {
          "nombre": "Kyurem Blanco",
@@ -11093,7 +10915,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 29.72,
+         "edps": 29.66,
          "tier": "A"
         },
         {
@@ -11105,7 +10927,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 29.23,
+         "edps": 29.41,
          "tier": "A"
         },
         {
@@ -11117,47 +10939,25 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 29.09,
+         "edps": 29.27,
          "tier": "A",
          "sin_legado": {
           "rapido": "Cola Dragón",
           "cargado": "Garra Dragón",
-          "edps": 26.16
+          "edps": 26.33
          }
         },
         {
-         "nombre": "Mega-Gengar",
-         "icono": "pm94.fMEGA",
-         "rapido": "Lengüetazo",
-         "cargado": "Bola Sombra",
-         "tipo": "ghost",
-         "legado": true,
-         "rapido_legado": true,
-         "cargado_legado": false,
-         "edps": 28.91,
-         "tier": "A",
-         "sin_legado": {
-          "rapido": "Infortunio",
-          "cargado": "Bola Sombra",
-          "edps": 27.26
-         }
-        },
-        {
-         "nombre": "Mega-Mewtwo Y",
-         "icono": "pm150.fMEGA_Y",
-         "rapido": "Psicocorte",
-         "cargado": "Bola Sombra",
-         "tipo": "ghost",
-         "legado": true,
+         "nombre": "Salamence oscuro",
+         "icono": "pm373",
+         "rapido": "Cola Dragón",
+         "cargado": "Cometa Draco",
+         "tipo": "dragon",
+         "legado": false,
          "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 28.9,
-         "tier": "A",
-         "sin_legado": {
-          "rapido": "Psicocorte",
-          "cargado": "Rayo Hielo",
-          "edps": 25.67
-         }
+         "cargado_legado": false,
+         "edps": 29.11,
+         "tier": "A"
         },
         {
          "nombre": "Garchomp oscuro",
@@ -11168,24 +10968,24 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 28.86,
-         "tier": "A"
+         "edps": 28.85,
+         "tier": "B"
         },
         {
-         "nombre": "Salamence oscuro",
-         "icono": "pm373",
-         "rapido": "Cola Dragón",
-         "cargado": "Enfado",
-         "tipo": "dragon",
+         "nombre": "Mega-Mewtwo Y",
+         "icono": "pm150.fMEGA_Y",
+         "rapido": "Psicocorte",
+         "cargado": "Bola Sombra",
+         "tipo": "ghost",
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 28.7,
-         "tier": "A",
+         "edps": 28.83,
+         "tier": "B",
          "sin_legado": {
-          "rapido": "Cola Dragón",
-          "cargado": "Cometa Draco",
-          "edps": 28.67
+          "rapido": "Psicocorte",
+          "cargado": "Rayo Hielo",
+          "edps": 25.59
          }
         }
        ],
@@ -11247,12 +11047,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 49.45,
+         "edps": 49.21,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 45.37
+          "edps": 45.25
          }
         },
         {
@@ -11269,7 +11069,7 @@
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 44.38
+          "edps": 44.35
          }
         },
         {
@@ -11281,12 +11081,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 42.83,
+         "edps": 42.8,
          "tier": "A",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 39.53
+          "edps": 39.48
          }
         },
         {
@@ -11298,12 +11098,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 42.05,
+         "edps": 41.94,
          "tier": "A",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 40.45
+          "edps": 40.28
          }
         },
         {
@@ -11315,12 +11115,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 40.34,
+         "edps": 40.31,
          "tier": "B",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 35.16
+          "edps": 35.15
          }
         },
         {
@@ -11332,7 +11132,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 39.85,
+         "edps": 39.82,
          "tier": "B"
         },
         {
@@ -11344,7 +11144,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 39.23,
+         "edps": 38.93,
          "tier": "B"
         },
         {
@@ -11356,12 +11156,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 37.51,
+         "edps": 37.5,
          "tier": "C",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 34.45
+          "edps": 34.42
          }
         },
         {
@@ -11373,7 +11173,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 36.65,
+         "edps": 36.57,
          "tier": "C"
         },
         {
@@ -11385,7 +11185,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 36.17,
+         "edps": 36.27,
          "tier": "C"
         },
         {
@@ -11402,7 +11202,7 @@
          "sin_legado": {
           "rapido": "Psicocorte",
           "cargado": "Puño Dinámico+",
-          "edps": 27.95
+          "edps": 27.9
          }
         },
         {
@@ -11414,8 +11214,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 35.25,
-         "tier": "C"
+         "edps": 34.98,
+         "tier": "D"
         }
        ],
        "hub": "https://db.pokemongohub.net/es/pokemon/485/counters",
@@ -11476,12 +11276,12 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": false,
-         "edps": 34.44,
+         "edps": 34.4,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Psicocorte",
           "cargado": "Puño Dinámico+",
-          "edps": 30.18
+          "edps": 30.16
          }
         },
         {
@@ -11498,7 +11298,7 @@
          "sin_legado": {
           "rapido": "Contraataque",
           "cargado": "Esfera Aural",
-          "edps": 29.51
+          "edps": 29.47
          }
         },
         {
@@ -11510,7 +11310,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 32.3,
+         "edps": 32.15,
          "tier": "S"
         },
         {
@@ -11522,12 +11322,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 30.35,
+         "edps": 30.19,
          "tier": "A",
          "sin_legado": {
           "rapido": "Giro Fuego",
           "cargado": "Llama Embrujada+",
-          "edps": 29.83
+          "edps": 29.6
          }
         },
         {
@@ -11539,12 +11339,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 29.8,
+         "edps": 29.71,
          "tier": "A",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 27.31
+          "edps": 27.22
          }
         },
         {
@@ -11556,29 +11356,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 29.65,
-         "tier": "A",
+         "edps": 29.02,
+         "tier": "B",
          "sin_legado": {
           "rapido": "Calcinación",
           "cargado": "Llama Embrujada",
-          "edps": 24.19
-         }
-        },
-        {
-         "nombre": "Reshiram oscuro",
-         "icono": "pm643",
-         "rapido": "Colmillo Ígneo",
-         "cargado": "Llama Fusión",
-         "tipo": "fire",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 29.19,
-         "tier": "B",
-         "sin_legado": {
-          "rapido": "Colmillo Ígneo",
-          "cargado": "Sofoco",
-          "edps": 27.22
+          "edps": 23.73
          }
         },
         {
@@ -11590,14 +11373,14 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 28.98,
+         "edps": 28.9,
          "tier": "B"
         },
         {
-         "nombre": "Mega-Charizard Y",
-         "icono": "pm6.fMEGA_Y",
-         "rapido": "Giro Fuego",
-         "cargado": "Anillo Ígneo",
+         "nombre": "Reshiram oscuro",
+         "icono": "pm643",
+         "rapido": "Colmillo Ígneo",
+         "cargado": "Llama Fusión",
          "tipo": "fire",
          "legado": true,
          "rapido_legado": false,
@@ -11605,9 +11388,9 @@
          "edps": 28.89,
          "tier": "B",
          "sin_legado": {
-          "rapido": "Giro Fuego",
+          "rapido": "Colmillo Ígneo",
           "cargado": "Sofoco",
-          "edps": 26.33
+          "edps": 26.97
          }
         },
         {
@@ -11619,7 +11402,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 28.88,
+         "edps": 28.83,
          "tier": "B"
         },
         {
@@ -11631,12 +11414,29 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": false,
-         "edps": 28.66,
+         "edps": 28.59,
          "tier": "B",
          "sin_legado": {
           "rapido": "Psicocorte",
           "cargado": "Onda Certera",
-          "edps": 25.65
+          "edps": 25.57
+         }
+        },
+        {
+         "nombre": "Mega-Charizard Y",
+         "icono": "pm6.fMEGA_Y",
+         "rapido": "Giro Fuego",
+         "cargado": "Anillo Ígneo",
+         "tipo": "fire",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 28.46,
+         "tier": "B",
+         "sin_legado": {
+          "rapido": "Giro Fuego",
+          "cargado": "Sofoco",
+          "edps": 25.8
          }
         },
         {
@@ -11648,7 +11448,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 28.25,
+         "edps": 27.94,
          "tier": "B"
         }
        ],
@@ -11726,12 +11526,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 43.96,
+         "edps": 43.69,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Confusión",
           "cargado": "Premonición+",
-          "edps": 42.03
+          "edps": 41.75
          }
         },
         {
@@ -11743,12 +11543,12 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": true,
-         "edps": 42.5,
+         "edps": 42.34,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Confusión",
           "cargado": "Psíquico",
-          "edps": 39.49
+          "edps": 39.33
          }
         },
         {
@@ -11760,24 +11560,24 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 37.92,
+         "edps": 37.13,
          "tier": "S"
         },
         {
          "nombre": "Mewtwo oscuro",
          "icono": "pm150",
-         "rapido": "Confusión",
+         "rapido": "Psicocorte",
          "cargado": "Onda Mental",
          "tipo": "psychic",
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 37.28,
+         "edps": 36.72,
          "tier": "S",
          "sin_legado": {
           "rapido": "Confusión",
           "cargado": "Psíquico",
-          "edps": 34.7
+          "edps": 34.08
          }
         },
         {
@@ -11789,7 +11589,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 36.93,
+         "edps": 36.15,
          "tier": "S"
         },
         {
@@ -11801,19 +11601,19 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 36.3,
+         "edps": 35.89,
          "tier": "S"
         },
         {
-         "nombre": "Mega-Blaziken",
-         "icono": "pm257.fMEGA",
-         "rapido": "Contraataque",
-         "cargado": "Esfera Aural",
+         "nombre": "Mega-Gallade",
+         "icono": "pm475.fMEGA",
+         "rapido": "Confusión",
+         "cargado": "Espada Santa",
          "tipo": "fighting",
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 34.78,
+         "edps": 34.08,
          "tier": "A"
         },
         {
@@ -11825,25 +11625,13 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": false,
-         "edps": 34.64,
+         "edps": 33.72,
          "tier": "A",
          "sin_legado": {
           "rapido": "Contraataque",
           "cargado": "Esfera Aural",
-          "edps": 30.63
+          "edps": 29.63
          }
-        },
-        {
-         "nombre": "Mega-Gallade",
-         "icono": "pm475.fMEGA",
-         "rapido": "Confusión",
-         "cargado": "Espada Santa",
-         "tipo": "fighting",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 34.41,
-         "tier": "A"
         },
         {
          "nombre": "Kyogre Primigenio",
@@ -11854,13 +11642,25 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 33.91,
+         "edps": 33.6,
          "tier": "A",
          "sin_legado": {
           "rapido": "Cascada",
           "cargado": "Surf",
-          "edps": 31.99
+          "edps": 31.82
          }
+        },
+        {
+         "nombre": "Mega-Blaziken",
+         "icono": "pm257.fMEGA",
+         "rapido": "Contraataque",
+         "cargado": "Esfera Aural",
+         "tipo": "fighting",
+         "legado": false,
+         "rapido_legado": false,
+         "cargado_legado": false,
+         "edps": 33.55,
+         "tier": "A"
         },
         {
          "nombre": "Mega-Alakazam",
@@ -11871,12 +11671,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 33.7,
-         "tier": "A",
+         "edps": 33.03,
+         "tier": "B",
          "sin_legado": {
           "rapido": "Confusión",
           "cargado": "Premonición",
-          "edps": 30.9
+          "edps": 30.26
          }
         },
         {
@@ -11888,12 +11688,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 33.26,
+         "edps": 32.71,
          "tier": "B",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 30.59
+          "edps": 30.14
          }
         }
        ],
@@ -11967,7 +11767,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 60.17,
+         "edps": 59.95,
          "tier": "SS"
         },
         {
@@ -11979,7 +11779,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 45.17,
+         "edps": 45.03,
          "tier": "S"
         },
         {
@@ -11991,12 +11791,12 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": false,
-         "edps": 42.71,
+         "edps": 42.53,
          "tier": "A",
          "sin_legado": {
           "rapido": "Ataque Ala",
-          "cargado": "Pájaro Osado+",
-          "edps": 40.87
+          "cargado": "Vuelo",
+          "edps": 40.79
          }
         },
         {
@@ -12008,7 +11808,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 42.26,
+         "edps": 41.34,
          "tier": "A"
         },
         {
@@ -12020,12 +11820,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 41.96,
+         "edps": 41.14,
          "tier": "A",
          "sin_legado": {
           "rapido": "Picotazo",
           "cargado": "Pico Taladro",
-          "edps": 32.23
+          "edps": 31.71
          }
         },
         {
@@ -12037,7 +11837,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 40.15,
+         "edps": 39.73,
          "tier": "B"
         },
         {
@@ -12049,12 +11849,12 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": false,
-         "edps": 39.93,
+         "edps": 39.23,
          "tier": "B",
          "sin_legado": {
           "rapido": "Ataque Ala",
           "cargado": "Vuelo",
-          "edps": 38.41
+          "edps": 37.67
          }
         },
         {
@@ -12066,20 +11866,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 39.24,
+         "edps": 39.07,
          "tier": "B"
-        },
-        {
-         "nombre": "Mega-Salamence",
-         "icono": "pm373.fMEGA",
-         "rapido": "Colmillo Ígneo",
-         "cargado": "Vuelo",
-         "tipo": "flying",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 37.96,
-         "tier": "C"
         },
         {
          "nombre": "Mega-Mewtwo Y",
@@ -12090,13 +11878,25 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 37.95,
+         "edps": 37.76,
          "tier": "C",
          "sin_legado": {
           "rapido": "Psicocorte",
           "cargado": "Premonición+",
-          "edps": 36.9
+          "edps": 36.72
          }
+        },
+        {
+         "nombre": "Mega-Salamence",
+         "icono": "pm373.fMEGA",
+         "rapido": "Colmillo Ígneo",
+         "cargado": "Vuelo",
+         "tipo": "flying",
+         "legado": false,
+         "rapido_legado": false,
+         "cargado_legado": false,
+         "edps": 37.75,
+         "tier": "C"
         },
         {
          "nombre": "Mega-Pidgeot",
@@ -12107,25 +11907,30 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": false,
-         "edps": 37.85,
+         "edps": 37.34,
          "tier": "C",
          "sin_legado": {
           "rapido": "Tajo Aéreo",
           "cargado": "Pájaro Osado",
-          "edps": 35.38
+          "edps": 35.03
          }
         },
         {
-         "nombre": "Enamorus (Forma Avatar)",
-         "icono": "pm905.fINCARNATE",
-         "rapido": "Viento Feérico",
-         "cargado": "Vuelo",
+         "nombre": "Yveltal",
+         "icono": "pm717",
+         "rapido": "Tornado",
+         "cargado": "Ala Mortífera",
          "tipo": "flying",
-         "legado": false,
+         "legado": true,
          "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 37.47,
-         "tier": "C"
+         "cargado_legado": true,
+         "edps": 37.26,
+         "tier": "C",
+         "sin_legado": {
+          "rapido": "Tornado",
+          "cargado": "Vendaval",
+          "edps": 30.69
+         }
         }
        ],
        "hub": "https://db.pokemongohub.net/es/pokemon/640/counters",
@@ -12176,12 +11981,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 50.04,
+         "edps": 50.28,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 46.11
+          "edps": 46.32
          }
         },
         {
@@ -12193,12 +11998,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 46.46,
+         "edps": 46.23,
          "tier": "S",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 45.34
+          "edps": 45.09
          }
         },
         {
@@ -12210,29 +12015,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 44.36,
-         "tier": "A",
+         "edps": 44.57,
+         "tier": "S",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 40.68
-         }
-        },
-        {
-         "nombre": "Garchomp oscuro",
-         "icono": "pm445",
-         "rapido": "Disparo Lodo",
-         "cargado": "Tierra Viva",
-         "tipo": "ground",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 42.65,
-         "tier": "A",
-         "sin_legado": {
-          "rapido": "Disparo Lodo",
-          "cargado": "Terremoto",
-          "edps": 41.23
+          "edps": 40.75
          }
         },
         {
@@ -12244,8 +12032,25 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 42.6,
+         "edps": 43.2,
          "tier": "A"
+        },
+        {
+         "nombre": "Garchomp oscuro",
+         "icono": "pm445",
+         "rapido": "Disparo Lodo",
+         "cargado": "Tierra Viva",
+         "tipo": "ground",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 42.61,
+         "tier": "A",
+         "sin_legado": {
+          "rapido": "Disparo Lodo",
+          "cargado": "Terremoto",
+          "edps": 41.11
+         }
         },
         {
          "nombre": "Rhyperior oscuro",
@@ -12256,20 +12061,25 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 40.95,
+         "edps": 41.25,
          "tier": "B"
         },
         {
-         "nombre": "Mamoswine oscuro",
-         "icono": "pm473",
-         "rapido": "Bofetón Lodo",
-         "cargado": "Fuerza Equina",
-         "tipo": "ground",
-         "legado": false,
+         "nombre": "Regigigas oscuro",
+         "icono": "pm486",
+         "rapido": "Poder Oculto (Tierra)",
+         "cargado": "Agarrón",
+         "tipo": "normal",
+         "legado": true,
          "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 40.22,
-         "tier": "B"
+         "cargado_legado": true,
+         "edps": 40.52,
+         "tier": "B",
+         "sin_legado": {
+          "rapido": "Poder Oculto (Tierra)",
+          "cargado": "Gigaimpacto",
+          "edps": 32.89
+         }
         },
         {
          "nombre": "Landorus (Forma Tótem)",
@@ -12280,13 +12090,25 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 39.64,
+         "edps": 40.51,
          "tier": "B",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 34.74
+          "edps": 35.5
          }
+        },
+        {
+         "nombre": "Mamoswine oscuro",
+         "icono": "pm473",
+         "rapido": "Bofetón Lodo",
+         "cargado": "Fuerza Equina",
+         "tipo": "ground",
+         "legado": false,
+         "rapido_legado": false,
+         "cargado_legado": false,
+         "edps": 40.32,
+         "tier": "B"
         },
         {
          "nombre": "Landorus oscuro (Forma Avatar)",
@@ -12297,25 +12119,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 39.07,
+         "edps": 39.89,
          "tier": "B"
-        },
-        {
-         "nombre": "Groudon",
-         "icono": "pm383",
-         "rapido": "Disparo Lodo",
-         "cargado": "Filo del Abismo",
-         "tipo": "ground",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 38.8,
-         "tier": "B",
-         "sin_legado": {
-          "rapido": "Disparo Lodo",
-          "cargado": "Terremoto",
-          "edps": 35.36
-         }
         },
         {
          "nombre": "Mega-Mewtwo Y",
@@ -12326,25 +12131,30 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 38.4,
+         "edps": 39.5,
          "tier": "B",
          "sin_legado": {
           "rapido": "Confusión",
           "cargado": "Premonición+",
-          "edps": 36.11
+          "edps": 37.42
          }
         },
         {
-         "nombre": "Golurk oscuro",
-         "icono": "pm623",
-         "rapido": "Bofetón Lodo",
-         "cargado": "Tierra Viva",
+         "nombre": "Groudon",
+         "icono": "pm383",
+         "rapido": "Disparo Lodo",
+         "cargado": "Filo del Abismo",
          "tipo": "ground",
-         "legado": false,
+         "legado": true,
          "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 37.59,
-         "tier": "C"
+         "cargado_legado": true,
+         "edps": 38.82,
+         "tier": "C",
+         "sin_legado": {
+          "rapido": "Disparo Lodo",
+          "cargado": "Terremoto",
+          "edps": 35.43
+         }
         }
        ],
        "hub": "https://db.pokemongohub.net/es/pokemon/894/counters",
@@ -12403,12 +12213,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 68.92,
+         "edps": 70.66,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Cola Dragón",
           "cargado": "Pulso Dragón",
-          "edps": 46.07
+          "edps": 46.77
          }
         },
         {
@@ -12420,12 +12230,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 68.4,
+         "edps": 69.48,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Cola Dragón",
           "cargado": "Enfado",
-          "edps": 64.5
+          "edps": 65.54
          }
         },
         {
@@ -12437,7 +12247,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 63.42,
+         "edps": 65.85,
          "tier": "S"
         },
         {
@@ -12449,7 +12259,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 62.36,
+         "edps": 63.11,
          "tier": "S"
         },
         {
@@ -12461,8 +12271,25 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 57.92,
+         "edps": 59.39,
          "tier": "A"
+        },
+        {
+         "nombre": "Haxorus oscuro",
+         "icono": "pm612",
+         "rapido": "Cola Dragón",
+         "cargado": "Vasto Impacto",
+         "tipo": "dragon",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 58.17,
+         "tier": "A",
+         "sin_legado": {
+          "rapido": "Cola Dragón",
+          "cargado": "Garra Dragón",
+          "edps": 52.52
+         }
         },
         {
          "nombre": "Garchomp oscuro",
@@ -12473,8 +12300,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 56.29,
-         "tier": "B"
+         "edps": 57.81,
+         "tier": "A"
         },
         {
          "nombre": "Mega-Dragonite",
@@ -12485,19 +12312,19 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 55.99,
-         "tier": "B"
+         "edps": 57.44,
+         "tier": "A"
         },
         {
-         "nombre": "Mega-Gardevoir",
-         "icono": "pm282.fMEGA",
-         "rapido": "Encanto",
-         "cargado": "Brillo Mágico",
-         "tipo": "fairy",
+         "nombre": "Palkia oscuro",
+         "icono": "pm484",
+         "rapido": "Cola Dragón",
+         "cargado": "Cometa Draco",
+         "tipo": "dragon",
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 55.68,
+         "edps": 56.19,
          "tier": "B"
         },
         {
@@ -12509,25 +12336,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 55.02,
+         "edps": 56.04,
          "tier": "B"
-        },
-        {
-         "nombre": "Haxorus oscuro",
-         "icono": "pm612",
-         "rapido": "Cola Dragón",
-         "cargado": "Vasto Impacto",
-         "tipo": "dragon",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 54.9,
-         "tier": "B",
-         "sin_legado": {
-          "rapido": "Cola Dragón",
-          "cargado": "Garra Dragón",
-          "edps": 50.03
-         }
         },
         {
          "nombre": "Mega-Salamence",
@@ -12538,20 +12348,20 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 54.66,
+         "edps": 55.98,
          "tier": "B"
         },
         {
-         "nombre": "Palkia oscuro",
-         "icono": "pm484",
-         "rapido": "Cola Dragón",
-         "cargado": "Cometa Draco",
-         "tipo": "dragon",
+         "nombre": "Mega-Gardevoir",
+         "icono": "pm282.fMEGA",
+         "rapido": "Encanto",
+         "cargado": "Brillo Mágico",
+         "tipo": "fairy",
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 53.3,
-         "tier": "C"
+         "edps": 55.93,
+         "tier": "B"
         }
        ],
        "hub": "https://db.pokemongohub.net/es/pokemon/895/counters",
@@ -12624,12 +12434,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 41.48,
+         "edps": 41.19,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Psicocorte",
           "cargado": "Premonición+",
-          "edps": 39.1
+          "edps": 38.92
          }
         },
         {
@@ -12641,29 +12451,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 39.79,
+         "edps": 39.34,
          "tier": "S",
          "sin_legado": {
           "rapido": "Confusión",
           "cargado": "Psíquico",
-          "edps": 37.17
-         }
-        },
-        {
-         "nombre": "Mewtwo oscuro",
-         "icono": "pm150",
-         "rapido": "Psicocorte",
-         "cargado": "Onda Mental",
-         "tipo": "psychic",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 33.22,
-         "tier": "A",
-         "sin_legado": {
-          "rapido": "Confusión",
-          "cargado": "Psíquico",
-          "edps": 30.92
+          "edps": 36.8
          }
         },
         {
@@ -12675,12 +12468,29 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 33.09,
+         "edps": 32.72,
          "tier": "A",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 30.28
+          "edps": 29.88
+         }
+        },
+        {
+         "nombre": "Mewtwo oscuro",
+         "icono": "pm150",
+         "rapido": "Psicocorte",
+         "cargado": "Onda Mental",
+         "tipo": "psychic",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 32.4,
+         "tier": "A",
+         "sin_legado": {
+          "rapido": "Confusión",
+          "cargado": "Psíquico",
+          "edps": 30.31
          }
         },
         {
@@ -12692,7 +12502,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 32.33,
+         "edps": 31.8,
          "tier": "A"
         },
         {
@@ -12704,12 +12514,12 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": false,
-         "edps": 30.19,
-         "tier": "B",
+         "edps": 30.86,
+         "tier": "A",
          "sin_legado": {
           "rapido": "Garra Umbría",
           "cargado": "Bola Sombra",
-          "edps": 29.27
+          "edps": 30.0
          }
         },
         {
@@ -12721,12 +12531,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 29.71,
+         "edps": 29.36,
          "tier": "B",
          "sin_legado": {
           "rapido": "Confusión",
           "cargado": "Bola Sombra",
-          "edps": 27.56
+          "edps": 27.24
          }
         },
         {
@@ -12738,25 +12548,13 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 29.62,
+         "edps": 29.31,
          "tier": "B",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 28.38
+          "edps": 28.04
          }
-        },
-        {
-         "nombre": "Mega-Tyranitar",
-         "icono": "pm248.fMEGA",
-         "rapido": "Mordisco",
-         "cargado": "Giro Vil",
-         "tipo": "dark",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 29.24,
-         "tier": "B"
         },
         {
          "nombre": "Mewtwo",
@@ -12767,25 +12565,13 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 29.21,
+         "edps": 28.8,
          "tier": "B",
          "sin_legado": {
           "rapido": "Psicocorte",
           "cargado": "Psíquico",
-          "edps": 26.89
+          "edps": 26.51
          }
-        },
-        {
-         "nombre": "Mega-Latios",
-         "icono": "pm381.fMEGA",
-         "rapido": "Cabezazo Zen",
-         "cargado": "Psíquico",
-         "tipo": "psychic",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 28.79,
-         "tier": "B"
         },
         {
          "nombre": "Mega-Chandelure",
@@ -12796,7 +12582,31 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 28.56,
+         "edps": 28.55,
+         "tier": "B"
+        },
+        {
+         "nombre": "Mega-Latios",
+         "icono": "pm381.fMEGA",
+         "rapido": "Cabezazo Zen",
+         "cargado": "Psíquico",
+         "tipo": "psychic",
+         "legado": false,
+         "rapido_legado": false,
+         "cargado_legado": false,
+         "edps": 28.5,
+         "tier": "B"
+        },
+        {
+         "nombre": "Mega-Gallade",
+         "icono": "pm475.fMEGA",
+         "rapido": "Confusión",
+         "cargado": "Psíquico",
+         "tipo": "psychic",
+         "legado": false,
+         "rapido_legado": false,
+         "cargado_legado": false,
+         "edps": 27.96,
          "tier": "C"
         }
        ],
@@ -12886,12 +12696,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 30.93,
+         "edps": 31.3,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Cola Dragón",
           "cargado": "Pulso Dragón",
-          "edps": 20.62
+          "edps": 20.77
          }
         },
         {
@@ -12903,7 +12713,7 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 30.65,
+         "edps": 30.64,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Cola Dragón",
@@ -12920,7 +12730,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 28.14,
+         "edps": 28.12,
          "tier": "S"
         },
         {
@@ -12932,7 +12742,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 28.12,
+         "edps": 28.0,
          "tier": "S"
         },
         {
@@ -12944,31 +12754,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 27.12,
-         "tier": "S"
-        },
-        {
-         "nombre": "Kyurem Blanco",
-         "icono": "pm646.fWHITE",
-         "rapido": "Colmillo Hielo",
-         "cargado": "Llama Gélida",
-         "tipo": "ice",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 26.0,
-         "tier": "A"
-        },
-        {
-         "nombre": "Garchomp oscuro",
-         "icono": "pm445",
-         "rapido": "Cola Dragón",
-         "cargado": "Vasto Impacto",
-         "tipo": "dragon",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 25.93,
+         "edps": 27.08,
          "tier": "A"
         },
         {
@@ -12980,13 +12766,37 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": false,
-         "edps": 25.9,
+         "edps": 26.55,
          "tier": "A",
          "sin_legado": {
           "rapido": "Garra Umbría",
           "cargado": "Bola Sombra",
-          "edps": 24.54
+          "edps": 25.2
          }
+        },
+        {
+         "nombre": "Garchomp oscuro",
+         "icono": "pm445",
+         "rapido": "Cola Dragón",
+         "cargado": "Vasto Impacto",
+         "tipo": "dragon",
+         "legado": false,
+         "rapido_legado": false,
+         "cargado_legado": false,
+         "edps": 25.93,
+         "tier": "B"
+        },
+        {
+         "nombre": "Kyurem Blanco",
+         "icono": "pm646.fWHITE",
+         "rapido": "Colmillo Hielo",
+         "cargado": "Llama Gélida",
+         "tipo": "ice",
+         "legado": false,
+         "rapido_legado": false,
+         "cargado_legado": false,
+         "edps": 25.91,
+         "tier": "B"
         },
         {
          "nombre": "Mega-Dragonite",
@@ -12997,8 +12807,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 25.55,
-         "tier": "A"
+         "edps": 25.56,
+         "tier": "B"
         },
         {
          "nombre": "Haxorus oscuro",
@@ -13009,12 +12819,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 25.31,
-         "tier": "A",
+         "edps": 25.28,
+         "tier": "B",
          "sin_legado": {
           "rapido": "Cola Dragón",
           "cargado": "Garra Dragón",
-          "edps": 22.88
+          "edps": 22.9
          }
         },
         {
@@ -13026,25 +12836,25 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 24.9,
-         "tier": "B",
+         "edps": 24.87,
+         "tier": "C",
          "sin_legado": {
           "rapido": "Psicocorte",
           "cargado": "Rayo Hielo",
-          "edps": 22.12
+          "edps": 22.09
          }
         },
         {
-         "nombre": "Darkrai oscuro",
-         "icono": "pm491",
-         "rapido": "Alarido",
-         "cargado": "Juego Sucio",
-         "tipo": "dark",
+         "nombre": "Mega-Chandelure",
+         "icono": "pm609.fMEGA",
+         "rapido": "Infortunio",
+         "cargado": "Bola Sombra",
+         "tipo": "ghost",
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 24.88,
-         "tier": "B"
+         "edps": 24.58,
+         "tier": "C"
         }
        ],
        "hub": "https://db.pokemongohub.net/es/pokemon/380/counters",
@@ -13108,23 +12918,6 @@
        ],
        "counters": [
         {
-         "nombre": "Mega-Rayquaza",
-         "icono": "pm384.fMEGA",
-         "rapido": "Cola Dragón",
-         "cargado": "Vasto Impacto",
-         "tipo": "dragon",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 35.59,
-         "tier": "SS",
-         "sin_legado": {
-          "rapido": "Cola Dragón",
-          "cargado": "Enfado",
-          "edps": 33.32
-         }
-        },
-        {
          "nombre": "Eternatus",
          "icono": "pm890",
          "rapido": "Cola Dragón",
@@ -13133,12 +12926,29 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 35.18,
+         "edps": 35.97,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Cola Dragón",
           "cargado": "Pulso Dragón",
-          "edps": 23.26
+          "edps": 23.54
+         }
+        },
+        {
+         "nombre": "Mega-Rayquaza",
+         "icono": "pm384.fMEGA",
+         "rapido": "Cola Dragón",
+         "cargado": "Vasto Impacto",
+         "tipo": "dragon",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 35.74,
+         "tier": "SS",
+         "sin_legado": {
+          "rapido": "Cola Dragón",
+          "cargado": "Enfado",
+          "edps": 33.5
          }
         },
         {
@@ -13150,7 +12960,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 32.51,
+         "edps": 32.49,
          "tier": "S"
         },
         {
@@ -13162,7 +12972,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 32.15,
+         "edps": 32.14,
          "tier": "S"
         },
         {
@@ -13174,8 +12984,25 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 31.57,
+         "edps": 31.47,
          "tier": "S"
+        },
+        {
+         "nombre": "Mega-Gengar",
+         "icono": "pm94.fMEGA",
+         "rapido": "Lengüetazo",
+         "cargado": "Bola Sombra",
+         "tipo": "ghost",
+         "legado": true,
+         "rapido_legado": true,
+         "cargado_legado": false,
+         "edps": 29.94,
+         "tier": "A",
+         "sin_legado": {
+          "rapido": "Infortunio",
+          "cargado": "Bola Sombra",
+          "edps": 28.31
+         }
         },
         {
          "nombre": "Kyurem Blanco",
@@ -13186,7 +13013,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 29.72,
+         "edps": 29.66,
          "tier": "A"
         },
         {
@@ -13198,7 +13025,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 29.23,
+         "edps": 29.41,
          "tier": "A"
         },
         {
@@ -13210,47 +13037,25 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 29.09,
+         "edps": 29.27,
          "tier": "A",
          "sin_legado": {
           "rapido": "Cola Dragón",
           "cargado": "Garra Dragón",
-          "edps": 26.16
+          "edps": 26.33
          }
         },
         {
-         "nombre": "Mega-Gengar",
-         "icono": "pm94.fMEGA",
-         "rapido": "Lengüetazo",
-         "cargado": "Bola Sombra",
-         "tipo": "ghost",
-         "legado": true,
-         "rapido_legado": true,
-         "cargado_legado": false,
-         "edps": 28.91,
-         "tier": "A",
-         "sin_legado": {
-          "rapido": "Infortunio",
-          "cargado": "Bola Sombra",
-          "edps": 27.26
-         }
-        },
-        {
-         "nombre": "Mega-Mewtwo Y",
-         "icono": "pm150.fMEGA_Y",
-         "rapido": "Psicocorte",
-         "cargado": "Bola Sombra",
-         "tipo": "ghost",
-         "legado": true,
+         "nombre": "Salamence oscuro",
+         "icono": "pm373",
+         "rapido": "Cola Dragón",
+         "cargado": "Cometa Draco",
+         "tipo": "dragon",
+         "legado": false,
          "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 28.9,
-         "tier": "A",
-         "sin_legado": {
-          "rapido": "Psicocorte",
-          "cargado": "Rayo Hielo",
-          "edps": 25.67
-         }
+         "cargado_legado": false,
+         "edps": 29.11,
+         "tier": "A"
         },
         {
          "nombre": "Garchomp oscuro",
@@ -13261,24 +13066,24 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 28.86,
-         "tier": "A"
+         "edps": 28.85,
+         "tier": "B"
         },
         {
-         "nombre": "Salamence oscuro",
-         "icono": "pm373",
-         "rapido": "Cola Dragón",
-         "cargado": "Enfado",
-         "tipo": "dragon",
+         "nombre": "Mega-Mewtwo Y",
+         "icono": "pm150.fMEGA_Y",
+         "rapido": "Psicocorte",
+         "cargado": "Bola Sombra",
+         "tipo": "ghost",
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 28.7,
-         "tier": "A",
+         "edps": 28.83,
+         "tier": "B",
          "sin_legado": {
-          "rapido": "Cola Dragón",
-          "cargado": "Cometa Draco",
-          "edps": 28.67
+          "rapido": "Psicocorte",
+          "cargado": "Rayo Hielo",
+          "edps": 25.59
          }
         }
        ],
@@ -13340,12 +13145,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 49.45,
+         "edps": 49.21,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 45.37
+          "edps": 45.25
          }
         },
         {
@@ -13362,7 +13167,7 @@
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 44.38
+          "edps": 44.35
          }
         },
         {
@@ -13374,12 +13179,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 42.83,
+         "edps": 42.8,
          "tier": "A",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 39.53
+          "edps": 39.48
          }
         },
         {
@@ -13391,12 +13196,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 42.05,
+         "edps": 41.94,
          "tier": "A",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 40.45
+          "edps": 40.28
          }
         },
         {
@@ -13408,12 +13213,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 40.34,
+         "edps": 40.31,
          "tier": "B",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 35.16
+          "edps": 35.15
          }
         },
         {
@@ -13425,7 +13230,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 39.85,
+         "edps": 39.82,
          "tier": "B"
         },
         {
@@ -13437,7 +13242,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 39.23,
+         "edps": 38.93,
          "tier": "B"
         },
         {
@@ -13449,12 +13254,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 37.51,
+         "edps": 37.5,
          "tier": "C",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 34.45
+          "edps": 34.42
          }
         },
         {
@@ -13466,7 +13271,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 36.65,
+         "edps": 36.57,
          "tier": "C"
         },
         {
@@ -13478,7 +13283,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 36.17,
+         "edps": 36.27,
          "tier": "C"
         },
         {
@@ -13495,7 +13300,7 @@
          "sin_legado": {
           "rapido": "Psicocorte",
           "cargado": "Puño Dinámico+",
-          "edps": 27.95
+          "edps": 27.9
          }
         },
         {
@@ -13507,8 +13312,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 35.25,
-         "tier": "C"
+         "edps": 34.98,
+         "tier": "D"
         }
        ],
        "hub": "https://db.pokemongohub.net/es/pokemon/485/counters",
@@ -13569,12 +13374,12 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": false,
-         "edps": 34.44,
+         "edps": 34.4,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Psicocorte",
           "cargado": "Puño Dinámico+",
-          "edps": 30.18
+          "edps": 30.16
          }
         },
         {
@@ -13591,7 +13396,7 @@
          "sin_legado": {
           "rapido": "Contraataque",
           "cargado": "Esfera Aural",
-          "edps": 29.51
+          "edps": 29.47
          }
         },
         {
@@ -13603,7 +13408,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 32.3,
+         "edps": 32.15,
          "tier": "S"
         },
         {
@@ -13615,12 +13420,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 30.35,
+         "edps": 30.19,
          "tier": "A",
          "sin_legado": {
           "rapido": "Giro Fuego",
           "cargado": "Llama Embrujada+",
-          "edps": 29.83
+          "edps": 29.6
          }
         },
         {
@@ -13632,12 +13437,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 29.8,
+         "edps": 29.71,
          "tier": "A",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 27.31
+          "edps": 27.22
          }
         },
         {
@@ -13649,29 +13454,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 29.65,
-         "tier": "A",
+         "edps": 29.02,
+         "tier": "B",
          "sin_legado": {
           "rapido": "Calcinación",
           "cargado": "Llama Embrujada",
-          "edps": 24.19
-         }
-        },
-        {
-         "nombre": "Reshiram oscuro",
-         "icono": "pm643",
-         "rapido": "Colmillo Ígneo",
-         "cargado": "Llama Fusión",
-         "tipo": "fire",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 29.19,
-         "tier": "B",
-         "sin_legado": {
-          "rapido": "Colmillo Ígneo",
-          "cargado": "Sofoco",
-          "edps": 27.22
+          "edps": 23.73
          }
         },
         {
@@ -13683,14 +13471,14 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 28.98,
+         "edps": 28.9,
          "tier": "B"
         },
         {
-         "nombre": "Mega-Charizard Y",
-         "icono": "pm6.fMEGA_Y",
-         "rapido": "Giro Fuego",
-         "cargado": "Anillo Ígneo",
+         "nombre": "Reshiram oscuro",
+         "icono": "pm643",
+         "rapido": "Colmillo Ígneo",
+         "cargado": "Llama Fusión",
          "tipo": "fire",
          "legado": true,
          "rapido_legado": false,
@@ -13698,9 +13486,9 @@
          "edps": 28.89,
          "tier": "B",
          "sin_legado": {
-          "rapido": "Giro Fuego",
+          "rapido": "Colmillo Ígneo",
           "cargado": "Sofoco",
-          "edps": 26.33
+          "edps": 26.97
          }
         },
         {
@@ -13712,7 +13500,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 28.88,
+         "edps": 28.83,
          "tier": "B"
         },
         {
@@ -13724,12 +13512,29 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": false,
-         "edps": 28.66,
+         "edps": 28.59,
          "tier": "B",
          "sin_legado": {
           "rapido": "Psicocorte",
           "cargado": "Onda Certera",
-          "edps": 25.65
+          "edps": 25.57
+         }
+        },
+        {
+         "nombre": "Mega-Charizard Y",
+         "icono": "pm6.fMEGA_Y",
+         "rapido": "Giro Fuego",
+         "cargado": "Anillo Ígneo",
+         "tipo": "fire",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 28.46,
+         "tier": "B",
+         "sin_legado": {
+          "rapido": "Giro Fuego",
+          "cargado": "Sofoco",
+          "edps": 25.8
          }
         },
         {
@@ -13741,7 +13546,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 28.25,
+         "edps": 27.94,
          "tier": "B"
         }
        ],
@@ -13819,12 +13624,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 43.96,
+         "edps": 43.69,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Confusión",
           "cargado": "Premonición+",
-          "edps": 42.03
+          "edps": 41.75
          }
         },
         {
@@ -13836,12 +13641,12 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": true,
-         "edps": 42.5,
+         "edps": 42.34,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Confusión",
           "cargado": "Psíquico",
-          "edps": 39.49
+          "edps": 39.33
          }
         },
         {
@@ -13853,24 +13658,24 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 37.92,
+         "edps": 37.13,
          "tier": "S"
         },
         {
          "nombre": "Mewtwo oscuro",
          "icono": "pm150",
-         "rapido": "Confusión",
+         "rapido": "Psicocorte",
          "cargado": "Onda Mental",
          "tipo": "psychic",
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 37.28,
+         "edps": 36.72,
          "tier": "S",
          "sin_legado": {
           "rapido": "Confusión",
           "cargado": "Psíquico",
-          "edps": 34.7
+          "edps": 34.08
          }
         },
         {
@@ -13882,7 +13687,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 36.93,
+         "edps": 36.15,
          "tier": "S"
         },
         {
@@ -13894,19 +13699,19 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 36.3,
+         "edps": 35.89,
          "tier": "S"
         },
         {
-         "nombre": "Mega-Blaziken",
-         "icono": "pm257.fMEGA",
-         "rapido": "Contraataque",
-         "cargado": "Esfera Aural",
+         "nombre": "Mega-Gallade",
+         "icono": "pm475.fMEGA",
+         "rapido": "Confusión",
+         "cargado": "Espada Santa",
          "tipo": "fighting",
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 34.78,
+         "edps": 34.08,
          "tier": "A"
         },
         {
@@ -13918,25 +13723,13 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": false,
-         "edps": 34.64,
+         "edps": 33.72,
          "tier": "A",
          "sin_legado": {
           "rapido": "Contraataque",
           "cargado": "Esfera Aural",
-          "edps": 30.63
+          "edps": 29.63
          }
-        },
-        {
-         "nombre": "Mega-Gallade",
-         "icono": "pm475.fMEGA",
-         "rapido": "Confusión",
-         "cargado": "Espada Santa",
-         "tipo": "fighting",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 34.41,
-         "tier": "A"
         },
         {
          "nombre": "Kyogre Primigenio",
@@ -13947,13 +13740,25 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 33.91,
+         "edps": 33.6,
          "tier": "A",
          "sin_legado": {
           "rapido": "Cascada",
           "cargado": "Surf",
-          "edps": 31.99
+          "edps": 31.82
          }
+        },
+        {
+         "nombre": "Mega-Blaziken",
+         "icono": "pm257.fMEGA",
+         "rapido": "Contraataque",
+         "cargado": "Esfera Aural",
+         "tipo": "fighting",
+         "legado": false,
+         "rapido_legado": false,
+         "cargado_legado": false,
+         "edps": 33.55,
+         "tier": "A"
         },
         {
          "nombre": "Mega-Alakazam",
@@ -13964,12 +13769,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 33.7,
-         "tier": "A",
+         "edps": 33.03,
+         "tier": "B",
          "sin_legado": {
           "rapido": "Confusión",
           "cargado": "Premonición",
-          "edps": 30.9
+          "edps": 30.26
          }
         },
         {
@@ -13981,12 +13786,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 33.26,
+         "edps": 32.71,
          "tier": "B",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 30.59
+          "edps": 30.14
          }
         }
        ],
@@ -14060,7 +13865,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 60.17,
+         "edps": 59.95,
          "tier": "SS"
         },
         {
@@ -14072,7 +13877,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 45.17,
+         "edps": 45.03,
          "tier": "S"
         },
         {
@@ -14084,12 +13889,12 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": false,
-         "edps": 42.71,
+         "edps": 42.53,
          "tier": "A",
          "sin_legado": {
           "rapido": "Ataque Ala",
-          "cargado": "Pájaro Osado+",
-          "edps": 40.87
+          "cargado": "Vuelo",
+          "edps": 40.79
          }
         },
         {
@@ -14101,7 +13906,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 42.26,
+         "edps": 41.34,
          "tier": "A"
         },
         {
@@ -14113,12 +13918,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 41.96,
+         "edps": 41.14,
          "tier": "A",
          "sin_legado": {
           "rapido": "Picotazo",
           "cargado": "Pico Taladro",
-          "edps": 32.23
+          "edps": 31.71
          }
         },
         {
@@ -14130,7 +13935,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 40.15,
+         "edps": 39.73,
          "tier": "B"
         },
         {
@@ -14142,12 +13947,12 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": false,
-         "edps": 39.93,
+         "edps": 39.23,
          "tier": "B",
          "sin_legado": {
           "rapido": "Ataque Ala",
           "cargado": "Vuelo",
-          "edps": 38.41
+          "edps": 37.67
          }
         },
         {
@@ -14159,20 +13964,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 39.24,
+         "edps": 39.07,
          "tier": "B"
-        },
-        {
-         "nombre": "Mega-Salamence",
-         "icono": "pm373.fMEGA",
-         "rapido": "Colmillo Ígneo",
-         "cargado": "Vuelo",
-         "tipo": "flying",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 37.96,
-         "tier": "C"
         },
         {
          "nombre": "Mega-Mewtwo Y",
@@ -14183,13 +13976,25 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 37.95,
+         "edps": 37.76,
          "tier": "C",
          "sin_legado": {
           "rapido": "Psicocorte",
           "cargado": "Premonición+",
-          "edps": 36.9
+          "edps": 36.72
          }
+        },
+        {
+         "nombre": "Mega-Salamence",
+         "icono": "pm373.fMEGA",
+         "rapido": "Colmillo Ígneo",
+         "cargado": "Vuelo",
+         "tipo": "flying",
+         "legado": false,
+         "rapido_legado": false,
+         "cargado_legado": false,
+         "edps": 37.75,
+         "tier": "C"
         },
         {
          "nombre": "Mega-Pidgeot",
@@ -14200,25 +14005,30 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": false,
-         "edps": 37.85,
+         "edps": 37.34,
          "tier": "C",
          "sin_legado": {
           "rapido": "Tajo Aéreo",
           "cargado": "Pájaro Osado",
-          "edps": 35.38
+          "edps": 35.03
          }
         },
         {
-         "nombre": "Enamorus (Forma Avatar)",
-         "icono": "pm905.fINCARNATE",
-         "rapido": "Viento Feérico",
-         "cargado": "Vuelo",
+         "nombre": "Yveltal",
+         "icono": "pm717",
+         "rapido": "Tornado",
+         "cargado": "Ala Mortífera",
          "tipo": "flying",
-         "legado": false,
+         "legado": true,
          "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 37.47,
-         "tier": "C"
+         "cargado_legado": true,
+         "edps": 37.26,
+         "tier": "C",
+         "sin_legado": {
+          "rapido": "Tornado",
+          "cargado": "Vendaval",
+          "edps": 30.69
+         }
         }
        ],
        "hub": "https://db.pokemongohub.net/es/pokemon/640/counters",
@@ -14269,12 +14079,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 50.04,
+         "edps": 50.28,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 46.11
+          "edps": 46.32
          }
         },
         {
@@ -14286,12 +14096,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 46.46,
+         "edps": 46.23,
          "tier": "S",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 45.34
+          "edps": 45.09
          }
         },
         {
@@ -14303,29 +14113,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 44.36,
-         "tier": "A",
+         "edps": 44.57,
+         "tier": "S",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 40.68
-         }
-        },
-        {
-         "nombre": "Garchomp oscuro",
-         "icono": "pm445",
-         "rapido": "Disparo Lodo",
-         "cargado": "Tierra Viva",
-         "tipo": "ground",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 42.65,
-         "tier": "A",
-         "sin_legado": {
-          "rapido": "Disparo Lodo",
-          "cargado": "Terremoto",
-          "edps": 41.23
+          "edps": 40.75
          }
         },
         {
@@ -14337,8 +14130,25 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 42.6,
+         "edps": 43.2,
          "tier": "A"
+        },
+        {
+         "nombre": "Garchomp oscuro",
+         "icono": "pm445",
+         "rapido": "Disparo Lodo",
+         "cargado": "Tierra Viva",
+         "tipo": "ground",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 42.61,
+         "tier": "A",
+         "sin_legado": {
+          "rapido": "Disparo Lodo",
+          "cargado": "Terremoto",
+          "edps": 41.11
+         }
         },
         {
          "nombre": "Rhyperior oscuro",
@@ -14349,20 +14159,25 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 40.95,
+         "edps": 41.25,
          "tier": "B"
         },
         {
-         "nombre": "Mamoswine oscuro",
-         "icono": "pm473",
-         "rapido": "Bofetón Lodo",
-         "cargado": "Fuerza Equina",
-         "tipo": "ground",
-         "legado": false,
+         "nombre": "Regigigas oscuro",
+         "icono": "pm486",
+         "rapido": "Poder Oculto (Tierra)",
+         "cargado": "Agarrón",
+         "tipo": "normal",
+         "legado": true,
          "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 40.22,
-         "tier": "B"
+         "cargado_legado": true,
+         "edps": 40.52,
+         "tier": "B",
+         "sin_legado": {
+          "rapido": "Poder Oculto (Tierra)",
+          "cargado": "Gigaimpacto",
+          "edps": 32.89
+         }
         },
         {
          "nombre": "Landorus (Forma Tótem)",
@@ -14373,13 +14188,25 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 39.64,
+         "edps": 40.51,
          "tier": "B",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 34.74
+          "edps": 35.5
          }
+        },
+        {
+         "nombre": "Mamoswine oscuro",
+         "icono": "pm473",
+         "rapido": "Bofetón Lodo",
+         "cargado": "Fuerza Equina",
+         "tipo": "ground",
+         "legado": false,
+         "rapido_legado": false,
+         "cargado_legado": false,
+         "edps": 40.32,
+         "tier": "B"
         },
         {
          "nombre": "Landorus oscuro (Forma Avatar)",
@@ -14390,25 +14217,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 39.07,
+         "edps": 39.89,
          "tier": "B"
-        },
-        {
-         "nombre": "Groudon",
-         "icono": "pm383",
-         "rapido": "Disparo Lodo",
-         "cargado": "Filo del Abismo",
-         "tipo": "ground",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 38.8,
-         "tier": "B",
-         "sin_legado": {
-          "rapido": "Disparo Lodo",
-          "cargado": "Terremoto",
-          "edps": 35.36
-         }
         },
         {
          "nombre": "Mega-Mewtwo Y",
@@ -14419,25 +14229,30 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 38.4,
+         "edps": 39.5,
          "tier": "B",
          "sin_legado": {
           "rapido": "Confusión",
           "cargado": "Premonición+",
-          "edps": 36.11
+          "edps": 37.42
          }
         },
         {
-         "nombre": "Golurk oscuro",
-         "icono": "pm623",
-         "rapido": "Bofetón Lodo",
-         "cargado": "Tierra Viva",
+         "nombre": "Groudon",
+         "icono": "pm383",
+         "rapido": "Disparo Lodo",
+         "cargado": "Filo del Abismo",
          "tipo": "ground",
-         "legado": false,
+         "legado": true,
          "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 37.59,
-         "tier": "C"
+         "cargado_legado": true,
+         "edps": 38.82,
+         "tier": "C",
+         "sin_legado": {
+          "rapido": "Disparo Lodo",
+          "cargado": "Terremoto",
+          "edps": 35.43
+         }
         }
        ],
        "hub": "https://db.pokemongohub.net/es/pokemon/894/counters",
@@ -14496,12 +14311,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 68.92,
+         "edps": 70.66,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Cola Dragón",
           "cargado": "Pulso Dragón",
-          "edps": 46.07
+          "edps": 46.77
          }
         },
         {
@@ -14513,12 +14328,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 68.4,
+         "edps": 69.48,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Cola Dragón",
           "cargado": "Enfado",
-          "edps": 64.5
+          "edps": 65.54
          }
         },
         {
@@ -14530,7 +14345,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 63.42,
+         "edps": 65.85,
          "tier": "S"
         },
         {
@@ -14542,7 +14357,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 62.36,
+         "edps": 63.11,
          "tier": "S"
         },
         {
@@ -14554,8 +14369,25 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 57.92,
+         "edps": 59.39,
          "tier": "A"
+        },
+        {
+         "nombre": "Haxorus oscuro",
+         "icono": "pm612",
+         "rapido": "Cola Dragón",
+         "cargado": "Vasto Impacto",
+         "tipo": "dragon",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 58.17,
+         "tier": "A",
+         "sin_legado": {
+          "rapido": "Cola Dragón",
+          "cargado": "Garra Dragón",
+          "edps": 52.52
+         }
         },
         {
          "nombre": "Garchomp oscuro",
@@ -14566,8 +14398,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 56.29,
-         "tier": "B"
+         "edps": 57.81,
+         "tier": "A"
         },
         {
          "nombre": "Mega-Dragonite",
@@ -14578,19 +14410,19 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 55.99,
-         "tier": "B"
+         "edps": 57.44,
+         "tier": "A"
         },
         {
-         "nombre": "Mega-Gardevoir",
-         "icono": "pm282.fMEGA",
-         "rapido": "Encanto",
-         "cargado": "Brillo Mágico",
-         "tipo": "fairy",
+         "nombre": "Palkia oscuro",
+         "icono": "pm484",
+         "rapido": "Cola Dragón",
+         "cargado": "Cometa Draco",
+         "tipo": "dragon",
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 55.68,
+         "edps": 56.19,
          "tier": "B"
         },
         {
@@ -14602,25 +14434,8 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 55.02,
+         "edps": 56.04,
          "tier": "B"
-        },
-        {
-         "nombre": "Haxorus oscuro",
-         "icono": "pm612",
-         "rapido": "Cola Dragón",
-         "cargado": "Vasto Impacto",
-         "tipo": "dragon",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 54.9,
-         "tier": "B",
-         "sin_legado": {
-          "rapido": "Cola Dragón",
-          "cargado": "Garra Dragón",
-          "edps": 50.03
-         }
         },
         {
          "nombre": "Mega-Salamence",
@@ -14631,20 +14446,20 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 54.66,
+         "edps": 55.98,
          "tier": "B"
         },
         {
-         "nombre": "Palkia oscuro",
-         "icono": "pm484",
-         "rapido": "Cola Dragón",
-         "cargado": "Cometa Draco",
-         "tipo": "dragon",
+         "nombre": "Mega-Gardevoir",
+         "icono": "pm282.fMEGA",
+         "rapido": "Encanto",
+         "cargado": "Brillo Mágico",
+         "tipo": "fairy",
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 53.3,
-         "tier": "C"
+         "edps": 55.93,
+         "tier": "B"
         }
        ],
        "hub": "https://db.pokemongohub.net/es/pokemon/895/counters",
@@ -14717,12 +14532,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 41.48,
+         "edps": 41.19,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Psicocorte",
           "cargado": "Premonición+",
-          "edps": 39.1
+          "edps": 38.92
          }
         },
         {
@@ -14734,29 +14549,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 39.79,
+         "edps": 39.34,
          "tier": "S",
          "sin_legado": {
           "rapido": "Confusión",
           "cargado": "Psíquico",
-          "edps": 37.17
-         }
-        },
-        {
-         "nombre": "Mewtwo oscuro",
-         "icono": "pm150",
-         "rapido": "Psicocorte",
-         "cargado": "Onda Mental",
-         "tipo": "psychic",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 33.22,
-         "tier": "A",
-         "sin_legado": {
-          "rapido": "Confusión",
-          "cargado": "Psíquico",
-          "edps": 30.92
+          "edps": 36.8
          }
         },
         {
@@ -14768,12 +14566,29 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 33.09,
+         "edps": 32.72,
          "tier": "A",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 30.28
+          "edps": 29.88
+         }
+        },
+        {
+         "nombre": "Mewtwo oscuro",
+         "icono": "pm150",
+         "rapido": "Psicocorte",
+         "cargado": "Onda Mental",
+         "tipo": "psychic",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 32.4,
+         "tier": "A",
+         "sin_legado": {
+          "rapido": "Confusión",
+          "cargado": "Psíquico",
+          "edps": 30.31
          }
         },
         {
@@ -14785,7 +14600,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 32.33,
+         "edps": 31.8,
          "tier": "A"
         },
         {
@@ -14797,12 +14612,12 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": false,
-         "edps": 30.19,
-         "tier": "B",
+         "edps": 30.86,
+         "tier": "A",
          "sin_legado": {
           "rapido": "Garra Umbría",
           "cargado": "Bola Sombra",
-          "edps": 29.27
+          "edps": 30.0
          }
         },
         {
@@ -14814,12 +14629,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 29.71,
+         "edps": 29.36,
          "tier": "B",
          "sin_legado": {
           "rapido": "Confusión",
           "cargado": "Bola Sombra",
-          "edps": 27.56
+          "edps": 27.24
          }
         },
         {
@@ -14831,25 +14646,13 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 29.62,
+         "edps": 29.31,
          "tier": "B",
          "sin_legado": {
           "rapido": "Disparo Lodo",
           "cargado": "Terremoto",
-          "edps": 28.38
+          "edps": 28.04
          }
-        },
-        {
-         "nombre": "Mega-Tyranitar",
-         "icono": "pm248.fMEGA",
-         "rapido": "Mordisco",
-         "cargado": "Giro Vil",
-         "tipo": "dark",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 29.24,
-         "tier": "B"
         },
         {
          "nombre": "Mewtwo",
@@ -14860,25 +14663,13 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 29.21,
+         "edps": 28.8,
          "tier": "B",
          "sin_legado": {
           "rapido": "Psicocorte",
           "cargado": "Psíquico",
-          "edps": 26.89
+          "edps": 26.51
          }
-        },
-        {
-         "nombre": "Mega-Latios",
-         "icono": "pm381.fMEGA",
-         "rapido": "Cabezazo Zen",
-         "cargado": "Psíquico",
-         "tipo": "psychic",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 28.79,
-         "tier": "B"
         },
         {
          "nombre": "Mega-Chandelure",
@@ -14889,7 +14680,31 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 28.56,
+         "edps": 28.55,
+         "tier": "B"
+        },
+        {
+         "nombre": "Mega-Latios",
+         "icono": "pm381.fMEGA",
+         "rapido": "Cabezazo Zen",
+         "cargado": "Psíquico",
+         "tipo": "psychic",
+         "legado": false,
+         "rapido_legado": false,
+         "cargado_legado": false,
+         "edps": 28.5,
+         "tier": "B"
+        },
+        {
+         "nombre": "Mega-Gallade",
+         "icono": "pm475.fMEGA",
+         "rapido": "Confusión",
+         "cargado": "Psíquico",
+         "tipo": "psychic",
+         "legado": false,
+         "rapido_legado": false,
+         "cargado_legado": false,
+         "edps": 27.96,
          "tier": "C"
         }
        ],
@@ -14968,7 +14783,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 34.74,
+         "edps": 34.82,
          "tier": "SS"
         },
         {
@@ -14980,9 +14795,21 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": false,
-         "edps": 33.43,
+         "edps": 33.29,
          "tier": "S",
          "sin_legado": null
+        },
+        {
+         "nombre": "Tyrantrum oscuro",
+         "icono": "pm697",
+         "rapido": "Lanzarrocas",
+         "cargado": "Rayo Meteórico",
+         "tipo": "rock",
+         "legado": false,
+         "rapido_legado": false,
+         "cargado_legado": false,
+         "edps": 33.16,
+         "tier": "S"
         },
         {
          "nombre": "Mega-Aerodactyl",
@@ -14993,7 +14820,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 33.42,
+         "edps": 33.14,
          "tier": "S"
         },
         {
@@ -15005,25 +14832,13 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 33.05,
-         "tier": "S",
+         "edps": 31.65,
+         "tier": "A",
          "sin_legado": {
           "rapido": "Antiaéreo",
           "cargado": "Roca Afilada",
-          "edps": 28.98
+          "edps": 28.2
          }
-        },
-        {
-         "nombre": "Tyrantrum oscuro",
-         "icono": "pm697",
-         "rapido": "Lanzarrocas",
-         "cargado": "Rayo Meteórico",
-         "tipo": "rock",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 32.42,
-         "tier": "S"
         },
         {
          "nombre": "Rampardos oscuro",
@@ -15034,7 +14849,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 31.18,
+         "edps": 31.56,
          "tier": "A"
         },
         {
@@ -15046,12 +14861,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 30.97,
+         "edps": 30.73,
          "tier": "A",
          "sin_legado": {
           "rapido": "Antiaéreo",
           "cargado": "Avalancha",
-          "edps": 27.86
+          "edps": 27.72
          }
         },
         {
@@ -15063,50 +14878,9 @@
          "legado": true,
          "rapido_legado": true,
          "cargado_legado": false,
-         "edps": 30.81,
+         "edps": 30.6,
          "tier": "A",
          "sin_legado": null
-        },
-        {
-         "nombre": "Aerodactyl oscuro",
-         "icono": "pm142",
-         "rapido": "Lanzarrocas",
-         "cargado": "Avalancha",
-         "tipo": "rock",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 28.94,
-         "tier": "B"
-        },
-        {
-         "nombre": "Tyrantrum",
-         "icono": "pm697",
-         "rapido": "Lanzarrocas",
-         "cargado": "Rayo Meteórico",
-         "tipo": "rock",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 28.15,
-         "tier": "B"
-        },
-        {
-         "nombre": "Rhyperior",
-         "icono": "pm464",
-         "rapido": "Antiaéreo",
-         "cargado": "Romperrocas",
-         "tipo": "rock",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 28.1,
-         "tier": "B",
-         "sin_legado": {
-          "rapido": "Antiaéreo",
-          "cargado": "Roca Afilada",
-          "edps": 24.29
-         }
         },
         {
          "nombre": "Glimmora",
@@ -15117,8 +14891,44 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 28.05,
+         "edps": 30.47,
+         "tier": "A"
+        },
+        {
+         "nombre": "Tyrantrum",
+         "icono": "pm697",
+         "rapido": "Lanzarrocas",
+         "cargado": "Rayo Meteórico",
+         "tipo": "rock",
+         "legado": false,
+         "rapido_legado": false,
+         "cargado_legado": false,
+         "edps": 28.62,
          "tier": "B"
+        },
+        {
+         "nombre": "Aerodactyl oscuro",
+         "icono": "pm142",
+         "rapido": "Lanzarrocas",
+         "cargado": "Avalancha",
+         "tipo": "rock",
+         "legado": false,
+         "rapido_legado": false,
+         "cargado_legado": false,
+         "edps": 28.16,
+         "tier": "B"
+        },
+        {
+         "nombre": "Rampardos",
+         "icono": "pm409",
+         "rapido": "Antiaéreo",
+         "cargado": "Avalancha",
+         "tipo": "rock",
+         "legado": false,
+         "rapido_legado": false,
+         "cargado_legado": false,
+         "edps": 27.63,
+         "tier": "C"
         }
        ],
        "hub": "https://db.pokemongohub.net/es/pokemon/250/counters",
@@ -15183,12 +14993,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 28.3,
+         "edps": 28.91,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Giro Fuego",
           "cargado": "Llama Embrujada+",
-          "edps": 26.9
+          "edps": 27.64
          }
         },
         {
@@ -15200,12 +15010,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 27.8,
+         "edps": 28.56,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Giro Fuego",
           "cargado": "Sofoco",
-          "edps": 24.87
+          "edps": 25.69
          }
         },
         {
@@ -15217,12 +15027,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 27.51,
+         "edps": 28.36,
          "tier": "SS",
          "sin_legado": {
           "rapido": "Voltiocambio",
           "cargado": "Rayo",
-          "edps": 25.62
+          "edps": 26.21
          }
         },
         {
@@ -15234,12 +15044,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 26.82,
+         "edps": 27.83,
          "tier": "S",
          "sin_legado": {
           "rapido": "Colmillo Ígneo",
           "cargado": "Sofoco",
-          "edps": 25.01
+          "edps": 25.86
          }
         },
         {
@@ -15251,29 +15061,12 @@
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 26.71,
+         "edps": 27.01,
          "tier": "S",
          "sin_legado": {
           "rapido": "Rayo Carga",
           "cargado": "Voltio Cruel",
-          "edps": 26.49
-         }
-        },
-        {
-         "nombre": "Heatran oscuro",
-         "icono": "pm485",
-         "rapido": "Giro Fuego",
-         "cargado": "Lluvia Ígnea",
-         "tipo": "fire",
-         "legado": true,
-         "rapido_legado": false,
-         "cargado_legado": true,
-         "edps": 25.41,
-         "tier": "A",
-         "sin_legado": {
-          "rapido": "Giro Fuego",
-          "cargado": "Lanzallamas",
-          "edps": 22.85
+          "edps": 26.71
          }
         },
         {
@@ -15285,8 +15078,54 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 25.1,
+         "edps": 25.46,
          "tier": "A"
+        },
+        {
+         "nombre": "Heatran oscuro",
+         "icono": "pm485",
+         "rapido": "Giro Fuego",
+         "cargado": "Lluvia Ígnea",
+         "tipo": "fire",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 25.44,
+         "tier": "A",
+         "sin_legado": {
+          "rapido": "Giro Fuego",
+          "cargado": "Lanzallamas",
+          "edps": 22.9
+         }
+        },
+        {
+         "nombre": "Mega-Chandelure",
+         "icono": "pm609.fMEGA",
+         "rapido": "Giro Fuego",
+         "cargado": "Sofoco",
+         "tipo": "fire",
+         "legado": false,
+         "rapido_legado": false,
+         "cargado_legado": false,
+         "edps": 25.28,
+         "tier": "A"
+        },
+        {
+         "nombre": "Mega-Blaziken",
+         "icono": "pm257.fMEGA",
+         "rapido": "Giro Fuego",
+         "cargado": "Anillo Ígneo",
+         "tipo": "fire",
+         "legado": true,
+         "rapido_legado": false,
+         "cargado_legado": true,
+         "edps": 25.03,
+         "tier": "A",
+         "sin_legado": {
+          "rapido": "Giro Fuego",
+          "cargado": "Patada Ígnea",
+          "edps": 22.82
+         }
         },
         {
          "nombre": "Raikou oscuro",
@@ -15297,7 +15136,7 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 24.58,
+         "edps": 24.79,
          "tier": "A"
         },
         {
@@ -15309,48 +15148,24 @@
          "legado": false,
          "rapido_legado": false,
          "cargado_legado": false,
-         "edps": 24.54,
+         "edps": 24.73,
          "tier": "A"
         },
         {
-         "nombre": "Mega-Chandelure",
-         "icono": "pm609.fMEGA",
-         "rapido": "Giro Fuego",
-         "cargado": "Sofoco",
+         "nombre": "Blacephalon",
+         "icono": "pm806",
+         "rapido": "Calcinación",
+         "cargado": "Cabeza Sorpresa",
          "tipo": "fire",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 24.47,
-         "tier": "A"
-        },
-        {
-         "nombre": "Mega-Manectric",
-         "icono": "pm310.fMEGA",
-         "rapido": "Colmillo Rayo",
-         "cargado": "Chispazo+",
-         "tipo": "electric",
-         "legado": false,
-         "rapido_legado": false,
-         "cargado_legado": false,
-         "edps": 23.68,
-         "tier": "B"
-        },
-        {
-         "nombre": "Thundurus (Forma Tótem)",
-         "icono": "pm642.fTHERIAN",
-         "rapido": "Voltiocambio",
-         "cargado": "Electormenta",
-         "tipo": "electric",
          "legado": true,
          "rapido_legado": false,
          "cargado_legado": true,
-         "edps": 23.67,
-         "tier": "B",
+         "edps": 24.58,
+         "tier": "A",
          "sin_legado": {
-          "rapido": "Voltiocambio",
-          "cargado": "Rayo",
-          "edps": 21.78
+          "rapido": "Calcinación",
+          "cargado": "Llama Embrujada",
+          "edps": 20.56
          }
         }
        ],
@@ -15374,11 +15189,9 @@
   }
  ],
  "traducciones": {
-  "Clefable Super Mega Raid Day": "Día de Super Megaincursiones de Clefable",
   "Ho-Oh Raid Hour on Wednesday, December 16, from 6:00 p.m. to 7:00 p.m. local time.": "Hora de Incursiones de Ho-Oh el miércoles 16 de diciembre, de 18:00 a 19:00 (hora local).",
   "Ho-Oh and Mega Skarmory in Raids": "Ho-Oh y Megaskarmory en incursiones",
   "Legendary Rotation and Mega Gengar in Raids": "Rotación de legendarios y Megagengar en incursiones",
-  "Mega Clefable makes its Pokémon GO debut. Clefable caught from Super Mega Raids will have Mega Level 1 unlocked, with an increased chance of encountering a Shiny one.": "Megaclefable debuta en Pokémon GO. Los Clefable capturados en Super Megaincursiones tendrán desbloqueado el Nivel Mega 1, con mayor probabilidad de encontrar uno variocolor.",
   "Mega Slowbro is available until December 8 at 10:00 p.m. local time.": "Megaslowbro está disponible hasta el 8 de diciembre a las 22:00 (hora local).",
   "Pokémon Champions Celebration Event 2026 (Legendary Rotation)": "Pokémon Champions Celebration Event 2026 (rotación de legendarios)",
   "Pokémon Champions Celebration Event 2026 (Regidrago)": "Pokémon Champions Celebration Event 2026 (Regidrago)",
