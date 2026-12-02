@@ -70,6 +70,18 @@
       {
        "tipo": "encounter",
        "cantidad": null,
+       "nombre": "Ludicolo",
+       "nombre_en": "Ludicolo",
+       "icono": "pm272",
+       "pc": [
+        944,
+        995
+       ],
+       "variocolor": true
+      },
+      {
+       "tipo": "encounter",
+       "cantidad": null,
        "nombre": "Breloom",
        "nombre_en": "Breloom",
        "icono": "pm286",
@@ -145,382 +157,6 @@
         1107
        ],
        "variocolor": true
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "nombre": "Evento: Twilight Wishes",
-   "nombre_en": "Twilight Wishes Tasks",
-   "evento": true,
-   "fin": "2026-11-30T20:00:00-0800",
-   "tareas": [
-    {
-     "tarea": "Captura 10 Pokémon",
-     "tarea_en": "Catch 10 Pokémon",
-     "recompensas": [
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Electrike",
-       "nombre_en": "Electrike",
-       "icono": "pm309",
-       "pc": [
-        380,
-        413
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Cottonee wearing a flower crown",
-       "nombre_en": "Cottonee wearing a flower crown",
-       "icono": "",
-       "pc": [
-        271,
-        300
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Greavard",
-       "nombre_en": "Greavard",
-       "icono": "pm971",
-       "pc": [
-        402,
-        435
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Flamigo",
-       "nombre_en": "Flamigo",
-       "icono": "pm973",
-       "pc": [
-        1125,
-        1181
-       ],
-       "variocolor": true
-      }
-     ]
-    },
-    {
-     "tarea": "Explora 1 km",
-     "tarea_en": "Explore 1 km",
-     "recompensas": [
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Staryu",
-       "nombre_en": "Staryu",
-       "icono": "pm120",
-       "pc": [
-        459,
-        495
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Elgyem",
-       "nombre_en": "Elgyem",
-       "icono": "pm605",
-       "pc": [
-        554,
-        593
-       ],
-       "variocolor": true
-      }
-     ]
-    },
-    {
-     "tarea": "Haz eclosionar 1 Huevo",
-     "tarea_en": "Hatch an Egg",
-     "recompensas": [
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Maschiff",
-       "nombre_en": "Maschiff",
-       "icono": "pm942",
-       "pc": [
-        560,
-        600
-       ],
-       "variocolor": false
-      }
-     ]
-    },
-    {
-     "tarea": "Da vueltas a 1 fotodisco en una Poképarada donde no hayas estado antes",
-     "tarea_en": "Spin a PokéStop you haven't visited before",
-     "recompensas": [
-      {
-       "tipo": "item",
-       "cantidad": 1,
-       "nombre": "Caramelo Raro ++",
-       "nombre_en": "Rare Candy XL",
-       "icono": ""
-      },
-      {
-       "tipo": "item",
-       "cantidad": 10000,
-       "nombre": "Polvos Estelares",
-       "nombre_en": "Stardust",
-       "icono": ""
-      }
-     ]
-    },
-    {
-     "tarea": "Usa 1 Módulo Cebo en una Poképarada",
-     "tarea_en": "Use a Lure Module at a PokéStop",
-     "recompensas": [
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Applin",
-       "nombre_en": "Applin",
-       "icono": "pm840",
-       "pc": [
-        277,
-        306
-       ],
-       "variocolor": true
-      }
-     ]
-    },
-    {
-     "tarea": "Haz megaevolucionar 1 Pokémon",
-     "tarea_en": "Mega Evolve a Pokémon",
-     "recompensas": [
-      {
-       "tipo": "resource",
-       "cantidad": 25,
-       "nombre": "Megaenergía Beedrill",
-       "nombre_en": "Beedrill Mega Energy",
-       "icono": "pm15"
-      },
-      {
-       "tipo": "resource",
-       "cantidad": 25,
-       "nombre": "Megaenergía Houndoom",
-       "nombre_en": "Houndoom Mega Energy",
-       "icono": "pm229"
-      },
-      {
-       "tipo": "resource",
-       "cantidad": 25,
-       "nombre": "Megaenergía Manectric",
-       "nombre_en": "Manectric Mega Energy",
-       "icono": "pm310"
-      },
-      {
-       "tipo": "resource",
-       "cantidad": 25,
-       "nombre": "Megaenergía Sableye",
-       "nombre_en": "Sableye Mega Energy",
-       "icono": "pm302"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "nombre": "Evento: Twilight Wishes - November 26–30",
-   "nombre_en": "Twilight Wishes - November 26–30 Tasks",
-   "evento": true,
-   "fin": "2026-11-30T20:00:00-0800",
-   "tareas": [
-    {
-     "tarea": "Captura 10 Pokémon",
-     "tarea_en": "Catch 10 Pokémon",
-     "recompensas": [
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Electrike",
-       "nombre_en": "Electrike",
-       "icono": "pm309",
-       "pc": [
-        380,
-        413
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Cottonee wearing a flower crown",
-       "nombre_en": "Cottonee wearing a flower crown",
-       "icono": "",
-       "pc": [
-        271,
-        300
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Greavard",
-       "nombre_en": "Greavard",
-       "icono": "pm971",
-       "pc": [
-        402,
-        435
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Flamigo",
-       "nombre_en": "Flamigo",
-       "icono": "pm973",
-       "pc": [
-        1125,
-        1181
-       ],
-       "variocolor": true
-      }
-     ]
-    },
-    {
-     "tarea": "Explora 1 km",
-     "tarea_en": "Explore 1 km",
-     "recompensas": [
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Staryu",
-       "nombre_en": "Staryu",
-       "icono": "pm120",
-       "pc": [
-        459,
-        495
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Elgyem",
-       "nombre_en": "Elgyem",
-       "icono": "pm605",
-       "pc": [
-        554,
-        593
-       ],
-       "variocolor": true
-      }
-     ]
-    },
-    {
-     "tarea": "Da vueltas a 1 fotodisco en una Poképarada donde no hayas estado antes",
-     "tarea_en": "Spin a PokéStop you haven't visited before",
-     "recompensas": [
-      {
-       "tipo": "item",
-       "cantidad": 1,
-       "nombre": "Caramelo Raro ++",
-       "nombre_en": "Rare Candy XL",
-       "icono": ""
-      },
-      {
-       "tipo": "item",
-       "cantidad": 10000,
-       "nombre": "Polvos Estelares",
-       "nombre_en": "Stardust",
-       "icono": ""
-      }
-     ]
-    },
-    {
-     "tarea": "Usa un Incienso",
-     "tarea_en": "Use an Incense",
-     "recompensas": [
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Bramblin",
-       "nombre_en": "Bramblin",
-       "icono": "pm946",
-       "pc": [
-        343,
-        375
-       ],
-       "variocolor": false
-      }
-     ]
-    },
-    {
-     "tarea": "Gana en 1 incursión",
-     "tarea_en": "Win a raid",
-     "recompensas": [
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Gengar wearing a Spooky Festival costume",
-       "nombre_en": "Gengar wearing a Spooky Festival costume",
-       "icono": "",
-       "pc": [
-        1175,
-        1233
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Drifblim wearing a Halloween Mischief costume",
-       "nombre_en": "Drifblim wearing a Halloween Mischief costume",
-       "icono": "",
-       "pc": [
-        965,
-        1021
-       ],
-       "variocolor": true
-      }
-     ]
-    },
-    {
-     "tarea": "Haz megaevolucionar 1 Pokémon",
-     "tarea_en": "Mega Evolve a Pokémon",
-     "recompensas": [
-      {
-       "tipo": "resource",
-       "cantidad": 25,
-       "nombre": "Megaenergía Beedrill",
-       "nombre_en": "Beedrill Mega Energy",
-       "icono": "pm15"
-      },
-      {
-       "tipo": "resource",
-       "cantidad": 25,
-       "nombre": "Megaenergía Houndoom",
-       "nombre_en": "Houndoom Mega Energy",
-       "icono": "pm229"
-      },
-      {
-       "tipo": "resource",
-       "cantidad": 25,
-       "nombre": "Megaenergía Manectric",
-       "nombre_en": "Manectric Mega Energy",
-       "icono": "pm310"
-      },
-      {
-       "tipo": "resource",
-       "cantidad": 25,
-       "nombre": "Megaenergía Sableye",
-       "nombre_en": "Sableye Mega Energy",
-       "icono": "pm302"
       }
      ]
     }
@@ -867,54 +503,6 @@
      "tarea_en": "Catch 10 Grass-type Pokémon",
      "recompensas": [
       {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Seedot",
-       "nombre_en": "Seedot",
-       "icono": "pm273",
-       "pc": [
-        230,
-        256
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Petilil",
-       "nombre_en": "Petilil",
-       "icono": "pm548",
-       "pc": [
-        407,
-        441
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Skiddo",
-       "nombre_en": "Skiddo",
-       "icono": "pm672",
-       "pc": [
-        498,
-        536
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Smoliv",
-       "nombre_en": "Smoliv",
-       "icono": "pm928",
-       "pc": [
-        335,
-        366
-       ],
-       "variocolor": true
-      },
-      {
        "tipo": "resource",
        "cantidad": 10,
        "nombre": "Megaenergía Sceptile",
@@ -955,162 +543,6 @@
        "nombre": "Polvos Estelares",
        "nombre_en": "Stardust",
        "icono": ""
-      }
-     ]
-    },
-    {
-     "tarea": "Captura 10 Pokémon de tipo Fantasma",
-     "tarea_en": "Catch 10 Ghost-type Pokémon",
-     "recompensas": [
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Gastly",
-       "nombre_en": "Gastly",
-       "icono": "pm92",
-       "pc": [
-        487,
-        527
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Shuppet",
-       "nombre_en": "Shuppet",
-       "icono": "pm353",
-       "pc": [
-        401,
-        436
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Duskull",
-       "nombre_en": "Duskull",
-       "icono": "pm355",
-       "pc": [
-        273,
-        302
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Drifloon",
-       "nombre_en": "Drifloon",
-       "icono": "pm425",
-       "pc": [
-        475,
-        513
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Yamask",
-       "nombre_en": "Yamask",
-       "icono": "pm562",
-       "pc": [
-        387,
-        420
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Golett",
-       "nombre_en": "Golett",
-       "icono": "pm622",
-       "pc": [
-        472,
-        509
-       ],
-       "variocolor": true
-      }
-     ]
-    },
-    {
-     "tarea": "Captura 10 Pokémon de tipo Siniestro",
-     "tarea_en": "Catch 10 Dark-type Pokémon",
-     "recompensas": [
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Murkrow",
-       "nombre_en": "Murkrow",
-       "icono": "pm198",
-       "pc": [
-        626,
-        669
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Sneasel",
-       "nombre_en": "Sneasel",
-       "icono": "pm215",
-       "pc": [
-        831,
-        879
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Poochyena",
-       "nombre_en": "Poochyena",
-       "icono": "pm261",
-       "pc": [
-        263,
-        290
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Purrloin",
-       "nombre_en": "Purrloin",
-       "icono": "pm509",
-       "pc": [
-        301,
-        330
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Inkay",
-       "nombre_en": "Inkay",
-       "icono": "pm686",
-       "pc": [
-        365,
-        397
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Nickit",
-       "nombre_en": "Nickit",
-       "icono": "pm827",
-       "pc": [
-        278,
-        306
-       ],
-       "variocolor": true
       }
      ]
     },
@@ -1718,18 +1150,6 @@
       {
        "tipo": "encounter",
        "cantidad": null,
-       "nombre": "Geodude de Alola",
-       "nombre_en": "Alolan Geodude",
-       "icono": "pm74.fALOLA",
-       "pc": [
-        516,
-        554
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
        "nombre": "Electabuzz",
        "nombre_en": "Electabuzz",
        "icono": "pm125",
@@ -1928,18 +1348,6 @@
       {
        "tipo": "encounter",
        "cantidad": null,
-       "nombre": "Stunfisk",
-       "nombre_en": "Stunfisk",
-       "icono": "pm618",
-       "pc": [
-        876,
-        926
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
        "nombre": "Fletchling",
        "nombre_en": "Fletchling",
        "icono": "pm661",
@@ -1984,18 +1392,6 @@
         215
        ],
        "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Nymble",
-       "nombre_en": "Nymble",
-       "icono": "pm919",
-       "pc": [
-        228,
-        253
-       ],
-       "variocolor": true
       }
      ]
     },
@@ -2003,18 +1399,6 @@
      "tarea": "Haz 2 lanzamientos excelentes",
      "tarea_en": "Make 2 Excellent Throws",
      "recompensas": [
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Dratini",
-       "nombre_en": "Dratini",
-       "icono": "pm147",
-       "pc": [
-        397,
-        430
-       ],
-       "variocolor": true
-      },
       {
        "tipo": "encounter",
        "cantidad": null,
@@ -2690,18 +2074,6 @@
       {
        "tipo": "encounter",
        "cantidad": null,
-       "nombre": "Luxio",
-       "nombre_en": "Luxio",
-       "icono": "pm404",
-       "pc": [
-        595,
-        636
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
        "nombre": "Gabite",
        "nombre_en": "Gabite",
        "icono": "pm444",
@@ -2720,30 +2092,6 @@
        "pc": [
         577,
         618
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Lampent",
-       "nombre_en": "Lampent",
-       "icono": "pm608",
-       "pc": [
-        688,
-        732
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Fletchinder",
-       "nombre_en": "Fletchinder",
-       "icono": "pm662",
-       "pc": [
-        589,
-        629
        ],
        "variocolor": true
       },
@@ -2919,30 +2267,6 @@
       {
        "tipo": "encounter",
        "cantidad": null,
-       "nombre": "Ponyta de Galar",
-       "nombre_en": "Galarian Ponyta",
-       "icono": "pm77.fGALARIAN",
-       "pc": [
-        683,
-        727
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Ponyta",
-       "nombre_en": "Ponyta",
-       "icono": "pm77",
-       "pc": [
-        683,
-        727
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
        "nombre": "Drowzee",
        "nombre_en": "Drowzee",
        "icono": "pm96",
@@ -3015,30 +2339,6 @@
       {
        "tipo": "encounter",
        "cantidad": null,
-       "nombre": "Electrike",
-       "nombre_en": "Electrike",
-       "icono": "pm309",
-       "pc": [
-        380,
-        413
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Wailmer",
-       "nombre_en": "Wailmer",
-       "icono": "pm320",
-       "pc": [
-        584,
-        629
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
        "nombre": "Barboach",
        "nombre_en": "Barboach",
        "icono": "pm339",
@@ -3081,36 +2381,12 @@
       {
        "tipo": "encounter",
        "cantidad": null,
-       "nombre": "Marowak de Alola",
-       "nombre_en": "Alolan Marowak",
-       "icono": "pm105.fALOLA",
-       "pc": [
-        741,
-        786
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
        "nombre": "Scyther",
        "nombre_en": "Scyther",
        "icono": "pm123",
        "pc": [
         1104,
         1160
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Noctowl",
-       "nombre_en": "Noctowl",
-       "icono": "pm164",
-       "pc": [
-        819,
-        867
        ],
        "variocolor": true
       },
@@ -3159,18 +2435,6 @@
        "pc": [
         299,
         329
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Lileep",
-       "nombre_en": "Lileep",
-       "icono": "pm345",
-       "pc": [
-        515,
-        553
        ],
        "variocolor": true
       },
@@ -3405,21 +2669,9 @@
      ]
     },
     {
-     "tarea": "Da vueltas a 5 fotodiscos en Poképaradas",
-     "tarea_en": "Spin 5 PokéStops",
+     "tarea": "Da vueltas a 5 fotodiscos en Poképaradas o Gimnasios",
+     "tarea_en": "Spin 5 PokéStops or Gyms",
      "recompensas": [
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Sandshrew de Alola",
-       "nombre_en": "Alolan Sandshrew",
-       "icono": "pm27.fALOLA",
-       "pc": [
-        516,
-        554
-       ],
-       "variocolor": true
-      },
       {
        "tipo": "encounter",
        "cantidad": null,
@@ -3429,6 +2681,54 @@
        "pc": [
         503,
         540
+       ],
+       "variocolor": true
+      },
+      {
+       "tipo": "encounter",
+       "cantidad": null,
+       "nombre": "Growlithe",
+       "nombre_en": "Growlithe",
+       "icono": "pm58",
+       "pc": [
+        495,
+        533
+       ],
+       "variocolor": true
+      },
+      {
+       "tipo": "encounter",
+       "cantidad": null,
+       "nombre": "Growlithe de Hisui",
+       "nombre_en": "Hisuian Growlithe",
+       "icono": "pm58.fHISUIAN",
+       "pc": [
+        527,
+        566
+       ],
+       "variocolor": true
+      },
+      {
+       "tipo": "encounter",
+       "cantidad": null,
+       "nombre": "Slowpoke de Galar",
+       "nombre_en": "Galarian Slowpoke",
+       "icono": "pm79.fGALARIAN",
+       "pc": [
+        487,
+        525
+       ],
+       "variocolor": true
+      },
+      {
+       "tipo": "encounter",
+       "cantidad": null,
+       "nombre": "Slowpoke",
+       "nombre_en": "Slowpoke",
+       "icono": "pm79",
+       "pc": [
+        487,
+        525
        ],
        "variocolor": true
       },
@@ -3603,60 +2903,6 @@
      ]
     },
     {
-     "tarea": "Da vueltas a 5 fotodiscos en Poképaradas o Gimnasios",
-     "tarea_en": "Spin 5 PokéStops or Gyms",
-     "recompensas": [
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Growlithe",
-       "nombre_en": "Growlithe",
-       "icono": "pm58",
-       "pc": [
-        495,
-        533
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Growlithe de Hisui",
-       "nombre_en": "Hisuian Growlithe",
-       "icono": "pm58.fHISUIAN",
-       "pc": [
-        527,
-        566
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Slowpoke de Galar",
-       "nombre_en": "Galarian Slowpoke",
-       "icono": "pm79.fGALARIAN",
-       "pc": [
-        487,
-        525
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Slowpoke",
-       "nombre_en": "Slowpoke",
-       "icono": "pm79",
-       "pc": [
-        487,
-        525
-       ],
-       "variocolor": true
-      }
-     ]
-    },
-    {
      "tarea": "Consigue una instantánea de un Pokémon en estado salvaje",
      "tarea_en": "Take a snapshot of a wild Pokémon",
      "recompensas": [
@@ -3725,18 +2971,6 @@
       {
        "tipo": "encounter",
        "cantidad": null,
-       "nombre": "Seadra",
-       "nombre_en": "Seadra",
-       "icono": "pm117",
-       "pc": [
-        848,
-        897
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
        "nombre": "Eevee",
        "nombre_en": "Eevee",
        "icono": "pm133",
@@ -3791,18 +3025,6 @@
        "pc": [
         987,
         1040
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Whirlipede",
-       "nombre_en": "Whirlipede",
-       "icono": "pm544",
-       "pc": [
-        454,
-        490
        ],
        "variocolor": true
       },
@@ -4185,42 +3407,6 @@
       {
        "tipo": "encounter",
        "cantidad": null,
-       "nombre": "Kadabra",
-       "nombre_en": "Kadabra",
-       "icono": "pm64",
-       "pc": [
-        832,
-        882
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Machoke",
-       "nombre_en": "Machoke",
-       "icono": "pm67",
-       "pc": [
-        822,
-        870
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Haunter",
-       "nombre_en": "Haunter",
-       "icono": "pm93",
-       "pc": [
-        792,
-        841
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
        "nombre": "Lombre",
        "nombre_en": "Lombre",
        "icono": "pm271",
@@ -4283,36 +3469,12 @@
       {
        "tipo": "encounter",
        "cantidad": null,
-       "nombre": "Arbok",
-       "nombre_en": "Arbok",
-       "icono": "pm24",
-       "pc": [
-        777,
-        823
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
        "nombre": "Meowth",
        "nombre_en": "Meowth",
        "icono": "pm52",
        "pc": [
         292,
         320
-       ],
-       "variocolor": true
-      },
-      {
-       "tipo": "encounter",
-       "cantidad": null,
-       "nombre": "Weezing",
-       "nombre_en": "Weezing",
-       "icono": "pm110",
-       "pc": [
-        932,
-        982
        ],
        "variocolor": true
       },
@@ -4369,26 +3531,6 @@
        "icono": ""
       }
      ]
-    },
-    {
-     "tarea": "Envía 3 regalos a amigos",
-     "tarea_en": "Send 3 Gifts to friends",
-     "recompensas": [
-      {
-       "tipo": "item",
-       "cantidad": 1,
-       "nombre": "Caramelo Raro",
-       "nombre_en": "Rare Candy",
-       "icono": ""
-      },
-      {
-       "tipo": "item",
-       "cantidad": 1000,
-       "nombre": "Polvos Estelares",
-       "nombre_en": "Stardust",
-       "icono": ""
-      }
-     ]
     }
    ]
   }
@@ -4398,465 +3540,17 @@
   "fechas": "",
   "pokemon": [
    {
-    "nombre": "Venusaur",
-    "nombre_en": "Venusaur",
-    "icono": "pm3",
-    "pc": 1166,
+    "nombre": "Tyranitar",
+    "nombre_en": "Tyranitar",
+    "icono": "pm248",
+    "pc": 1643,
     "variocolor": true
    },
    {
-    "nombre": "Charizard",
-    "nombre_en": "Charizard",
-    "icono": "pm6",
-    "pc": 1238,
-    "variocolor": true
-   },
-   {
-    "nombre": "Blastoise",
-    "nombre_en": "Blastoise",
-    "icono": "pm9",
-    "pc": 1057,
-    "variocolor": true
-   },
-   {
-    "nombre": "Venomoth",
-    "nombre_en": "Venomoth",
-    "icono": "pm49",
-    "pc": 892,
-    "variocolor": true
-   },
-   {
-    "nombre": "Persian",
-    "nombre_en": "Persian",
-    "icono": "pm53",
-    "pc": 724,
-    "variocolor": true
-   },
-   {
-    "nombre": "Golduck",
-    "nombre_en": "Golduck",
-    "icono": "pm55",
-    "pc": 1050,
-    "variocolor": true
-   },
-   {
-    "nombre": "Arcanine",
-    "nombre_en": "Arcanine",
-    "icono": "pm59",
-    "pc": 1298,
-    "variocolor": true
-   },
-   {
-    "nombre": "Dewgong",
-    "nombre_en": "Dewgong",
-    "icono": "pm87",
-    "pc": 851,
-    "variocolor": true
-   },
-   {
-    "nombre": "Hypno",
-    "nombre_en": "Hypno",
-    "icono": "pm97",
-    "pc": 895,
-    "variocolor": true
-   },
-   {
-    "nombre": "Electrode",
-    "nombre_en": "Electrode",
-    "icono": "pm101",
-    "pc": 899,
-    "variocolor": true
-   },
-   {
-    "nombre": "Marowak",
-    "nombre_en": "Marowak",
-    "icono": "pm105",
-    "pc": 786,
-    "variocolor": true
-   },
-   {
-    "nombre": "Weezing",
-    "nombre_en": "Weezing",
-    "icono": "pm110",
-    "pc": 982,
-    "variocolor": true
-   },
-   {
-    "nombre": "Seaking",
-    "nombre_en": "Seaking",
-    "icono": "pm119",
-    "pc": 926,
-    "variocolor": true
-   },
-   {
-    "nombre": "Starmie",
-    "nombre_en": "Starmie",
-    "icono": "pm121",
-    "pc": 1107,
-    "variocolor": true
-   },
-   {
-    "nombre": "Omastar",
-    "nombre_en": "Omastar",
-    "icono": "pm139",
-    "pc": 1194,
-    "variocolor": true
-   },
-   {
-    "nombre": "Kabutops",
-    "nombre_en": "Kabutops",
-    "icono": "pm141",
-    "pc": 1162,
-    "variocolor": true
-   },
-   {
-    "nombre": "Dratini",
-    "nombre_en": "Dratini",
-    "icono": "pm147",
-    "pc": 430,
-    "variocolor": true
-   },
-   {
-    "nombre": "Dragonite",
-    "nombre_en": "Dragonite",
-    "icono": "pm149",
-    "pc": 1625,
-    "variocolor": true
-   },
-   {
-    "nombre": "Meganium",
-    "nombre_en": "Meganium",
-    "icono": "pm154",
-    "pc": 1033,
-    "variocolor": true
-   },
-   {
-    "nombre": "Typhlosion",
-    "nombre_en": "Typhlosion",
-    "icono": "pm157",
-    "pc": 1238,
-    "variocolor": true
-   },
-   {
-    "nombre": "Feraligatr",
-    "nombre_en": "Feraligatr",
-    "icono": "pm160",
-    "pc": 1224,
-    "variocolor": true
-   },
-   {
-    "nombre": "Xatu",
-    "nombre_en": "Xatu",
-    "icono": "pm178",
-    "pc": 938,
-    "variocolor": true
-   },
-   {
-    "nombre": "Azumarill",
-    "nombre_en": "Azumarill",
-    "icono": "pm184",
-    "pc": 680,
-    "variocolor": true
-   },
-   {
-    "nombre": "Ursaring",
-    "nombre_en": "Ursaring",
-    "icono": "pm217",
-    "pc": 1262,
-    "variocolor": true
-   },
-   {
-    "nombre": "Donphan",
-    "nombre_en": "Donphan",
-    "icono": "pm232",
-    "pc": 1291,
-    "variocolor": true
-   },
-   {
-    "nombre": "Blissey",
-    "nombre_en": "Blissey",
-    "icono": "pm242",
-    "pc": 1182,
-    "variocolor": true
-   },
-   {
-    "nombre": "Larvitar",
-    "nombre_en": "Larvitar",
-    "icono": "pm246",
-    "pc": 445,
-    "variocolor": true
-   },
-   {
-    "nombre": "Sceptile",
-    "nombre_en": "Sceptile",
-    "icono": "pm254",
-    "pc": 1181,
-    "variocolor": true
-   },
-   {
-    "nombre": "Blaziken",
-    "nombre_en": "Blaziken",
-    "icono": "pm257",
-    "pc": 1220,
-    "variocolor": true
-   },
-   {
-    "nombre": "Swampert",
-    "nombre_en": "Swampert",
-    "icono": "pm260",
-    "pc": 1274,
-    "variocolor": true
-   },
-   {
-    "nombre": "Medicham",
-    "nombre_en": "Medicham",
-    "icono": "pm308",
-    "pc": 613,
-    "variocolor": true
-   },
-   {
-    "nombre": "Whiscash",
-    "nombre_en": "Whiscash",
-    "icono": "pm340",
-    "pc": 889,
-    "variocolor": true
-   },
-   {
-    "nombre": "Crawdaunt",
-    "nombre_en": "Crawdaunt",
-    "icono": "pm342",
-    "pc": 1060,
-    "variocolor": true
-   },
-   {
-    "nombre": "Claydol",
-    "nombre_en": "Claydol",
-    "icono": "pm344",
-    "pc": 845,
-    "variocolor": true
-   },
-   {
-    "nombre": "Bagon",
-    "nombre_en": "Bagon",
-    "icono": "pm371",
-    "pc": 495,
-    "variocolor": true
-   },
-   {
-    "nombre": "Beldum",
-    "nombre_en": "Beldum",
-    "icono": "pm374",
-    "pc": 418,
-    "variocolor": true
-   },
-   {
-    "nombre": "Torterra",
-    "nombre_en": "Torterra",
-    "icono": "pm389",
-    "pc": 1257,
-    "variocolor": true
-   },
-   {
-    "nombre": "Infernape",
-    "nombre_en": "Infernape",
-    "icono": "pm392",
-    "pc": 1150,
-    "variocolor": true
-   },
-   {
-    "nombre": "Empoleon",
-    "nombre_en": "Empoleon",
-    "icono": "pm395",
-    "pc": 1243,
-    "variocolor": true
-   },
-   {
-    "nombre": "Toxicroak",
-    "nombre_en": "Toxicroak",
-    "icono": "pm454",
-    "pc": 1066,
-    "variocolor": true
-   },
-   {
-    "nombre": "Serperior",
-    "nombre_en": "Serperior",
-    "icono": "pm497",
-    "pc": 976,
-    "variocolor": true
-   },
-   {
-    "nombre": "Emboar",
-    "nombre_en": "Emboar",
-    "icono": "pm500",
-    "pc": 1278,
-    "variocolor": true
-   },
-   {
-    "nombre": "Samurott",
-    "nombre_en": "Samurott",
-    "icono": "pm503",
+    "nombre": "Staraptor",
+    "nombre_en": "Staraptor",
+    "icono": "pm398",
     "pc": 1211,
-    "variocolor": true
-   },
-   {
-    "nombre": "Excadrill",
-    "nombre_en": "Excadrill",
-    "icono": "pm530",
-    "pc": 1390,
-    "variocolor": true
-   },
-   {
-    "nombre": "Leavanny",
-    "nombre_en": "Leavanny",
-    "icono": "pm542",
-    "pc": 1106,
-    "variocolor": true
-   },
-   {
-    "nombre": "Axew",
-    "nombre_en": "Axew",
-    "icono": "pm610",
-    "pc": 586,
-    "variocolor": true
-   },
-   {
-    "nombre": "Beartic",
-    "nombre_en": "Beartic",
-    "icono": "pm614",
-    "pc": 1303,
-    "variocolor": true
-   },
-   {
-    "nombre": "Deino",
-    "nombre_en": "Deino",
-    "icono": "pm633",
-    "pc": 455,
-    "variocolor": true
-   },
-   {
-    "nombre": "Chesnaught",
-    "nombre_en": "Chesnaught",
-    "icono": "pm652",
-    "pc": 1266,
-    "variocolor": true
-   },
-   {
-    "nombre": "Delphox",
-    "nombre_en": "Delphox",
-    "icono": "pm655",
-    "pc": 1311,
-    "variocolor": true
-   },
-   {
-    "nombre": "Greninja",
-    "nombre_en": "Greninja",
-    "icono": "pm658",
-    "pc": 1137,
-    "variocolor": true
-   },
-   {
-    "nombre": "Honedge",
-    "nombre_en": "Honedge",
-    "icono": "pm679",
-    "pc": 595,
-    "variocolor": true
-   },
-   {
-    "nombre": "Goomy",
-    "nombre_en": "Goomy",
-    "icono": "pm704",
-    "pc": 418,
-    "variocolor": true
-   },
-   {
-    "nombre": "Decidueye",
-    "nombre_en": "Decidueye",
-    "icono": "pm724",
-    "pc": 1189,
-    "variocolor": true
-   },
-   {
-    "nombre": "Incineroar",
-    "nombre_en": "Incineroar",
-    "icono": "pm727",
-    "pc": 1284,
-    "variocolor": true
-   },
-   {
-    "nombre": "Primarina",
-    "nombre_en": "Primarina",
-    "icono": "pm730",
-    "pc": 1371,
-    "variocolor": true
-   },
-   {
-    "nombre": "Jangmo-o",
-    "nombre_en": "Jangmo-o",
-    "icono": "pm782",
-    "pc": 415,
-    "variocolor": true
-   },
-   {
-    "nombre": "Rillaboom",
-    "nombre_en": "Rillaboom",
-    "icono": "pm812",
-    "pc": 1424,
-    "variocolor": true
-   },
-   {
-    "nombre": "Cinderace",
-    "nombre_en": "Cinderace",
-    "icono": "pm815",
-    "pc": 1293,
-    "variocolor": true
-   },
-   {
-    "nombre": "Inteleon",
-    "nombre_en": "Inteleon",
-    "icono": "pm818",
-    "pc": 1270,
-    "variocolor": true
-   },
-   {
-    "nombre": "Dreepy",
-    "nombre_en": "Dreepy",
-    "icono": "pm885",
-    "pc": 328,
-    "variocolor": false
-   },
-   {
-    "nombre": "Meowscarada",
-    "nombre_en": "Meowscarada",
-    "icono": "pm908",
-    "pc": 1210,
-    "variocolor": true
-   },
-   {
-    "nombre": "Skeledirge",
-    "nombre_en": "Skeledirge",
-    "icono": "pm911",
-    "pc": 1297,
-    "variocolor": true
-   },
-   {
-    "nombre": "Quaquaval",
-    "nombre_en": "Quaquaval",
-    "icono": "pm914",
-    "pc": 1293,
-    "variocolor": true
-   },
-   {
-    "nombre": "Klawf",
-    "nombre_en": "Klawf",
-    "icono": "pm950",
-    "pc": 1030,
-    "variocolor": false
-   },
-   {
-    "nombre": "Frigibax",
-    "nombre_en": "Frigibax",
-    "icono": "pm996",
-    "pc": 534,
     "variocolor": true
    }
   ]
@@ -4865,39 +3559,26 @@
   "Aerodactyl": "Aerodactyl",
   "Alolan Diglett": "Diglett de Alola",
   "Alolan Exeggutor": "Exeggutor de Alola",
-  "Alolan Geodude": "Geodude de Alola",
   "Alolan Marowak": "Marowak de Alola",
-  "Alolan Sandshrew": "Sandshrew de Alola",
   "Anorith": "Anorith",
-  "Applin": "Applin",
-  "Arbok": "Arbok",
-  "Arcanine": "Arcanine",
   "Archen": "Archen",
   "Ariados": "Ariados",
   "Aron": "Aron",
   "Audino": "Audino",
   "Axew": "Axew",
-  "Azumarill": "Azumarill",
   "Bagon": "Bagon",
   "Baltoy": "Baltoy",
   "Barboach": "Barboach",
-  "Beartic": "Beartic",
   "Beldum": "Beldum",
   "Bidoof": "Bidoof",
   "Binacle": "Binacle",
-  "Blastoise": "Blastoise",
-  "Blaziken": "Blaziken",
-  "Blissey": "Blissey",
-  "Bramblin": "Bramblin",
   "Breloom": "Breloom",
   "Bulbasaur": "Bulbasaur",
   "Buneary": "Buneary",
   "Bunnelby": "Bunnelby",
   "Cacturne": "Cacturne",
-  "Catch 10 Dark-type Pokémon": "Captura 10 Pokémon de tipo Siniestro",
   "Catch 10 Fire-type Pokémon": "Captura 10 Pokémon de tipo Fuego",
   "Catch 10 Flying-type Pokémon": "Captura 10 Pokémon de tipo Volador",
-  "Catch 10 Ghost-type Pokémon": "Captura 10 Pokémon de tipo Fantasma",
   "Catch 10 Grass-type Pokémon": "Captura 10 Pokémon de tipo Planta",
   "Catch 10 Ice-type Pokémon": "Captura 10 Pokémon de tipo Hielo",
   "Catch 10 Normal-type Pokémon": "Captura 10 Pokémon de tipo Normal",
@@ -4912,41 +3593,27 @@
   "Catch 8 Pokémon": "Captura 8 Pokémon",
   "Catch a Ditto": "Captura 1 Ditto",
   "Catch a Dragon-type Pokémon": "Captura 1 Pokémon de tipo Dragón",
-  "Charizard": "Charizard",
   "Charmander": "Charmander",
-  "Chesnaught": "Chesnaught",
-  "Cinderace": "Cinderace",
   "Clamperl": "Clamperl",
   "Clauncher": "Clauncher",
-  "Claydol": "Claydol",
   "Clefairy": "Clefairy",
   "Cloyster": "Cloyster",
   "Combee": "Combee",
   "Cottonee": "Cottonee",
   "Cranidos": "Cranidos",
-  "Crawdaunt": "Crawdaunt",
   "Croagunk": "Croagunk",
   "Cutiefly": "Cutiefly",
   "Darumaka": "Darumaka",
-  "Decidueye": "Decidueye",
   "Dedenne": "Dedenne",
   "Defeat a Team GO Rocket Grunt": "Derrota a 1 Recluta del Team GO Rocket",
-  "Deino": "Deino",
-  "Delphox": "Delphox",
-  "Dewgong": "Dewgong",
   "Dewpider": "Dewpider",
   "Diggersby": "Diggersby",
   "Diglett": "Diglett",
   "Doduo": "Doduo",
-  "Donphan": "Donphan",
-  "Dragonite": "Dragonite",
   "Dratini": "Dratini",
-  "Dreepy": "Dreepy",
-  "Drifloon": "Drifloon",
   "Drowzee": "Drowzee",
   "Ducklett": "Ducklett",
   "Dunsparce": "Dunsparce",
-  "Duskull": "Duskull",
   "Earn 10000 Stardust": "Consigue 10.000 Polvos Estelares",
   "Earn 10000 XP": "Gana 10.000 PX",
   "Earn 2 Candies walking with your buddy": "Consigue 2 Caramelos caminando con tu compañero",
@@ -4954,70 +3621,41 @@
   "Eelektrik": "Eelektrik",
   "Eevee": "Eevee",
   "Electabuzz": "Electabuzz",
-  "Electrike": "Electrike",
-  "Electrode": "Electrode",
   "Elgyem": "Elgyem",
-  "Emboar": "Emboar",
   "Emolga": "Emolga",
-  "Empoleon": "Empoleon",
   "Espurr": "Espurr",
   "Evolve a Pokémon": "Haz evolucionar 1 Pokémon",
-  "Excadrill": "Excadrill",
-  "Explore 1 km": "Explora 1 km",
   "Explore 2 km": "Explora 2 km",
   "Feebas": "Feebas",
-  "Feraligatr": "Feraligatr",
   "Ferroseed": "Ferroseed",
   "Fidough": "Fidough",
-  "Flamigo": "Flamigo",
   "Flareon": "Flareon",
-  "Fletchinder": "Fletchinder",
   "Fletchling": "Fletchling",
-  "Frigibax": "Frigibax",
   "Frillish": "Frillish",
   "Gabite": "Gabite",
-  "Galarian Ponyta": "Ponyta de Galar",
   "Galarian Slowpoke": "Slowpoke de Galar",
   "Galarian Stunfisk": "Stunfisk de Galar",
   "Galarian Zigzagoon": "Zigzagoon de Galar",
-  "Gastly": "Gastly",
   "Gible": "Gible",
   "Glameow": "Glameow",
   "Golden Razz Berry": "Baya Frambu dorada",
-  "Golduck": "Golduck",
-  "Golett": "Golett",
-  "Goomy": "Goomy",
   "Great Ball": "Super Ball",
-  "Greavard": "Greavard",
-  "Greninja": "Greninja",
   "Growlithe": "Growlithe",
   "Grumpig": "Grumpig",
   "Hatch 2 Eggs": "Haz eclosionar 2 Huevos",
   "Hatch 5 Eggs": "Haz eclosionar 5 Huevos",
   "Hatch an Egg": "Haz eclosionar 1 Huevo",
-  "Haunter": "Haunter",
   "Herdier": "Herdier",
   "Hippopotas": "Hippopotas",
   "Hisuian Growlithe": "Growlithe de Hisui",
   "Hisuian Voltorb": "Voltorb de Hisui",
-  "Honedge": "Honedge",
   "Houndour": "Houndour",
-  "Hypno": "Hypno",
-  "Incineroar": "Incineroar",
-  "Infernape": "Infernape",
   "Inkay": "Inkay",
-  "Inteleon": "Inteleon",
-  "Jangmo-o": "Jangmo-o",
   "Jigglypuff": "Jigglypuff",
   "Jolteon": "Jolteon",
   "Kabuto": "Kabuto",
-  "Kabutops": "Kabutops",
-  "Kadabra": "Kadabra",
-  "Klawf": "Klawf",
-  "Lampent": "Lampent",
   "Lapras": "Lapras",
   "Larvitar": "Larvitar",
-  "Leavanny": "Leavanny",
   "Lechonk": "Lechonk",
   "Ledian": "Ledian",
   "Lickitung": "Lickitung",
@@ -5027,8 +3665,8 @@
   "Litleo": "Litleo",
   "Litten": "Litten",
   "Lombre": "Lombre",
+  "Ludicolo": "Ludicolo",
   "Luxio": "Luxio",
-  "Machoke": "Machoke",
   "Magikarp": "Magikarp",
   "Magmar": "Magmar",
   "Magneton": "Magneton",
@@ -5048,30 +3686,17 @@
   "Make an Excellent Throw": "Haz un lanzamiento excelente",
   "Makuhita": "Makuhita",
   "Marill": "Marill",
-  "Marowak": "Marowak",
-  "Maschiff": "Maschiff",
   "Mawile": "Mawile",
-  "Medicham": "Medicham",
-  "Mega Evolve a Pokémon": "Haz megaevolucionar 1 Pokémon",
-  "Meganium": "Meganium",
-  "Meowscarada": "Meowscarada",
   "Meowth": "Meowth",
   "Metang": "Metang",
   "Minccino": "Minccino",
-  "Murkrow": "Murkrow",
   "Nacli": "Nacli",
   "Natu": "Natu",
-  "Nickit": "Nickit",
   "Nincada": "Nincada",
-  "Noctowl": "Noctowl",
   "Nuzleaf": "Nuzleaf",
-  "Nymble": "Nymble",
   "Octillery": "Octillery",
   "Omanyte": "Omanyte",
-  "Omastar": "Omastar",
   "Oshawott": "Oshawott",
-  "Persian": "Persian",
-  "Petilil": "Petilil",
   "Pidgey": "Pidgey",
   "Pidove": "Pidove",
   "Pikipek": "Pikipek",
@@ -5080,45 +3705,30 @@
   "Poffin": "Pokocho",
   "Poké Ball": "Poké Ball",
   "Poliwag": "Poliwag",
-  "Ponyta": "Ponyta",
-  "Poochyena": "Poochyena",
   "Popplio": "Popplio",
   "Power up Pokémon 15 times": "Da más poder a un Pokémon 15 veces",
   "Power up Pokémon 3 times": "Da más poder a un Pokémon 3 veces",
   "Power up Pokémon 5 times": "Da más poder a un Pokémon 5 veces",
   "Power up Pokémon 7 times": "Da más poder a un Pokémon 7 veces",
   "Power up Water-type Pokémon 10 times": "Da más poder a Pokémon de tipo Agua 10 veces",
-  "Primarina": "Primarina",
   "Psyduck": "Psyduck",
-  "Purrloin": "Purrloin",
-  "Quaquaval": "Quaquaval",
   "Ralts": "Ralts",
   "Rapidash": "Rapidash",
   "Rare Candy": "Caramelo Raro",
-  "Rare Candy XL": "Caramelo Raro ++",
   "Razz Berry": "Baya Frambu",
   "Remoraid": "Remoraid",
-  "Rillaboom": "Rillaboom",
   "Roggenrola": "Roggenrola",
   "Rowlet": "Rowlet",
-  "Samurott": "Samurott",
   "Sandshrew": "Sandshrew",
-  "Sceptile": "Sceptile",
   "Scyther": "Scyther",
-  "Seadra": "Seadra",
   "Seaking": "Seaking",
   "Sealeo": "Sealeo",
-  "Seedot": "Seedot",
   "Send 3 Gifts and add a sticker to each": "Envía 3 regalos y añade una pegatina a cada uno",
-  "Send 3 Gifts to friends": "Envía 3 regalos a amigos",
   "Sentret": "Sentret",
-  "Serperior": "Serperior",
   "Shellder": "Shellder",
   "Shieldon": "Shieldon",
   "Shuppet": "Shuppet",
   "Silver Pinap Berry": "Baya Pinia plateada",
-  "Skeledirge": "Skeledirge",
-  "Skiddo": "Skiddo",
   "Skwovet": "Skwovet",
   "Slowbro": "Slowbro",
   "Slowpoke": "Slowpoke",
@@ -5131,13 +3741,12 @@
   "Spearow": "Spearow",
   "Spheal": "Spheal",
   "Spin 3 PokéStops or Gyms": "Da vueltas a 3 fotodiscos en Poképaradas o Gimnasios",
-  "Spin 5 PokéStops": "Da vueltas a 5 fotodiscos en Poképaradas",
   "Spin 5 PokéStops or Gyms": "Da vueltas a 5 fotodiscos en Poképaradas o Gimnasios",
-  "Spin a PokéStop you haven't visited before": "Da vueltas a 1 fotodisco en una Poképarada donde no hayas estado antes",
   "Spinda 6": "Spinda",
   "Spinda 7": "Spinda",
   "Squirtle": "Squirtle",
   "Stantler": "Stantler",
+  "Staraptor": "Staraptor",
   "Staravia": "Staravia",
   "Starmie": "Starmie",
   "Staryu": "Staryu",
@@ -5146,7 +3755,6 @@
   "Stunky": "Stunky",
   "Sudowoodo": "Sudowoodo",
   "Swablu": "Swablu",
-  "Swampert": "Swampert",
   "Swinub": "Swinub",
   "Taillow": "Taillow",
   "Take a snapshot of a wild Pokémon": "Consigue una instantánea de un Pokémon en estado salvaje",
@@ -5156,29 +3764,19 @@
   "Tepig": "Tepig",
   "Tirtouga": "Tirtouga",
   "Togetic": "Togetic",
-  "Torterra": "Torterra",
-  "Toxicroak": "Toxicroak",
   "Trade a Pokémon": "Intercambia 1 Pokémon",
   "Tranquill": "Tranquill",
   "Trapinch": "Trapinch",
   "Trubbish": "Trubbish",
-  "Typhlosion": "Typhlosion",
+  "Tyranitar": "Tyranitar",
   "Ultra Ball": "Ultra Ball",
-  "Ursaring": "Ursaring",
   "Use 5 Berries to help catch Pokémon": "Usa 5 bayas para ayudarte a capturar Pokémon",
-  "Use a Lure Module at a PokéStop": "Usa 1 Módulo Cebo en una Poképarada",
-  "Use an Incense": "Usa un Incienso",
   "Vanillite": "Vanillite",
   "Vaporeon": "Vaporeon",
-  "Venomoth": "Venomoth",
-  "Venusaur": "Venusaur",
   "Vibrava": "Vibrava",
   "Voltorb": "Voltorb",
   "Vulpix": "Vulpix",
   "Wailmer": "Wailmer",
-  "Weezing": "Weezing",
-  "Whirlipede": "Whirlipede",
-  "Whiscash": "Whiscash",
   "Wimpod": "Wimpod",
   "Win 3 raids": "Gana en 3 incursiones",
   "Win 5 raids": "Gana en 5 incursiones",
@@ -5188,8 +3786,6 @@
   "Wingull": "Wingull",
   "Woobat": "Woobat",
   "Wooloo": "Wooloo",
-  "Xatu": "Xatu",
-  "Yamask": "Yamask",
   "Yamper": "Yamper",
   "Yanma": "Yanma",
   "Yungoos": "Yungoos",
