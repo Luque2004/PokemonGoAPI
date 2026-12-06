@@ -1,7 +1,7 @@
 {
  "fuente": "Agenda visual (eventos «Pokémon GO:» de su base de datos)",
  "zonaHoraria": "Europe/Madrid",
- "copiaDeLaAgenda": "2026-11-29T23:10:36.000Z",
+ "copiaDeLaAgenda": "2026-12-06T23:10:05.000Z",
  "eventos": [
   {
    "titulo": "Pokémon GO × Duolingo (Investigación temporal)",
@@ -15,67 +15,6 @@
    "dePago": [],
    "texto": "Haz al menos una lección de Duolingo al día durante siete días distintos en «La fiesta Pokémon de Duo» y conseguirás un código para una Investigación temporal gratis, que se canjea en la Tienda web de Pokémon GO. Da PX, Polvo Estelar y encuentros con Pikachu, Meowth, Chatot y Lucario con fondo especial (pueden salir variocolor), y estrena la etiqueta de idioma. Únete a la misión de Duolingo hasta el lun 21 de dic. a las 23:59, completa las 7 lecciones hasta el mar 29 a las 23:59 y termina la investigación antes del jue 31 a las 23:59.",
    "noticia": "https://pokemongo.com/es/news/duolingo-2026"
-  },
-  {
-   "titulo": "Twilight Wishes",
-   "tipo": "Evento",
-   "inicio": "2026-11-24T10:00:00+01:00",
-   "fin": "2026-11-30T20:00:00+01:00",
-   "bonificaciones": [
-    "Más prob. variocolor Staryu y Elgyem"
-   ],
-   "pasesGratis": "",
-   "goPassGratis": [
-    "Más prob. de Pokémon Lucky en intercambios y de Amigos Lucky (rango 1)",
-    "×2 Polvos estelares al capturar (rango 10)",
-    "encuentros con Pokémon del evento",
-    "Pieza Estrella",
-    "Caramelo Raro",
-    "Energía Mega de Beedrill, Houndoom, Sableye y Manectric",
-    "recompensas hasta el mié 2 de diciembre a las 20:00"
-   ],
-   "incursiones": [
-    "Pikachu con corona solar y lunar (1★)",
-    "Espeon con bufanda solar y Umbreon con bufanda lunar (3★)",
-    "Mega Beedrill, Mega Houndoom, Mega Sableye y Mega Manectric (Megaincursiones)"
-   ],
-   "dePago": [
-    {
-     "nombre": "GO Pass Deluxe: Twilight Wishes",
-     "precio": "≈ 5,49 €; ≈ 7,69 € con +6 rangos, que da hasta el rango 7",
-     "da": [
-      "×3 Polvos estelares al capturar en el rango 10 (en vez de ×2)",
-      "más encuentros con Pokémon del evento",
-      "pose de avatar del evento",
-      "Piezas Estrella",
-      "Pases de Combate Prémium",
-      "en la tienda web de regalo: 10 Ultra Balls, 5 Revivir Máx., 1 Pase de Combate Prémium (2 con +6 rangos) y 5 Pociones Máx.",
-      "Ultra Box web (+6 rangos): 20 Ultra Balls, 10 Revivir Máx., 10 Pociones Máx. y 5 Pases de Combate Prémium"
-     ],
-     "estrellas": 2,
-     "valoracion": "Solo si vas a completar el GO Pass entero o quieres los Pases de Combate Prémium y la pose de avatar."
-    }
-   ],
-   "texto": "Evento bajo el cielo estrellado con Staryu, Elgyem, Clefairy y Rockruff en estado salvaje. Final de la temporada: Pokémon de Twilight Trails en investigaciones de campo (Applin y Maschiff hasta el jue 26 a las 10:00; después Gengar y Drifblim con disfraces de Halloween y Bramblin).",
-   "noticia": "https://pokemongo.com/news/twilight-wishes-2026"
-  },
-  {
-   "titulo": "Lunes Max – Cryogonal",
-   "tipo": "Combates Max",
-   "inicio": "2026-11-30T06:00:00+01:00",
-   "fin": "2026-11-30T21:00:00+01:00",
-   "bonificaciones": [
-    "Power Spots se renuevan más rápido",
-    "Más Power Spots activos que el resto de la semana"
-   ],
-   "pasesGratis": "",
-   "goPassGratis": [],
-   "incursiones": [
-    "Cryogonal Dinamax (Combate Max, del 30 de nov. al 6 de dic.)"
-   ],
-   "dePago": [],
-   "texto": "🎯 ¿Vale la pena?: ★★★★☆ — Sí. Cryogonal Dinamax es el n.º 5 de los atacantes de Hielo en Combates Max (80 % del n.º 1, Weavile Dinamax) y sirve contra jefes de tipo Dragón, Volador, Tierra y Planta. Como tanque no destaca. Captura varios para juntar caramelos y sube uno. Lunes Max de 6:00 a 21:00 (hora local).",
-   "noticia": "https://leekduck.com/events/max-mondays-2026-11-30/"
   },
   {
    "titulo": "Tropical Paradise",
@@ -122,70 +61,6 @@
    ],
    "texto": "Debuta Pyukumuku y Mega Slowbro puede alcanzar por primera vez el Nivel Super Máx. Del 4 dic. 10:00 al 7 dic. 20:00 aparecen además Hoppip, Lotad y Shroomish; Slowpoke, Shellder, Wingull y Slakoth salvajes todo el evento.",
    "noticia": "https://pokemongo.com/en/news/tropical-paradise-2026"
-  },
-  {
-   "titulo": "Hora de Incursiones – Regidrago",
-   "tipo": "Incursiones",
-   "inicio": "2026-12-02T18:00:00+01:00",
-   "fin": "2026-12-02T19:00:00+01:00",
-   "bonificaciones": [],
-   "pasesGratis": "",
-   "goPassGratis": [],
-   "incursiones": [],
-   "dePago": [],
-   "texto": "Hora de Incursiones de 18:00 a 19:00 (hora local) con más incursiones de 5★ de Regidrago.",
-   "noticia": "https://leekduck.com/events/raidhour20261202/"
-  },
-  {
-   "titulo": "Hora Destacada – Wimpod",
-   "tipo": "Hora Destacada",
-   "inicio": "2026-12-03T18:00:00+01:00",
-   "fin": "2026-12-03T19:00:00+01:00",
-   "bonificaciones": [
-    "×2 Caramelos al transferir"
-   ],
-   "pasesGratis": "",
-   "goPassGratis": [],
-   "incursiones": [],
-   "dePago": [],
-   "texto": "Hora Destacada de 18:00 a 19:00 (hora local): Wimpod aparece más a menudo en estado salvaje.",
-   "noticia": "https://leekduck.com/events/pokemonspotlighthour2026-12-03/"
-  },
-  {
-   "titulo": "Max Battle Day – Gigantamax Inteleon",
-   "tipo": "Combates Max",
-   "inicio": "2026-12-05T14:00:00+01:00",
-   "fin": "2026-12-05T17:00:00+01:00",
-   "bonificaciones": [
-    "×8 Partículas Max en Power Spots",
-    "Todos los Power Spots con Combates Gigamax",
-    "Power Spots se renuevan más rápido y hay más activos",
-    "Límite de Partículas Max 1.600",
-    "Hasta 3 intercambios especiales",
-    "De 0:00 a 17:00: ×2 Partículas Max al explorar y ¼ de distancia para recibirlas"
-   ],
-   "pasesGratis": "Límite diario de incursiones remotas de 10 a 20 (del 5 dic. 1:00 al 6 dic. 5:00, hora de España)",
-   "goPassGratis": [],
-   "incursiones": [
-    "Inteleon Gigamax (Combates Max de 6★; primera vez que puede ser variocolor)"
-   ],
-   "dePago": [
-    {
-     "nombre": "Entrada",
-     "precio": "≈ 5,49 €",
-     "da": [
-      "Investigación cronometrada exclusiva (de 14:00 a 17:00)",
-      "1 Max Mushroom",
-      "25.000 PX",
-      "6.400 Partículas Max",
-      "×2 PX en Combates Max; Ultra Ticket Box (≈ 5,49 €): entrada + 800 Partículas Max"
-     ],
-     "estrellas": 3,
-     "valoracion": "Compensa si vas a jugar las 3 horas de Combates Max y quieres Partículas Max y PX."
-    }
-   ],
-   "texto": "Max Battle Day con Inteleon Gigamax de 14:00 a 17:00 (hora local). Por primera vez puede salir Inteleon Gigamax variocolor.",
-   "noticia": "https://pokemongo.com/en/news/gigantamax-inteleon-max-battle-day-2026"
   },
   {
    "titulo": "Lunes Max – Deino",
@@ -408,6 +283,38 @@
    "noticia": "https://leekduck.com/events/pokemonspotlighthour2026-12-17/"
   },
   {
+   "titulo": "Raid Day – Clones y Mewtwo Acorazado",
+   "tipo": "Evento",
+   "inicio": "2026-12-19T00:00:00+01:00",
+   "fin": "2026-12-19T23:59:00+01:00",
+   "bonificaciones": [
+    "6 Pases de incursión gratis"
+   ],
+   "pasesGratis": "Hasta 6 Pases de incursión gratis al girar fotodiscos de Gimnasios (sáb 19, todo el día) · Límite de incursiones remotas subido a 20 (del vie 18 dic. 11:00 al dom 20 dic. 10:59)",
+   "goPassGratis": [],
+   "incursiones": [
+    "De 6:00 a 21:00, salvo de 14:00 a 17:00: 1★ Clon de Pikachu",
+    "3★ Clon de Venusaur, Clon de Charizard y Clon de Blastoise",
+    "De 14:00 a 17:00: 5★ Mewtwo Acorazado (conoce Onda Mental)"
+   ],
+   "dePago": [
+    {
+     "nombre": "Entrada del evento",
+     "precio": "≈ 5,49 €; mismo precio en la Caja Ultra de la tienda web, que añade 1 Pase de Combate Prémium",
+     "da": [
+      "hasta 14 Pases de incursión al girar fotodiscos",
+      "más probabilidad de Caramelo Raro XL en incursiones",
+      "+50 % PX en incursiones",
+      "×2 Polvos estelares en incursiones"
+     ],
+     "estrellas": 3,
+     "valoracion": "Solo si vas a hacer muchas incursiones ese día; el Mewtwo Acorazado y los clones se consiguen igual sin pagar."
+    }
+   ],
+   "texto": "Vuelven los Pokémon clon y Mewtwo Acorazado. No habrá variocolores de ellos.",
+   "noticia": "https://pokemongo.com/en/news/clone-special-raid-day-2026"
+  },
+  {
    "titulo": "Lunes Max – Sandshrew de Alola",
    "tipo": "Combates Max",
    "inicio": "2026-12-21T06:00:00+01:00",
@@ -424,6 +331,55 @@
    "dePago": [],
    "texto": "🎯 ¿Vale la pena?: ★☆☆☆☆ — No. Sandshrew de Alola y su evolución no aparecen en ninguna lista de mejores atacantes ni tanques de Combates Max. Solo para completar la Pokédex o conseguir Partículas Max. Lunes Max de 6:00 a 21:00 (hora local).",
    "noticia": "https://leekduck.com/events/max-mondays-2026-12-21/"
+  },
+  {
+   "titulo": "Fiestas invernales (Winter Holiday)",
+   "tipo": "Evento",
+   "inicio": "2026-12-22T10:00:00+01:00",
+   "fin": "2026-12-28T20:00:00+01:00",
+   "bonificaciones": [
+    "Hito rango 1 del GO Pass: Huevos a ½ distancia en incubadora",
+    "Hito rango 20: ×1,5 PX en incursiones"
+   ],
+   "pasesGratis": "",
+   "goPassGratis": [
+    "Encuentros con Pokémon del evento",
+    "Pase de Combate Prémium",
+    "Bayas Frambu doradas",
+    "Megaenergía de Glalie",
+    "Sin límite diario de puntos de GO del sáb 26 dic. 0:00 al lun 28 dic. 20:00",
+    "Más tareas desde el vie 25 dic. 10:00",
+    "reclamar antes del 30 dic. 20:00"
+   ],
+   "incursiones": [
+    "1★: Dedenne, Wooloo y Rolycoly con estilo invernal",
+    "3★: Sudowoodo, Tangrowth, Charjabug y Clodsire con estilo invernal",
+    "Mega-Glalie (Mega incursiones del 23 dic. 6:00 al 29 dic. 22:00, según Leek Duck)"
+   ],
+   "dePago": [
+    {
+     "nombre": "GO Pass Deluxe: Fiestas invernales",
+     "precio": "≈ 5,49 €; ≈ 7,69 € con +6 rangos y alcanza el rango 7",
+     "da": [
+      "más encuentros con Pokémon del evento",
+      "objeto temático para el avatar",
+      "Megaenergía de Glalie",
+      "Pases de Combate Prémium",
+      "hito rango 1: ×2 Polvos estelares al abrir regalos",
+      "hito rango 20: 1 Pase de incursión extra al día al girar fotodiscos. En la tienda web: 10 Ultra Balls",
+      "5 Revivires Máximos",
+      "5 Pociones Máximas",
+      "1 Pase de Combate Prémium (2 con +6 rangos); Ultra Box (+6 rangos, solo web): 20 Ultra Balls",
+      "10 Revivires Máximos",
+      "10 Pociones Máximas",
+      "5 Pases de Combate Prémium"
+     ],
+     "estrellas": 2,
+     "valoracion": "Solo si quieres sacar partido a Mega-Glalie y los Pases de Combate Prémium; lo exclusivo es sobre todo comodidad."
+    }
+   ],
+   "texto": "Debutan Tangela, Tangrowth, Wooper de Paldea y Clodsire con estilo invernal, y Rolycoly variocolor. Mega-Glalie puede llegar por primera vez al nivel Supermáximo y gana Rayo Hielo+. En estado salvaje: Delibird con lazo festivo, Vanillite y Cryogonal; la investigación de campo da Swinub, Delibird, Cetoddle y Megaenergía de Glalie.",
+   "noticia": "https://pokemongo.com/en/news/winter-holiday-2026"
   },
   {
    "titulo": "Hora de Incursiones – Lugia",
@@ -452,6 +408,37 @@
    "dePago": [],
    "texto": "Hora Destacada de 18:00 a 19:00 (hora local): Delibird aparece más a menudo en estado salvaje.",
    "noticia": "https://leekduck.com/events/pokemonspotlighthour2026-12-24/"
+  },
+  {
+   "titulo": "Día de eclosiones – Chingling",
+   "tipo": "Especial",
+   "inicio": "2026-12-26T11:00:00+01:00",
+   "fin": "2026-12-26T17:00:00+01:00",
+   "bonificaciones": [
+    "×2 Caramelos al eclosionar Huevos",
+    "Huevos a ½ distancia",
+    "Más probabilidad de Chingling variocolor al eclosionar",
+    "Más probabilidad de Huevos de 2 km en PokéParadas (los bonus de distancia y caramelos no se acumulan con otros eventos ni Pases de GO)"
+   ],
+   "pasesGratis": "",
+   "goPassGratis": [],
+   "incursiones": [],
+   "dePago": [
+    {
+     "nombre": "Investigación temporal de pago",
+     "precio": "≈ 2,19 €; mismo precio en el Ultrapack de entradas de la tienda web, que añade 1 Huevo Suerte",
+     "da": [
+      "Huevos a ¼ distancia",
+      "1 Trozo Estrella",
+      "2 Superincubadoras",
+      "más recompensas"
+     ],
+     "estrellas": 2,
+     "valoracion": "Solo si quieres sacar muchos Chingling o aprovechar las incubadoras; barato, pero lo importante ya es gratis."
+    }
+   ],
+   "texto": "Chingling eclosiona mucho más de Huevos de 2 km. Hay una investigación temporal gratis (incubadora y PX) que hay que completar antes de las 17:00.",
+   "noticia": "https://pokemongo.com/en/news/chingling-hatch-day-2026"
   },
   {
    "titulo": "Lunes Max – Magikarp",
