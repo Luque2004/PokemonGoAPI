@@ -1,7 +1,7 @@
 {
  "fuente": "Agenda visual (eventos «Pokémon GO:» de su base de datos)",
  "zonaHoraria": "Europe/Madrid",
- "copiaDeLaAgenda": "2026-12-06T23:10:05.000Z",
+ "copiaDeLaAgenda": "2026-12-13T23:09:15.000Z",
  "eventos": [
   {
    "titulo": "Pokémon GO × Duolingo (Investigación temporal)",
@@ -15,70 +15,6 @@
    "dePago": [],
    "texto": "Haz al menos una lección de Duolingo al día durante siete días distintos en «La fiesta Pokémon de Duo» y conseguirás un código para una Investigación temporal gratis, que se canjea en la Tienda web de Pokémon GO. Da PX, Polvo Estelar y encuentros con Pikachu, Meowth, Chatot y Lucario con fondo especial (pueden salir variocolor), y estrena la etiqueta de idioma. Únete a la misión de Duolingo hasta el lun 21 de dic. a las 23:59, completa las 7 lecciones hasta el mar 29 a las 23:59 y termina la investigación antes del jue 31 a las 23:59.",
    "noticia": "https://pokemongo.com/es/news/duolingo-2026"
-  },
-  {
-   "titulo": "Tropical Paradise",
-   "tipo": "Evento",
-   "inicio": "2026-12-01T10:00:00+01:00",
-   "fin": "2026-12-07T20:00:00+01:00",
-   "bonificaciones": [
-    "Hito rango 10 del GO Pass: ×2 PX en incursiones",
-    "Hito rango 20: ×5 Energía Mega de Slowbro al pasear con Slowpoke, Slowbro o Slowking de compañero tras Megaevolucionar a Slowbro"
-   ],
-   "pasesGratis": "",
-   "goPassGratis": [
-    "Encuentros con Pokémon del evento",
-    "Huevo Suerte",
-    "Caramelo Raro",
-    "Energía Mega de Slowbro",
-    "reclamar recompensas antes del 9 dic. 20:00"
-   ],
-   "incursiones": [
-    "Pyukumuku (3★, desde el debut, puede ser variocolor)",
-    "Mega Slowbro (Mega incursiones del 2 dic. 6:00 al 8 dic. 22:00; puede llegar al Nivel Super Máx.)",
-    "1★: Diglett de Alola, Frillish, Sandygast"
-   ],
-   "dePago": [
-    {
-     "nombre": "GO Pass Deluxe: Tropical Paradise",
-     "precio": "≈ 5,49 €; ≈ 7,69 € con +6 rangos y alcanza el rango 7",
-     "da": [
-      "encuentros extra con Pokémon del evento",
-      "Incienso",
-      "Energía Mega de Slowbro",
-      "Pases de Combate Prémium",
-      "recompensas adicionales de ambas vías. En la tienda web: 10 Ultra Balls",
-      "5 Max Revives",
-      "5 Max Potions",
-      "1 Pase de Combate Prémium (2 con +6 rangos); Ultra Box (solo web): 20 Ultra Balls",
-      "10 Max Revives",
-      "10 Max Potions",
-      "5 Pases de Combate Prémium"
-     ],
-     "estrellas": 2,
-     "valoracion": "Solo si quieres sacar partido a Slowbro Mega y los Pases de Combate Prémium; lo exclusivo es sobre todo comodidad."
-    }
-   ],
-   "texto": "Debuta Pyukumuku y Mega Slowbro puede alcanzar por primera vez el Nivel Super Máx. Del 4 dic. 10:00 al 7 dic. 20:00 aparecen además Hoppip, Lotad y Shroomish; Slowpoke, Shellder, Wingull y Slakoth salvajes todo el evento.",
-   "noticia": "https://pokemongo.com/en/news/tropical-paradise-2026"
-  },
-  {
-   "titulo": "Lunes Max – Deino",
-   "tipo": "Combates Max",
-   "inicio": "2026-12-07T06:00:00+01:00",
-   "fin": "2026-12-07T21:00:00+01:00",
-   "bonificaciones": [
-    "Power Spots se renuevan más rápido",
-    "Más Power Spots activos que el resto de la semana"
-   ],
-   "pasesGratis": "",
-   "goPassGratis": [],
-   "incursiones": [
-    "Deino Dinamax (Combate Max, del 7 al 13 de dic.)"
-   ],
-   "dePago": [],
-   "texto": "🎯 ¿Vale la pena?: ★★★★☆ — Sí. Hydreigon Dinamax (evolución de Deino) es el n.º 2 de los atacantes Siniestro en Combates Max (87 % del n.º 1) y el n.º 6 de Dragón (72 %); Zweilous Dinamax es el n.º 10 de Siniestro (56 %). Captura varios Deino para juntar caramelos y evoluciona uno. Lunes Max de 6:00 a 21:00 (hora local).",
-   "noticia": "https://leekduck.com/events/max-mondays-2026-12-07/"
   },
   {
    "titulo": "Pokémon Champions Celebration",
@@ -129,21 +65,6 @@
    "noticia": "https://pokemongo.com/en/news/pokemon-champions-celebration-event-2026"
   },
   {
-   "titulo": "Hora Destacada – Starly",
-   "tipo": "Hora Destacada",
-   "inicio": "2026-12-10T18:00:00+01:00",
-   "fin": "2026-12-10T19:00:00+01:00",
-   "bonificaciones": [
-    "×2 Polvos estelares al capturar"
-   ],
-   "pasesGratis": "",
-   "goPassGratis": [],
-   "incursiones": [],
-   "dePago": [],
-   "texto": "Hora Destacada de 18:00 a 19:00 (hora local): Starly aparece más a menudo en estado salvaje.",
-   "noticia": "https://leekduck.com/events/pokemonspotlighthour2026-12-10/"
-  },
-  {
    "titulo": "Minior Showers (Gemínidas)",
    "tipo": "Lluvia de meteoros",
    "inicio": "2026-12-11T17:00:00+01:00",
@@ -157,84 +78,6 @@
    "dePago": [],
    "texto": "Lluvia de meteoros Gemínidas: Minior (forma meteoro) en estado salvaje, con más apariciones cada día de 17:00 a 21:00. Debutan dos núcleos de Minior, uno exclusivo del hemisferio norte y otro del sur (colores aún sin confirmar).",
    "noticia": "https://leekduck.com/events/minior-showers-geminids-2026/"
-  },
-  {
-   "titulo": "Día de la Comunidad (día 1 – Vulpix, Grookey, Scorbunny, Lechonk y Tinkatink)",
-   "tipo": "Día de la Comunidad",
-   "inicio": "2026-12-12T14:00:00+01:00",
-   "fin": "2026-12-12T17:00:00+01:00",
-   "bonificaciones": [
-    "×2 PX al capturar",
-    "×2 Polvos estelares al capturar",
-    "×2 Caramelos al capturar",
-    "×2 prob. Caramelos++ al capturar (nivel 31+)",
-    "Huevos a ½ distancia",
-    "Incienso 3 h",
-    "Módulos Cebo 1 h",
-    "2 intercambios especiales al día",
-    "−50 % Polvos estelares en intercambios (estos últimos, del sáb 12 a las 9:00 al dom 13 a las 21:00)",
-    "Evolución de Bisharp a Kingambit tras derrotar 1 jefe de tipo Siniestro o Acero con Bisharp de compañero (sáb 9:00 a dom 21:00)"
-   ],
-   "pasesGratis": "",
-   "goPassGratis": [],
-   "incursiones": [],
-   "dePago": [
-    {
-     "nombre": "Investigación especial del Día de la Comunidad de diciembre",
-     "precio": "≈ 5,49 €",
-     "da": [
-      "encuentros con Pokémon de los Días de la Comunidad de 2026 con fondo especial",
-      "1 MT Rápida Élite",
-      "1 MT Cargada Élite",
-      "1 Radar Rocket",
-      "más recompensas",
-      "sin medalla. También en la tienda web como Caja Ultra del Día de la Comunidad (≈ 5,49 €): 1 Pase de Combate Prémium + 1 ticket de investigación especial"
-     ],
-     "estrellas": 3,
-     "valoracion": "Solo si te faltan Pokémon de los Días de la Comunidad de 2026 con fondo especial o quieres las MT Élite; si no, la parte gratuita ya da casi todo."
-    }
-   ],
-   "texto": "Vuelven los Pokémon de los Días de la Comunidad de 2026, con un conjunto distinto cada día (sábado: Vulpix, Vulpix de Alola, Grookey, Scorbunny, Lechonk y Tinkatink, y quizá Piplup). Los ataques exclusivos al evolucionar están disponibles del sáb 12 a las 9:00 al dom 13 a las 21:00.",
-   "noticia": "https://pokemongo.com/en/news/community-day-december-2026"
-  },
-  {
-   "titulo": "Día de la Comunidad (día 2 – Zorua, Pawniard, Sobble, Nickit y Frigibax)",
-   "tipo": "Día de la Comunidad",
-   "inicio": "2026-12-13T14:00:00+01:00",
-   "fin": "2026-12-13T17:00:00+01:00",
-   "bonificaciones": [
-    "×2 PX al capturar",
-    "×2 Polvos estelares al capturar",
-    "×2 Caramelos al capturar",
-    "×2 prob. Caramelos++ al capturar (nivel 31+)",
-    "Huevos a ½ distancia",
-    "Incienso 3 h",
-    "Módulos Cebo 1 h",
-    "2 intercambios especiales al día",
-    "−50 % Polvos estelares en intercambios (estos últimos, del sáb 12 a las 9:00 al dom 13 a las 21:00)",
-    "Evolución de Bisharp a Kingambit tras derrotar 1 jefe de tipo Siniestro o Acero con Bisharp de compañero (sáb 9:00 a dom 21:00)"
-   ],
-   "pasesGratis": "",
-   "goPassGratis": [],
-   "incursiones": [],
-   "dePago": [
-    {
-     "nombre": "Investigación especial del Día de la Comunidad de diciembre",
-     "precio": "≈ 5,49 €",
-     "da": [
-      "encuentros con Pokémon de los Días de la Comunidad de 2026 con fondo especial",
-      "1 MT Rápida Élite",
-      "1 MT Cargada Élite",
-      "1 Radar Rocket",
-      "más recompensas",
-      "sin medalla. También en la tienda web como Caja Ultra del Día de la Comunidad (≈ 5,49 €): 1 Pase de Combate Prémium + 1 ticket de investigación especial"
-     ],
-     "estrellas": 3,
-     "valoracion": "Solo si te faltan Pokémon de los Días de la Comunidad de 2026 con fondo especial o quieres las MT Élite; si no, la parte gratuita ya da casi todo."
-    }
-   ],
-   "texto": "Vuelven los Pokémon de los Días de la Comunidad de 2026, con un conjunto distinto cada día (domingo: Zorua, Pawniard, Sobble, Nickit y Frigibax, y quizá Gible y Deino). Los ataques exclusivos al evolucionar están disponibles del sáb 12 a las 9:00 al dom 13 a las 21:00.",
-   "noticia": "https://pokemongo.com/en/news/community-day-december-2026"
   },
   {
    "titulo": "Lunes Max – Eevee",
@@ -457,6 +300,25 @@
    "dePago": [],
    "texto": "🎯 ¿Vale la pena?: ★★☆☆☆ — Poco. Gyarados Dinamax es el n.º 6 de los atacantes de Agua (71 % del n.º 1) y de Siniestro (68 %). Solo si te faltan caramelos de Magikarp. Lunes Max de 6:00 a 21:00 (hora local).",
    "noticia": "https://leekduck.com/events/max-mondays-2026-12-28/"
+  },
+  {
+   "titulo": "Año Nuevo 2027",
+   "tipo": "Evento",
+   "inicio": "2026-12-29T10:00:00+01:00",
+   "fin": "2027-01-04T20:00:00+01:00",
+   "bonificaciones": [
+    "Más probabilidad de encontrar Abra, Aipom y Popplio variocolor en investigación de campo y temporal",
+    "Límite de Pokémon Suerte garantizados en intercambios: de 45 a 55 (desde el 29 dic. 19:00)",
+    "2.027 Polvos estelares en tareas de campo"
+   ],
+   "pasesGratis": "",
+   "goPassGratis": [],
+   "incursiones": [
+    "1★: Pikachu con gorro de fiesta, Jigglypuff con lazo y Hoothoot con atuendo de Año Nuevo"
+   ],
+   "dePago": [],
+   "texto": "Investigación temporal con tres caminos (Curvas: Abra y Mr. Mime de Galar · Poképaradas: Aipom y Gardevoir · Bayas: Mamoswine y Popplio); hay que reclamarla antes del 4 ene. 20:00. Eclosionan de huevos de 2 km: Pichu, Cleffa, Igglybuff, Togepi, Tyrogue, Smoochum, Elekid, Magby, Azurill, Wynaut, Budew, Chingling, Bonsly, Happiny, Munchlax, Riolu, Mantyke y Toxel.",
+   "noticia": "https://pokemongo.com/en/news/new-years-2027"
   },
   {
    "titulo": "Hora de Incursiones – Tornadus, Thundurus y Landorus (Forma Tótem)",
