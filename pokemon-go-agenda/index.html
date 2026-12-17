@@ -358,7 +358,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .rd-rot h3 { margin: 0; font-family: var(--font-display); font-stretch: 112%; font-size: 17px; line-height: 1.25; }
 .rd-when { margin: 3px 0 0; font-size: 13px; color: var(--muted); }
 .rd-tier { margin: 4px 0 0; font-size: 14px; font-weight: 700; }
-.rd-tier + .sec-note { margin-top: -2px; }
+.rd-tier + .sec-note, .rd-tier + .rd-tw { margin-top: -2px; }
 .rdc { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
 .rdc > summary { list-style: none; cursor: pointer; padding: 12px 14px; display: grid; gap: 8px; }
 .rdc > summary::-webkit-details-marker { display: none; }
@@ -374,6 +374,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .rd-jug { margin-top: 6px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; font-size: 14px; }
 .rd-jug b { font-family: var(--font-display); font-stretch: 100%; font-size: 15px; }
 .rd-jug .rd-lab { white-space: nowrap; }
+.rd-top { margin-top: 6px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; font-size: 13px; }
+.rd-top .rd-lab { white-space: nowrap; }
+.rd-topi { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.rd-topi b { font-variant-numeric: tabular-nums; }
 .rd-hc { padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); white-space: nowrap; }
 .rd-hc b { color: var(--ink); font-variant-numeric: tabular-nums; }
 .rd-hc.boost { border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
@@ -1642,6 +1646,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
             renderAtk();
             if (events.length) render();
             if (rk) renderRocket();
+            if (mode === "raid" && rd) renderRaids();
           } else if (!atkData[mode] && !(snap.metadata && snap.metadata.fromCache)) { atkStatus[mode] = "empty"; renderAtk(); }
         }, () => { if (!atkData[mode]) { atkStatus[mode] = "error"; renderAtk(); } });
       } catch (_) { atkStatus[mode] = "error"; renderAtk(); }
@@ -1981,6 +1986,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   const fX = (x) => "×" + String(x).replace(".", ",");
   const icoOk = (x) => (typeof x === "string" && /^pm\d{1,4}(\.f[A-Z0-9_]{1,40})?$/.test(x) ? x : "");
   const pcPair = (a) => (Array.isArray(a) && a.length === 2 && a.every((n) => Number.isInteger(n) && n > 0 && n < 10000) ? a : null);
+  const rdRango = (t) => { const d = t.match(/\d+/); return /mega/i.test(t) ? (d ? +d + 0.5 : 4.5) : d ? +d : -1; };
   function cleanRaids(d) {
     if (!d || !Array.isArray(d.rotaciones)) return null;
     const rots = d.rotaciones.slice(0, 20).map((r) => {
@@ -2016,8 +2022,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
         })).filter((j) => j.nombre && j.tipos.length),
       })).filter((n) => n.jefes.length);
       // De más a menos estrellas: 5★, Mega (va donde las 4★), 4★, 3★… El resto, al final y en su orden
-      const rango = (t) => { const d = t.match(/\d+/); return /mega/i.test(t) ? (d ? +d + 0.5 : 4.5) : d ? +d : -1; };
-      niveles.sort((x, y) => rango(y.nivel) - rango(x.nivel));
+      niveles.sort((x, y) => rdRango(y.nivel) - rdRango(x.nivel));
       return niveles.length ? { oscura: r.tipo === "oscura", titulo: str(r.titulo || r.titulo_en, 200), ini, fin, niveles } : null;
     }).filter(Boolean);
     let url = safeUrl(d.url);
@@ -2034,6 +2039,17 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
     const t0 = c.tipos ? c.tipos[0] : c.tipo;
     if (s.classList.contains("none") && t0) s.style.setProperty("--tc", TYPE_COLOR[t0]);
     return s;
+  }
+  // Puesto del jefe en la clasificación de atacantes de incursiones: null si aún no se ha cargado; [] si no sale
+  function topAtacante(nombre) {
+    const d = atkData.raid;
+    if (!d || !d.todos.length) return null;
+    const p = d.todos.find((x) => x.nombre === nombre);
+    const out = [];
+    const g = d.general && d.general.top.find((x) => x.nombre === nombre);
+    if (g) out.push({ tipo: "general", puesto: g.puesto });
+    if (p) p.puestos.slice().sort((a, b) => a.puesto - b.puesto).slice(0, 2).forEach((r) => out.push(r));
+    return out;
   }
   function rdBoss(j) {
     const d = el("details", "rdc");
@@ -2055,6 +2071,19 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
       const txt = (r) => r[0] === 1 && r[1] <= 2 ? (r[1] === 1 ? "1 (en solitario)" : "1 (en solitario) o 2") : r[0] === r[1] ? String(r[0]) : r[0] + "–" + r[1];
       g.append(el("span", "rd-lab", "👥 Jugadores"), el("b", null, txt(j.jug)));
       g.title = "Aproximado para un grupo con Pokémon de nivel 40 a 50 parecidos a los mejores counters. Con equipos más flojos hacen falta más.";
+      info.append(g);
+    }
+    // Su puesto como atacante de incursiones (clasificación de la pestaña Top, Pokémon GO Hub)
+    const tp = topAtacante(j.nombre);
+    if (tp) {
+      const g = el("div", "rd-top");
+      g.append(el("span", "rd-lab", "🏆 Top atacante"));
+      if (!tp.length) g.append(el("span", "small", "fuera de los 400 mejores de cada tipo"));
+      tp.forEach((r) => {
+        const it = el("span", "rd-topi");
+        it.append(r.tipo === "general" ? el("span", "ttag", "General") : typeTag(r.tipo), el("b", null, "n.º " + r.puesto));
+        g.append(it);
+      });
       info.append(g);
     }
     // PC al 100 % (el máximo de cada rango): normal y potenciado por el clima
@@ -2135,7 +2164,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
     }
     const now = new Date();
     const act = rd.rots.filter((r) => r.ini <= now && r.fin > now), prox = rd.rots.filter((r) => r.ini > now);
-    const key = rdVer + "|" + act.concat(prox).map((r) => r.titulo + r.ini.getTime()).join("|") + "|" + dayKey(now);
+    const key = rdVer + "|" + (atkData.raid ? atkData.raid.todos.length : 0) + "|" + act.concat(prox).map((r) => r.titulo + r.ini.getTime()).join("|") + "|" + dayKey(now);
     if (key === rdKey) return; // nada ha cambiado: no se cierran las tarjetas abiertas
     rdKey = key;
     box.textContent = ""; src.textContent = "";
@@ -2154,7 +2183,26 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
         });
       });
     };
-    group("Ahora", act);
+    // Ahora: las rotaciones normales y oscuras juntas, de más a menos estrellas y cada nivel normal antes que su versión oscura
+    if (act.length) {
+      box.append(el("h2", "rd-group", "Ahora"));
+      act.forEach((r) => {
+        const h = el("div", "rd-rot");
+        h.append(el("h3", null, (r.oscura ? "Incursiones oscuras · " : "") + r.titulo), el("p", "rd-when", rdWhen(r, now)));
+        box.append(h);
+      });
+      const bloques = [];
+      act.forEach((r) => r.niveles.forEach((n) => bloques.push({ r, n })));
+      const orden = (b) => rdRango(b.n.nivel) * 10 + (b.r.oscura ? 0 : 1);
+      bloques.sort((x, y) => orden(y) - orden(x));
+      bloques.forEach(({ r, n }) => {
+        const m = n.nivel.match(/^(\d) estrellas?$/);
+        box.append(el("p", "rd-tier", (m ? "★".repeat(+m[1]) + " " : "") + (r.oscura ? "Oscuras de " : "") + n.nivel));
+        if (act.length > 1) box.append(el("p", "rd-when rd-tw", rdWhen(r, now)));
+        if (n.nota) box.append(el("p", "sec-note", n.nota));
+        n.jefes.forEach((j) => box.append(rdBoss(j)));
+      });
+    }
     group("Próximamente", prox);
     if (!act.length && !prox.length) box.append(el("p", "sec-note", "Ahora mismo no hay jefes anunciados. Se actualiza cada día."));
     src.append(document.createTextNode("Jefes y PC: Leek Duck. Counters: Pokémon GO Hub. Debilidades: tabla de tipos del juego. Se actualiza cada día. "));

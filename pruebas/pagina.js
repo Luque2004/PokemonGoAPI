@@ -68,7 +68,7 @@ async function caso(navegador, esquema, ancho) {
     cuenta.push(vista + ' ' + r.n + (r.sinFoto ? ' (' + r.sinFoto + ' sin foto)' : ''));
     if (!r.n) fallos.push(vista + ': no pinta nada');
     if (r.lateral) fallos.push(vista + ': hay scroll lateral');
-    await p.screenshot({ path: path.join(CAPTURAS, `${vista}-${esquema}-${ancho}.png`) });
+    await p.screenshot({ path: path.join(CAPTURAS, `${vista}-${esquema}-${ancho}.png`), fullPage: vista === 'raids' });
   }
   // Atacantes: los tres modos (incursiones, Combates Max y tanques) caben en una línea y pintan algo
   await p.click('#tab-atacantes');
