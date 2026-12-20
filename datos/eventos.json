@@ -1,7 +1,7 @@
 {
  "fuente": "Agenda visual (eventos «Pokémon GO:» de su base de datos)",
  "zonaHoraria": "Europe/Madrid",
- "copiaDeLaAgenda": "2026-12-13T23:09:15.000Z",
+ "copiaDeLaAgenda": "2026-12-20T23:10:55.000Z",
  "eventos": [
   {
    "titulo": "Pokémon GO × Duolingo (Investigación temporal)",
@@ -15,147 +15,6 @@
    "dePago": [],
    "texto": "Haz al menos una lección de Duolingo al día durante siete días distintos en «La fiesta Pokémon de Duo» y conseguirás un código para una Investigación temporal gratis, que se canjea en la Tienda web de Pokémon GO. Da PX, Polvo Estelar y encuentros con Pikachu, Meowth, Chatot y Lucario con fondo especial (pueden salir variocolor), y estrena la etiqueta de idioma. Únete a la misión de Duolingo hasta el lun 21 de dic. a las 23:59, completa las 7 lecciones hasta el mar 29 a las 23:59 y termina la investigación antes del jue 31 a las 23:59.",
    "noticia": "https://pokemongo.com/es/news/duolingo-2026"
-  },
-  {
-   "titulo": "Pokémon Champions Celebration",
-   "tipo": "Evento",
-   "inicio": "2026-12-08T10:00:00+01:00",
-   "fin": "2026-12-14T20:00:00+01:00",
-   "bonificaciones": [
-    "Más probabilidad de encontrar Kecleon en PokéParadas",
-    "Hito rango 1: ×7 Energía de GO Transporter por hora",
-    "Hito rango 10: ×2 Caramelos al capturar (no se acumula con el Día de la Comunidad)",
-    "Hito rango 20: +3.000 PX por incursión"
-   ],
-   "pasesGratis": "",
-   "goPassGratis": [
-    "Encuentros con Pokémon del evento",
-    "Golden Razz",
-    "Silver Pinap",
-    "1 Pase de Combate Prémium",
-    "reclamar antes del 16 dic. 20:00"
-   ],
-   "incursiones": [
-    "1★: Bagon, Litten, Frigibax",
-    "3★: Raichu, Garchomp, Rillaboom",
-    "5★ (del 9 al 15 dic., con Fondo especial): Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, Regidrago"
-   ],
-   "dePago": [
-    {
-     "nombre": "GO Pass Deluxe: Collaboration Celebration",
-     "precio": "≈ 5,49 €; ≈ 7,69 € con +6 rangos y alcanza el rango 7",
-     "da": [
-      "bonificación de hasta 2 Pases de incursión gratis al día por girar discos de gimnasio",
-      "Pases de Combate Prémium",
-      "Ataque Élite TM",
-      "Caramelo Raro XL",
-      "más encuentros. En la tienda web: 10 Ultra Balls",
-      "5 Max Revives",
-      "5 Max Potions",
-      "1 Pase Prémium (2 con +6 rangos); Ultra Box (solo web): 20 Ultra Balls",
-      "10 Max Revives",
-      "10 Max Potions",
-      "5 Pases Prémium"
-     ],
-     "estrellas": 2,
-     "valoracion": "Solo si quieres los pases de incursión diarios y el material extra."
-    }
-   ],
-   "texto": "Evento de colaboración con Pokémon Champions: envía Pokémon de HOME para recibir regalos. Las incursiones pueden dar Fondo especial.",
-   "noticia": "https://pokemongo.com/en/news/pokemon-champions-celebration-event-2026"
-  },
-  {
-   "titulo": "Minior Showers (Gemínidas)",
-   "tipo": "Lluvia de meteoros",
-   "inicio": "2026-12-11T17:00:00+01:00",
-   "fin": "2026-12-16T23:59:00+01:00",
-   "bonificaciones": [
-    "+1.000 Polvos estelares por Minior"
-   ],
-   "pasesGratis": "",
-   "goPassGratis": [],
-   "incursiones": [],
-   "dePago": [],
-   "texto": "Lluvia de meteoros Gemínidas: Minior (forma meteoro) en estado salvaje, con más apariciones cada día de 17:00 a 21:00. Debutan dos núcleos de Minior, uno exclusivo del hemisferio norte y otro del sur (colores aún sin confirmar).",
-   "noticia": "https://leekduck.com/events/minior-showers-geminids-2026/"
-  },
-  {
-   "titulo": "Lunes Max – Eevee",
-   "tipo": "Combates Max",
-   "inicio": "2026-12-14T06:00:00+01:00",
-   "fin": "2026-12-14T21:00:00+01:00",
-   "bonificaciones": [
-    "Power Spots se renuevan más rápido",
-    "Más Power Spots activos que el resto de la semana"
-   ],
-   "pasesGratis": "",
-   "goPassGratis": [],
-   "incursiones": [
-    "Eevee Dinamax (Combate Max, del 14 al 20 de dic.)"
-   ],
-   "dePago": [],
-   "texto": "🎯 ¿Vale la pena?: ★★★★☆ — Sí. Sus evoluciones destacan en Combates Max: Glaceon Dinamax n.º 2 de Hielo (98 % del n.º 1), Espeon Dinamax n.º 4 de Psíquico (97 %), Sylveon Dinamax n.º 3 de Hada (86 %), Flareon y Jolteon Dinamax n.º 5 (80 %). Captura varios Eevee y evoluciona el que te falte. Lunes Max de 6:00 a 21:00 (hora local).",
-   "noticia": "https://leekduck.com/events/max-mondays-2026-12-14/"
-  },
-  {
-   "titulo": "Hora de Incursiones – Ho-Oh",
-   "tipo": "Incursiones",
-   "inicio": "2026-12-16T18:00:00+01:00",
-   "fin": "2026-12-16T19:00:00+01:00",
-   "bonificaciones": [],
-   "pasesGratis": "",
-   "goPassGratis": [],
-   "incursiones": [],
-   "dePago": [],
-   "texto": "Hora de Incursiones de 18:00 a 19:00 (hora local) con más incursiones de 5★ de Ho-Oh.",
-   "noticia": "https://leekduck.com/events/raidhour20261216/"
-  },
-  {
-   "titulo": "Hora Destacada – Bergmite",
-   "tipo": "Hora Destacada",
-   "inicio": "2026-12-17T18:00:00+01:00",
-   "fin": "2026-12-17T19:00:00+01:00",
-   "bonificaciones": [
-    "×2 PX al evolucionar"
-   ],
-   "pasesGratis": "",
-   "goPassGratis": [],
-   "incursiones": [],
-   "dePago": [],
-   "texto": "Hora Destacada de 18:00 a 19:00 (hora local): Bergmite aparece más a menudo en estado salvaje.",
-   "noticia": "https://leekduck.com/events/pokemonspotlighthour2026-12-17/"
-  },
-  {
-   "titulo": "Raid Day – Clones y Mewtwo Acorazado",
-   "tipo": "Evento",
-   "inicio": "2026-12-19T00:00:00+01:00",
-   "fin": "2026-12-19T23:59:00+01:00",
-   "bonificaciones": [
-    "6 Pases de incursión gratis"
-   ],
-   "pasesGratis": "Hasta 6 Pases de incursión gratis al girar fotodiscos de Gimnasios (sáb 19, todo el día) · Límite de incursiones remotas subido a 20 (del vie 18 dic. 11:00 al dom 20 dic. 10:59)",
-   "goPassGratis": [],
-   "incursiones": [
-    "De 6:00 a 21:00, salvo de 14:00 a 17:00: 1★ Clon de Pikachu",
-    "3★ Clon de Venusaur, Clon de Charizard y Clon de Blastoise",
-    "De 14:00 a 17:00: 5★ Mewtwo Acorazado (conoce Onda Mental)"
-   ],
-   "dePago": [
-    {
-     "nombre": "Entrada del evento",
-     "precio": "≈ 5,49 €; mismo precio en la Caja Ultra de la tienda web, que añade 1 Pase de Combate Prémium",
-     "da": [
-      "hasta 14 Pases de incursión al girar fotodiscos",
-      "más probabilidad de Caramelo Raro XL en incursiones",
-      "+50 % PX en incursiones",
-      "×2 Polvos estelares en incursiones"
-     ],
-     "estrellas": 3,
-     "valoracion": "Solo si vas a hacer muchas incursiones ese día; el Mewtwo Acorazado y los clones se consiguen igual sin pagar."
-    }
-   ],
-   "texto": "Vuelven los Pokémon clon y Mewtwo Acorazado. No habrá variocolores de ellos.",
-   "noticia": "https://pokemongo.com/en/news/clone-special-raid-day-2026"
   },
   {
    "titulo": "Lunes Max – Sandshrew de Alola",
@@ -347,6 +206,412 @@
    "dePago": [],
    "texto": "Hora Destacada de 18:00 a 19:00 (hora local): Plusle y Minun aparece más a menudo en estado salvaje.",
    "noticia": "https://leekduck.com/events/pokemonspotlighthour2026-12-31/"
+  },
+  {
+   "titulo": "Día de la Comunidad Classic – Treecko",
+   "tipo": "Día de la Comunidad",
+   "inicio": "2027-01-02T14:00:00+01:00",
+   "fin": "2027-01-02T17:00:00+01:00",
+   "bonificaciones": [
+    "×3 PX al capturar",
+    "Incienso 3 h",
+    "Módulos Cebo 1 h (de 14:00 a 21:00)",
+    "Ataque exclusivo: Planta Feroz (evoluciona Grovyle hasta las 21:00)"
+   ],
+   "pasesGratis": "",
+   "goPassGratis": [],
+   "incursiones": [],
+   "dePago": [
+    {
+     "nombre": "Investigación especial Treecko",
+     "precio": "≈ 2,19 €; Caja Ultra con 5 Ultra Balls al mismo precio",
+     "da": [
+      "3 encuentros con Treecko con fondo especial",
+      "más encuentros con Treecko",
+      "1 Pase de combate prémium",
+      "1 Caramelo Raro ++",
+      "más recompensas"
+     ],
+     "estrellas": 3,
+     "valoracion": "barata; vale la pena si quieres un Treecko con fondo especial y los Pases de combate."
+    }
+   ],
+   "texto": "Treecko aparece más en la naturaleza de 14:00 a 17:00. Los Módulos Cebo atraen Treecko hasta las 21:00.",
+   "noticia": "https://pokemongo.com/en/news/communitydayclassic-treecko-jan-2027"
+  },
+  {
+   "titulo": "Lunes Max – Roggenrola",
+   "tipo": "Combates Max",
+   "inicio": "2027-01-04T06:00:00+01:00",
+   "fin": "2027-01-04T21:00:00+01:00",
+   "bonificaciones": [
+    "Power Spots se renuevan más rápido",
+    "Más Power Spots activos que el resto de la semana"
+   ],
+   "pasesGratis": "",
+   "goPassGratis": [],
+   "incursiones": [
+    "Roggenrola Dinamax (Combate Max, del 4 al 10 de ene.)"
+   ],
+   "dePago": [],
+   "texto": "🎯 ¿Vale la pena?: ★★★★☆ — Sí. Gigalith Dinamax es el n.º 2 de los atacantes de Roca en Combates Max (94 % del n.º 1) y Boldore Dinamax el n.º 5. Consigue Roggenrola Dinamax y evoluciónalo. Lunes Max de 6:00 a 21:00 (hora local).",
+   "noticia": "https://leekduck.com/events/max-mondays-2027-01-04/"
+  },
+  {
+   "titulo": "GO Pass enero (Reshiram)",
+   "tipo": "Evento",
+   "inicio": "2027-01-05T10:00:00+01:00",
+   "fin": "2027-02-02T10:00:00+01:00",
+   "bonificaciones": [
+    "Encuentro con Reshiram"
+   ],
+   "pasesGratis": "",
+   "goPassGratis": [
+    "Encuentro con Reshiram (puede ser variocolor)",
+    "Caramelo Raro ++",
+    "Pase de combate prémium",
+    "Huevo de la suerte",
+    "Bonos de hito: más PX por subir amistad y ×2 daño de amigos en incursiones (rango 1)",
+    "hasta 40 regalos al día (rango 25)",
+    "×2 duración del Incienso de aventura diaria (rango 50)",
+    "más PX y Polvos por eclosionar (rango 75)",
+    "Sin límite diario de Puntos GO del 30 ene al 31 ene",
+    "Reclama antes del 4 feb 10:00"
+   ],
+   "incursiones": [],
+   "dePago": [
+    {
+     "nombre": "GO Pass Deluxe",
+     "precio": "8,99 €; con +10 rangos 10,99 €",
+     "da": [
+      "Recuerdo Suerte como recompensa final",
+      "más encuentros con Pokémon",
+      "hasta 50 regalos al día y +20 huecos de regalos (rango 25)"
+     ],
+     "estrellas": 2,
+     "valoracion": "solo si juegas a diario todo el mes y quieres el Recuerdo Suerte."
+    }
+   ],
+   "texto": "Disponible del 5 de enero al 2 de febrero.",
+   "noticia": "https://leekduck.com/events/go-pass-january-2027/"
+  },
+  {
+   "titulo": "Winter Marathon: Warming Up",
+   "tipo": "Evento",
+   "inicio": "2027-01-05T10:00:00+01:00",
+   "fin": "2027-01-11T20:00:00+01:00",
+   "bonificaciones": [
+    "Más prob. de Machop y Scraggy variocolor",
+    "Huevos de 5 km temáticos (con Clobbopus variocolor, su debut)"
+   ],
+   "pasesGratis": "",
+   "goPassGratis": [
+    "Encuentros con Pokémon",
+    "Bayas Frambu doradas",
+    "Caramelos Raros",
+    "Ultra Balls",
+    "×2 PX al girar Poképaradas (rango 10)",
+    "Huevos a ½ distancia (rango 20)",
+    "Sin límite diario de Puntos GO desde el 9 ene 10:00",
+    "Reclama antes del 13 ene 20:00"
+   ],
+   "incursiones": [],
+   "dePago": [
+    {
+     "nombre": "GO Pass Deluxe",
+     "precio": "≈ 5,49 €; con +6 rangos ≈ 7,69 €",
+     "da": [
+      "progreso más rápido",
+      "más encuentros",
+      "Incubadoras y Súper Incubadoras",
+      "Caramelos Raros ++",
+      "×3 PX al girar Poképaradas",
+      "Huevos a ¼ distancia",
+      "en la tienda web: 10 Ultra Balls, 5 Revivir Máximo, 1 Pase de combate prémium y 5 Poción Máxima (2 Pases con +6 rangos)"
+     ],
+     "estrellas": 2,
+     "valoracion": "solo si juegas mucho esta semana y quieres encuentros y objetos extra."
+    }
+   ],
+   "texto": "Investigación temporal gratuita con Pikachu con visera de maratón (12.600 PX, 12.600 Polvos estelares, 20 Caramelos Raros y 10 Caramelos Raros ++); reclámala antes del 11 ene 20:00.",
+   "noticia": "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+  },
+  {
+   "titulo": "Hora de Incursiones – Mega Latios",
+   "tipo": "Incursiones",
+   "inicio": "2027-01-06T18:00:00+01:00",
+   "fin": "2027-01-06T19:00:00+01:00",
+   "bonificaciones": [],
+   "pasesGratis": "",
+   "goPassGratis": [],
+   "incursiones": [],
+   "dePago": [],
+   "texto": "Mega Latios aparece con más frecuencia en las Mega Raids de 18:00 a 19:00.",
+   "noticia": "https://leekduck.com/events/raidhour20270106/"
+  },
+  {
+   "titulo": "Hora Destacada – Machop",
+   "tipo": "Hora Destacada",
+   "inicio": "2027-01-07T18:00:00+01:00",
+   "fin": "2027-01-07T19:00:00+01:00",
+   "bonificaciones": [
+    "×2 Caramelos al transferir"
+   ],
+   "pasesGratis": "",
+   "goPassGratis": [],
+   "incursiones": [],
+   "dePago": [],
+   "texto": "Machop aparece con más frecuencia en la naturaleza de 18:00 a 19:00.",
+   "noticia": "https://leekduck.com/events/pokemonspotlighthour2027-01-07/"
+  },
+  {
+   "titulo": "Super Mega Raid Day – Froslass",
+   "tipo": "Incursiones",
+   "inicio": "2027-01-09T14:00:00+01:00",
+   "fin": "2027-01-09T17:00:00+01:00",
+   "bonificaciones": [
+    "Froslass de las Super Mega Incursiones con Mega Nivel 1 desbloqueado",
+    "Más prob. de Froslass variocolor"
+   ],
+   "pasesGratis": "Hasta 6 Pases de incursión al girar discos de foto de gimnasio · Límite de incursiones remotas a 20 del sáb 9 ene 01:00 al dom 10 ene 05:00 (hora de España)",
+   "goPassGratis": [],
+   "incursiones": [
+    "Mega Froslass (Super Mega Incursión)"
+   ],
+   "dePago": [
+    {
+     "nombre": "Entrada",
+     "precio": "≈ 5,49 €; la Caja Ultra, al mismo precio, añade 1 Pase de combate prémium",
+     "da": [
+      "hasta 14 Pases de incursión al girar discos de foto",
+      "más prob. de Caramelo Raro ++ en incursiones",
+      "+5.000 PX y +5.000 Polvos estelares por Super Mega Incursión (de 14:00 a 17:00)"
+     ],
+     "estrellas": 3,
+     "valoracion": "solo si vas a hacer muchas incursiones esas 3 horas y quieres Mega Froslass al máximo."
+    }
+   ],
+   "texto": "Debut de Mega Froslass, con nuevo Mega Nivel Súper Máx. y el ataque Meteorobola+ (Hielo). Desafío global de incursiones: del 9 ene 01:00 al 10 ene 05:00 (hora de España).",
+   "noticia": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
+  },
+  {
+   "titulo": "Lunes Max – Slowpoke",
+   "tipo": "Combates Max",
+   "inicio": "2027-01-11T06:00:00+01:00",
+   "fin": "2027-01-11T21:00:00+01:00",
+   "bonificaciones": [
+    "Power Spots se renuevan más rápido",
+    "Más Power Spots activos que el resto de la semana"
+   ],
+   "pasesGratis": "",
+   "goPassGratis": [],
+   "incursiones": [
+    "Slowpoke Dinamax (Combate Max, del 11 al 17 de ene.)"
+   ],
+   "dePago": [],
+   "texto": "🎯 ¿Vale la pena?: ★☆☆☆☆ — No. Slowpoke y su evolución no aparecen en ninguna lista de mejores atacantes de incursiones ni de Combates Max. Solo para la Pokédex o Partículas Max. Lunes Max de 6:00 a 21:00 (hora local).",
+   "noticia": "https://leekduck.com/events/max-mondays-2027-01-11/"
+  },
+  {
+   "titulo": "Hora de Incursiones – Mega Latias",
+   "tipo": "Incursiones",
+   "inicio": "2027-01-13T18:00:00+01:00",
+   "fin": "2027-01-13T19:00:00+01:00",
+   "bonificaciones": [],
+   "pasesGratis": "",
+   "goPassGratis": [],
+   "incursiones": [],
+   "dePago": [],
+   "texto": "Mega Latias aparece con más frecuencia en las Mega Raids de 18:00 a 19:00.",
+   "noticia": "https://leekduck.com/events/raidhour20270113/"
+  },
+  {
+   "titulo": "Hora Destacada – Shroomish",
+   "tipo": "Hora Destacada",
+   "inicio": "2027-01-14T18:00:00+01:00",
+   "fin": "2027-01-14T19:00:00+01:00",
+   "bonificaciones": [
+    "×2 Polvos estelares al capturar"
+   ],
+   "pasesGratis": "",
+   "goPassGratis": [],
+   "incursiones": [],
+   "dePago": [],
+   "texto": "Shroomish aparece con más frecuencia en la naturaleza de 18:00 a 19:00.",
+   "noticia": "https://leekduck.com/events/pokemonspotlighthour2027-01-14/"
+  },
+  {
+   "titulo": "Día de la Comunidad – Charcadet",
+   "tipo": "Día de la Comunidad",
+   "inicio": "2027-01-16T14:00:00+01:00",
+   "fin": "2027-01-16T17:00:00+01:00",
+   "bonificaciones": [
+    "×3 Polvos estelares al capturar",
+    "×2 Caramelos al capturar",
+    "×2 prob. Caramelos++ al capturar (nivel 31+)",
+    "Incienso 3 h",
+    "Módulos Cebo 1 h (hasta las 21:00)",
+    "1 intercambio especial extra (máx. 2)",
+    "−50 % Polvos estelares en intercambios (hasta las 21:00)",
+    "Ataques exclusivos: Armor Cannon (Armarouge) o Bitter Blade (Ceruledge), evolucionando hasta las 21:00"
+   ],
+   "pasesGratis": "",
+   "goPassGratis": [],
+   "incursiones": [],
+   "dePago": [
+    {
+     "nombre": "Investigación especial Charcadet",
+     "precio": "≈ 2,19 €; Caja Ultra con 5 Ultra Balls al mismo precio",
+     "da": [
+      "3 encuentros con Charcadet con fondo especial",
+      "más encuentros con Charcadet",
+      "1 Pase de combate prémium",
+      "1 Caramelo Raro ++",
+      "más recompensas"
+     ],
+     "estrellas": 3,
+     "valoracion": "barata; merece la pena si quieres Armarouge o Ceruledge con su ataque exclusivo."
+    }
+   ],
+   "texto": "Evolución con requisito reducido hasta las 21:00: derrota 3 Pokémon de tipo Psíquico con Charcadet de compañero para Armarouge, o 3 de tipo Fantasma para Ceruledge.",
+   "noticia": "https://pokemongo.com/en/news/communityday-january-2027-charcadet"
+  },
+  {
+   "titulo": "Lunes Max – Mareanie",
+   "tipo": "Combates Max",
+   "inicio": "2027-01-18T06:00:00+01:00",
+   "fin": "2027-01-18T21:00:00+01:00",
+   "bonificaciones": [
+    "Power Spots se renuevan más rápido",
+    "Más Power Spots activos que el resto de la semana"
+   ],
+   "pasesGratis": "",
+   "goPassGratis": [],
+   "incursiones": [
+    "Mareanie Dinamax (Combate Max, del 18 al 24 de ene.)"
+   ],
+   "dePago": [],
+   "texto": "🎯 ¿Vale la pena?: ★☆☆☆☆ — No. Mareanie y su evolución no aparecen en ninguna lista de mejores atacantes de incursiones ni de Combates Max. Solo para la Pokédex o Partículas Max. Lunes Max de 6:00 a 21:00 (hora local).",
+   "noticia": "https://leekduck.com/events/max-mondays-2027-01-18/"
+  },
+  {
+   "titulo": "Gone Fishing",
+   "tipo": "Evento",
+   "inicio": "2027-01-19T10:00:00+01:00",
+   "fin": "2027-01-25T20:00:00+01:00",
+   "bonificaciones": [
+    "Debut de Wishiwashi en encuentros de Juego en grupo",
+    "Tatsugiri variocolor por primera vez",
+    "Módulos Cebo Lluvioso con Pokémon temáticos"
+   ],
+   "pasesGratis": "",
+   "goPassGratis": [
+    "Encuentros con Pokémon temáticos",
+    "Módulo Cebo Lluvioso",
+    "Pase de combate prémium",
+    "Bayas Frambu doradas",
+    "Módulos Cebo Lluvioso ×2 de duración (rango 1)",
+    "×2 PX por Lanzamientos Bien o mejores (rango 20)",
+    "Sin límite diario de Puntos GO del 23 ene 10:00 al 25 ene 20:00",
+    "Reclama antes del 27 ene 20:00"
+   ],
+   "incursiones": [
+    "Tatsugiri (1 estrella; forma según región)",
+    "Pyukumuku y Dondozo (3 estrellas)"
+   ],
+   "dePago": [
+    {
+     "nombre": "GO Pass Deluxe",
+     "precio": "≈ 5,49 €; con +6 rangos ≈ 7,69 €",
+     "da": [
+      "más encuentros con Pokémon temáticos",
+      "pose de avatar temática",
+      "más Pases de combate prémium",
+      "Módulo Cebo Lluvioso",
+      "×2 PX al ganar incursiones",
+      "en la tienda web: 10 Ultra Balls, 5 Revivir Máximo, 1 Pase de combate prémium y 5 Poción Máxima (2 Pases con +6 rangos)",
+      "existe además una Caja Ultra solo de la tienda web"
+     ],
+     "estrellas": 2,
+     "valoracion": "solo si quieres la pose y más encuentros y vas a jugar casi a diario."
+    }
+   ],
+   "texto": "Salvajes: Goldeen, Magikarp, Remoraid y Finneon.",
+   "noticia": "https://leekduck.com/events/gone-fishing-2027/"
+  },
+  {
+   "titulo": "Hora de Incursiones – Raikou, Entei y Suicune",
+   "tipo": "Incursiones",
+   "inicio": "2027-01-20T18:00:00+01:00",
+   "fin": "2027-01-20T19:00:00+01:00",
+   "bonificaciones": [],
+   "pasesGratis": "",
+   "goPassGratis": [],
+   "incursiones": [],
+   "dePago": [],
+   "texto": "Raikou, Entei y Suicune aparece con más frecuencia en las incursiones de 5 estrellas de 18:00 a 19:00.",
+   "noticia": "https://leekduck.com/events/raidhour20270120/"
+  },
+  {
+   "titulo": "Hora Destacada – Goldeen, Remoraid y Finneon",
+   "tipo": "Hora Destacada",
+   "inicio": "2027-01-21T18:00:00+01:00",
+   "fin": "2027-01-21T19:00:00+01:00",
+   "bonificaciones": [
+    "×2 PX al evolucionar"
+   ],
+   "pasesGratis": "",
+   "goPassGratis": [],
+   "incursiones": [],
+   "dePago": [],
+   "texto": "Goldeen, Remoraid y Finneon aparece con más frecuencia en la naturaleza de 18:00 a 19:00.",
+   "noticia": "https://leekduck.com/events/pokemonspotlighthour2027-01-21/"
+  },
+  {
+   "titulo": "Lunes Max – Trapinch",
+   "tipo": "Combates Max",
+   "inicio": "2027-01-25T06:00:00+01:00",
+   "fin": "2027-01-25T21:00:00+01:00",
+   "bonificaciones": [
+    "Power Spots se renuevan más rápido",
+    "Más Power Spots activos que el resto de la semana"
+   ],
+   "pasesGratis": "",
+   "goPassGratis": [],
+   "incursiones": [
+    "Trapinch Dinamax (Combate Max, del 25 al 31 de ene.)"
+   ],
+   "dePago": [],
+   "texto": "🎯 ¿Vale la pena?: ★★★☆☆ — Poco. Flygon Dinamax es el n.º 4 de los atacantes de Tierra en Combates Max (82 % del n.º 1) y Trapinch Dinamax el n.º 9. Solo si te faltan atacantes de Tierra. Lunes Max de 6:00 a 21:00 (hora local).",
+   "noticia": "https://leekduck.com/events/max-mondays-2027-01-25/"
+  },
+  {
+   "titulo": "Hora de Incursiones – Reshiram",
+   "tipo": "Incursiones",
+   "inicio": "2027-01-27T18:00:00+01:00",
+   "fin": "2027-01-27T19:00:00+01:00",
+   "bonificaciones": [],
+   "pasesGratis": "",
+   "goPassGratis": [],
+   "incursiones": [],
+   "dePago": [],
+   "texto": "Reshiram aparece con más frecuencia en las incursiones de 5 estrellas de 18:00 a 19:00.",
+   "noticia": "https://leekduck.com/events/raidhour20270127/"
+  },
+  {
+   "titulo": "Hora Destacada – Stunky",
+   "tipo": "Hora Destacada",
+   "inicio": "2027-01-28T18:00:00+01:00",
+   "fin": "2027-01-28T19:00:00+01:00",
+   "bonificaciones": [
+    "×2 PX al capturar"
+   ],
+   "pasesGratis": "",
+   "goPassGratis": [],
+   "incursiones": [],
+   "dePago": [],
+   "texto": "Stunky aparece con más frecuencia en la naturaleza de 18:00 a 19:00.",
+   "noticia": "https://leekduck.com/events/pokemonspotlighthour2027-01-28/"
   }
  ]
 }
