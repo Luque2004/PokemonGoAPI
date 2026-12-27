@@ -1,7 +1,7 @@
 {
  "fuente": "Agenda visual (eventos «Pokémon GO:» de su base de datos)",
  "zonaHoraria": "Europe/Madrid",
- "copiaDeLaAgenda": "2026-12-20T23:10:55.000Z",
+ "copiaDeLaAgenda": "2026-12-27T23:09:15.000Z",
  "eventos": [
   {
    "titulo": "Pokémon GO × Duolingo (Investigación temporal)",
@@ -15,24 +15,6 @@
    "dePago": [],
    "texto": "Haz al menos una lección de Duolingo al día durante siete días distintos en «La fiesta Pokémon de Duo» y conseguirás un código para una Investigación temporal gratis, que se canjea en la Tienda web de Pokémon GO. Da PX, Polvo Estelar y encuentros con Pikachu, Meowth, Chatot y Lucario con fondo especial (pueden salir variocolor), y estrena la etiqueta de idioma. Únete a la misión de Duolingo hasta el lun 21 de dic. a las 23:59, completa las 7 lecciones hasta el mar 29 a las 23:59 y termina la investigación antes del jue 31 a las 23:59.",
    "noticia": "https://pokemongo.com/es/news/duolingo-2026"
-  },
-  {
-   "titulo": "Lunes Max – Sandshrew de Alola",
-   "tipo": "Combates Max",
-   "inicio": "2026-12-21T06:00:00+01:00",
-   "fin": "2026-12-21T21:00:00+01:00",
-   "bonificaciones": [
-    "Power Spots se renuevan más rápido",
-    "Más Power Spots activos que el resto de la semana"
-   ],
-   "pasesGratis": "",
-   "goPassGratis": [],
-   "incursiones": [
-    "Sandshrew de Alola Dinamax (Combate Max, del 21 al 27 de dic.)"
-   ],
-   "dePago": [],
-   "texto": "🎯 ¿Vale la pena?: ★☆☆☆☆ — No. Sandshrew de Alola y su evolución no aparecen en ninguna lista de mejores atacantes ni tanques de Combates Max. Solo para completar la Pokédex o conseguir Partículas Max. Lunes Max de 6:00 a 21:00 (hora local).",
-   "noticia": "https://leekduck.com/events/max-mondays-2026-12-21/"
   },
   {
    "titulo": "Fiestas invernales (Winter Holiday)",
@@ -82,65 +64,6 @@
    ],
    "texto": "Debutan Tangela, Tangrowth, Wooper de Paldea y Clodsire con estilo invernal, y Rolycoly variocolor. Mega-Glalie puede llegar por primera vez al nivel Supermáximo y gana Rayo Hielo+. En estado salvaje: Delibird con lazo festivo, Vanillite y Cryogonal; la investigación de campo da Swinub, Delibird, Cetoddle y Megaenergía de Glalie.",
    "noticia": "https://pokemongo.com/en/news/winter-holiday-2026"
-  },
-  {
-   "titulo": "Hora de Incursiones – Lugia",
-   "tipo": "Incursiones",
-   "inicio": "2026-12-23T18:00:00+01:00",
-   "fin": "2026-12-23T19:00:00+01:00",
-   "bonificaciones": [],
-   "pasesGratis": "",
-   "goPassGratis": [],
-   "incursiones": [],
-   "dePago": [],
-   "texto": "Hora de Incursiones de 18:00 a 19:00 (hora local) con más incursiones de 5★ de Lugia.",
-   "noticia": "https://leekduck.com/events/raidhour20261223/"
-  },
-  {
-   "titulo": "Hora Destacada – Delibird",
-   "tipo": "Hora Destacada",
-   "inicio": "2026-12-24T18:00:00+01:00",
-   "fin": "2026-12-24T19:00:00+01:00",
-   "bonificaciones": [
-    "×2 PX al capturar"
-   ],
-   "pasesGratis": "",
-   "goPassGratis": [],
-   "incursiones": [],
-   "dePago": [],
-   "texto": "Hora Destacada de 18:00 a 19:00 (hora local): Delibird aparece más a menudo en estado salvaje.",
-   "noticia": "https://leekduck.com/events/pokemonspotlighthour2026-12-24/"
-  },
-  {
-   "titulo": "Día de eclosiones – Chingling",
-   "tipo": "Especial",
-   "inicio": "2026-12-26T11:00:00+01:00",
-   "fin": "2026-12-26T17:00:00+01:00",
-   "bonificaciones": [
-    "×2 Caramelos al eclosionar Huevos",
-    "Huevos a ½ distancia",
-    "Más probabilidad de Chingling variocolor al eclosionar",
-    "Más probabilidad de Huevos de 2 km en PokéParadas (los bonus de distancia y caramelos no se acumulan con otros eventos ni Pases de GO)"
-   ],
-   "pasesGratis": "",
-   "goPassGratis": [],
-   "incursiones": [],
-   "dePago": [
-    {
-     "nombre": "Investigación temporal de pago",
-     "precio": "≈ 2,19 €; mismo precio en el Ultrapack de entradas de la tienda web, que añade 1 Huevo Suerte",
-     "da": [
-      "Huevos a ¼ distancia",
-      "1 Trozo Estrella",
-      "2 Superincubadoras",
-      "más recompensas"
-     ],
-     "estrellas": 2,
-     "valoracion": "Solo si quieres sacar muchos Chingling o aprovechar las incubadoras; barato, pero lo importante ya es gratis."
-    }
-   ],
-   "texto": "Chingling eclosiona mucho más de Huevos de 2 km. Hay una investigación temporal gratis (incubadora y PX) que hay que completar antes de las 17:00.",
-   "noticia": "https://pokemongo.com/en/news/chingling-hatch-day-2026"
   },
   {
    "titulo": "Lunes Max – Magikarp",
